@@ -413,9 +413,15 @@ enum PPCIntrinsics : unsigned {
     ppc_maddhd,                                // llvm.ppc.maddhd
     ppc_maddhdu,                               // llvm.ppc.maddhdu
     ppc_maddld,                                // llvm.ppc.maddld
+    ppc_maxfe,                                 // llvm.ppc.maxfe
+    ppc_maxfl,                                 // llvm.ppc.maxfl
+    ppc_maxfs,                                 // llvm.ppc.maxfs
     ppc_mfmsr,                                 // llvm.ppc.mfmsr
     ppc_mfspr,                                 // llvm.ppc.mfspr
     ppc_mftbu,                                 // llvm.ppc.mftbu
+    ppc_minfe,                                 // llvm.ppc.minfe
+    ppc_minfl,                                 // llvm.ppc.minfl
+    ppc_minfs,                                 // llvm.ppc.minfs
     ppc_mma_assemble_acc,                      // llvm.ppc.mma.assemble.acc
     ppc_mma_disassemble_acc,                   // llvm.ppc.mma.disassemble.acc
     ppc_mma_pmxvbf16ger2,                      // llvm.ppc.mma.pmxvbf16ger2

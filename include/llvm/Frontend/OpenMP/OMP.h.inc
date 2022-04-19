@@ -250,6 +250,7 @@ enum class Clause {
   OMPC_from,
   OMPC_full,
   OMPC_grainsize,
+  OMPC_has_device_addr,
   OMPC_hint,
   OMPC_if,
   OMPC_in_reduction,
@@ -311,7 +312,7 @@ enum class Clause {
   OMPC_write,
 };
 
-static constexpr std::size_t Clause_enumSize = 93;
+static constexpr std::size_t Clause_enumSize = 94;
 
 constexpr auto OMPC_acq_rel = llvm::omp::Clause::OMPC_acq_rel;
 constexpr auto OMPC_acquire = llvm::omp::Clause::OMPC_acquire;
@@ -347,6 +348,7 @@ constexpr auto OMPC_flush = llvm::omp::Clause::OMPC_flush;
 constexpr auto OMPC_from = llvm::omp::Clause::OMPC_from;
 constexpr auto OMPC_full = llvm::omp::Clause::OMPC_full;
 constexpr auto OMPC_grainsize = llvm::omp::Clause::OMPC_grainsize;
+constexpr auto OMPC_has_device_addr = llvm::omp::Clause::OMPC_has_device_addr;
 constexpr auto OMPC_hint = llvm::omp::Clause::OMPC_hint;
 constexpr auto OMPC_if = llvm::omp::Clause::OMPC_if;
 constexpr auto OMPC_in_reduction = llvm::omp::Clause::OMPC_in_reduction;

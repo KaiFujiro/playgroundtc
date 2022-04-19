@@ -936,6 +936,13 @@ Record.push_back(SA->getExtensibility());
     Record.push_back(SA->getZ());
     break;
   }
+  case attr::HLSLSV_GroupIndex: {
+    const auto *SA = cast<HLSLSV_GroupIndexAttr>(A);
+    Record.push_back(SA->isInherited());
+    Record.push_back(A->isImplicit());
+    Record.push_back(A->isPackExpansion());
+    break;
+  }
   case attr::Hot: {
     const auto *SA = cast<HotAttr>(A);
     Record.push_back(SA->isInherited());
@@ -1353,6 +1360,13 @@ Record.push_back(SA->getInterrupt());
   }
   case attr::NoProfileFunction: {
     const auto *SA = cast<NoProfileFunctionAttr>(A);
+    Record.push_back(SA->isInherited());
+    Record.push_back(A->isImplicit());
+    Record.push_back(A->isPackExpansion());
+    break;
+  }
+  case attr::NoRandomizeLayout: {
+    const auto *SA = cast<NoRandomizeLayoutAttr>(A);
     Record.push_back(SA->isInherited());
     Record.push_back(A->isImplicit());
     Record.push_back(A->isPackExpansion());
@@ -2008,6 +2022,13 @@ Record.push_back(SA->getPCS());
     Record.push_back(A->isImplicit());
     Record.push_back(A->isPackExpansion());
 Record.push_back(SA->getInterrupt());
+    break;
+  }
+  case attr::RandomizeLayout: {
+    const auto *SA = cast<RandomizeLayoutAttr>(A);
+    Record.push_back(SA->isInherited());
+    Record.push_back(A->isImplicit());
+    Record.push_back(A->isPackExpansion());
     break;
   }
   case attr::RegCall: {

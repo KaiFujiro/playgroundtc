@@ -603,6 +603,10 @@ Attr *instantiateTemplateAttribute(const Attr *At, ASTContext &C, Sema &S,
       const auto *A = cast<HLSLNumThreadsAttr>(At);
       return A->clone(C);
     }
+    case attr::HLSLSV_GroupIndex: {
+      const auto *A = cast<HLSLSV_GroupIndexAttr>(At);
+      return A->clone(C);
+    }
     case attr::Hot: {
       const auto *A = cast<HotAttr>(At);
       return A->clone(C);
@@ -858,6 +862,10 @@ Attr *instantiateTemplateAttribute(const Attr *At, ASTContext &C, Sema &S,
     }
     case attr::NoProfileFunction: {
       const auto *A = cast<NoProfileFunctionAttr>(At);
+      return A->clone(C);
+    }
+    case attr::NoRandomizeLayout: {
+      const auto *A = cast<NoRandomizeLayoutAttr>(At);
       return A->clone(C);
     }
     case attr::NoReturn: {
@@ -1226,6 +1234,10 @@ Attr *instantiateTemplateAttribute(const Attr *At, ASTContext &C, Sema &S,
     }
     case attr::RISCVInterrupt: {
       const auto *A = cast<RISCVInterruptAttr>(At);
+      return A->clone(C);
+    }
+    case attr::RandomizeLayout: {
+      const auto *A = cast<RandomizeLayoutAttr>(At);
       return A->clone(C);
     }
     case attr::RegCall: {
@@ -1999,6 +2011,9 @@ Attr *instantiateTemplateAttributeForDecl(const Attr *At,
     case attr::HLSLNumThreads: {
       return nullptr;
     }
+    case attr::HLSLSV_GroupIndex: {
+      return nullptr;
+    }
     case attr::Hot: {
       return nullptr;
     }
@@ -2174,6 +2189,9 @@ Attr *instantiateTemplateAttributeForDecl(const Attr *At,
       return nullptr;
     }
     case attr::NoProfileFunction: {
+      return nullptr;
+    }
+    case attr::NoRandomizeLayout: {
       return nullptr;
     }
     case attr::NoReturn: {
@@ -2446,6 +2464,9 @@ Attr *instantiateTemplateAttributeForDecl(const Attr *At,
       return nullptr;
     }
     case attr::RISCVInterrupt: {
+      return nullptr;
+    }
+    case attr::RandomizeLayout: {
       return nullptr;
     }
     case attr::RegCall: {

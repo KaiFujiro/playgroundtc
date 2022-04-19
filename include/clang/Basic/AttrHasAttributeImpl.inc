@@ -206,6 +206,7 @@ case AttrSyntax::GNU:
     .Case("nomicromips", true && (T.getArch() == llvm::Triple::mips || T.getArch() == llvm::Triple::mipsel) ? 1 : 0)
     .Case("nomips16", true && (T.getArch() == llvm::Triple::mips || T.getArch() == llvm::Triple::mipsel) ? 1 : 0)
     .Case("no_profile_instrument_function", 1)
+    .Case("no_randomize_layout", 1)
     .Case("noreturn", 1)
     .Case("no_sanitize", 1)
     .Case("no_address_safety_analysis", 1)
@@ -301,6 +302,7 @@ case AttrSyntax::GNU:
     .Case("pt_guarded_var", 1)
     .Case("pure", 1)
     .Case("interrupt", true && (T.getArch() == llvm::Triple::riscv32 || T.getArch() == llvm::Triple::riscv64) ? 1 : 0)
+    .Case("randomize_layout", 1)
     .Case("regcall", 1)
     .Case("regparm", 1)
     .Case("reinitializes", 1)
@@ -490,6 +492,10 @@ case AttrSyntax::Pragma:
     .Case("declare simd", 1)
     .Case("declare target", 1)
     .Case("declare variant", 1)
+    .Default(0);
+case AttrSyntax::HLSLSemantic:
+  return llvm::StringSwitch<int>(Name)
+    .Case("SV_GroupIndex", 1)
     .Default(0);
 case AttrSyntax::CXX: {
 if (ScopeName == "") {
@@ -809,6 +815,7 @@ if (ScopeName == "") {
     .Case("nomicromips", true && (T.getArch() == llvm::Triple::mips || T.getArch() == llvm::Triple::mipsel) && LangOpts.CPlusPlus11 ? 1 : 0)
     .Case("nomips16", true && (T.getArch() == llvm::Triple::mips || T.getArch() == llvm::Triple::mipsel) && LangOpts.CPlusPlus11 ? 1 : 0)
     .Case("no_profile_instrument_function", LangOpts.CPlusPlus11 ? 1 : 0)
+    .Case("no_randomize_layout", LangOpts.CPlusPlus11 ? 1 : 0)
     .Case("noreturn", LangOpts.CPlusPlus11 ? 1 : 0)
     .Case("no_address_safety_analysis", LangOpts.CPlusPlus11 ? 1 : 0)
     .Case("no_sanitize_address", LangOpts.CPlusPlus11 ? 1 : 0)
@@ -827,6 +834,7 @@ if (ScopeName == "") {
     .Case("pcs", LangOpts.CPlusPlus11 ? 1 : 0)
     .Case("pure", LangOpts.CPlusPlus11 ? 1 : 0)
     .Case("interrupt", true && (T.getArch() == llvm::Triple::riscv32 || T.getArch() == llvm::Triple::riscv64) && LangOpts.CPlusPlus11 ? 1 : 0)
+    .Case("randomize_layout", LangOpts.CPlusPlus11 ? 1 : 0)
     .Case("regcall", LangOpts.CPlusPlus11 ? 1 : 0)
     .Case("regparm", LangOpts.CPlusPlus11 ? 1 : 0)
     .Case("malloc", LangOpts.CPlusPlus11 ? 1 : 0)
@@ -1100,6 +1108,7 @@ if (ScopeName == "") {
     .Case("nomicromips", true && (T.getArch() == llvm::Triple::mips || T.getArch() == llvm::Triple::mipsel) && LangOpts.DoubleSquareBracketAttributes ? 1 : 0)
     .Case("nomips16", true && (T.getArch() == llvm::Triple::mips || T.getArch() == llvm::Triple::mipsel) && LangOpts.DoubleSquareBracketAttributes ? 1 : 0)
     .Case("no_profile_instrument_function", LangOpts.DoubleSquareBracketAttributes ? 1 : 0)
+    .Case("no_randomize_layout", LangOpts.DoubleSquareBracketAttributes ? 1 : 0)
     .Case("noreturn", LangOpts.DoubleSquareBracketAttributes ? 1 : 0)
     .Case("no_address_safety_analysis", LangOpts.DoubleSquareBracketAttributes ? 1 : 0)
     .Case("no_sanitize_address", LangOpts.DoubleSquareBracketAttributes ? 1 : 0)
@@ -1118,6 +1127,7 @@ if (ScopeName == "") {
     .Case("pcs", LangOpts.DoubleSquareBracketAttributes ? 1 : 0)
     .Case("pure", LangOpts.DoubleSquareBracketAttributes ? 1 : 0)
     .Case("interrupt", true && (T.getArch() == llvm::Triple::riscv32 || T.getArch() == llvm::Triple::riscv64) && LangOpts.DoubleSquareBracketAttributes ? 1 : 0)
+    .Case("randomize_layout", LangOpts.DoubleSquareBracketAttributes ? 1 : 0)
     .Case("regcall", LangOpts.DoubleSquareBracketAttributes ? 1 : 0)
     .Case("regparm", LangOpts.DoubleSquareBracketAttributes ? 1 : 0)
     .Case("malloc", LangOpts.DoubleSquareBracketAttributes ? 1 : 0)

@@ -17,7 +17,7 @@ old_library='libctf.a'
 inherited_linker_flags=''
 
 # Libraries that this one depends upon.
-dependency_libs=' '/home/vantom/kernels/tc-build/install/lib'/libbfd.la -L/home/vantom/kernels/tc-build/build/binutils/x86_64-linux-gnu/libctf/../libiberty -liberty -lz'
+dependency_libs=' -L/home/vantom/kernels/tc-build/build/binutils/x86_64-linux-gnu/libctf/../libiberty '/home/vantom/kernels/tc-build/install/lib'/libbfd.la -liberty -lz'
 
 # Names of additional weak libraries provided by this library
 weak_library_names=''

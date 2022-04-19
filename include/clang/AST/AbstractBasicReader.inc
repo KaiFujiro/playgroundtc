@@ -993,6 +993,13 @@ public:
   
     }
 
+    case TemplateName::UsingTemplate: {
+    UsingShadowDecl* foundDecl = subR.find("foundDecl").readUsingShadowDeclRef();
+    
+    return TemplateName(foundDecl);
+  
+    }
+
     case TemplateName::OverloadedTemplate: {
     llvm::SmallVector<NamedDecl*, 8> overloads_buffer_0;
     llvm::ArrayRef<NamedDecl*> overloads = subR.find("overloads").template readArray<NamedDecl*>(overloads_buffer_0);

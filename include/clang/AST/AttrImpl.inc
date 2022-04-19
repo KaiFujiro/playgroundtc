@@ -11036,6 +11036,73 @@ const char *HLSLNumThreadsAttr::getSpelling() const {
 }
 
 
+// HLSLSV_GroupIndexAttr implementation
+
+HLSLSV_GroupIndexAttr *HLSLSV_GroupIndexAttr::CreateImplicit(ASTContext &Ctx, const AttributeCommonInfo &CommonInfo) {
+  auto *A = new (Ctx) HLSLSV_GroupIndexAttr(Ctx, CommonInfo);
+  A->setImplicit(true);
+  if (!A->isAttributeSpellingListCalculated() && !A->getAttrName())
+    A->setAttributeSpellingListIndex(0);
+  return A;
+}
+
+HLSLSV_GroupIndexAttr *HLSLSV_GroupIndexAttr::Create(ASTContext &Ctx, const AttributeCommonInfo &CommonInfo) {
+  auto *A = new (Ctx) HLSLSV_GroupIndexAttr(Ctx, CommonInfo);
+  if (!A->isAttributeSpellingListCalculated() && !A->getAttrName())
+    A->setAttributeSpellingListIndex(0);
+  return A;
+}
+
+HLSLSV_GroupIndexAttr *HLSLSV_GroupIndexAttr::CreateImplicit(ASTContext &Ctx, SourceRange Range, AttributeCommonInfo::Syntax Syntax) {
+  AttributeCommonInfo I(Range, NoSemaHandlerAttribute, Syntax);
+  return CreateImplicit(Ctx, I);
+}
+
+HLSLSV_GroupIndexAttr *HLSLSV_GroupIndexAttr::Create(ASTContext &Ctx, SourceRange Range, AttributeCommonInfo::Syntax Syntax) {
+  AttributeCommonInfo I(Range, NoSemaHandlerAttribute, Syntax);
+  return Create(Ctx, I);
+}
+
+HLSLSV_GroupIndexAttr::HLSLSV_GroupIndexAttr(ASTContext &Ctx, const AttributeCommonInfo &CommonInfo
+             )
+  : InheritableAttr(Ctx, CommonInfo, attr::HLSLSV_GroupIndex, false, false)
+  {
+}
+
+HLSLSV_GroupIndexAttr *HLSLSV_GroupIndexAttr::clone(ASTContext &C) const {
+  auto *A = new (C) HLSLSV_GroupIndexAttr(C, *this);
+  A->Inherited = Inherited;
+  A->IsPackExpansion = IsPackExpansion;
+  A->setImplicit(Implicit);
+  return A;
+}
+
+void HLSLSV_GroupIndexAttr::printPretty(raw_ostream &OS, const PrintingPolicy &Policy) const {
+  bool IsFirstArgument = true; (void)IsFirstArgument;
+  unsigned TrailingOmittedArgs = 0; (void)TrailingOmittedArgs;
+  switch (getAttributeSpellingListIndex()) {
+  default:
+    llvm_unreachable("Unknown attribute spelling!");
+    break;
+  case 0 : {
+    OS << ":SV_GroupIndex";
+    OS << "";
+    break;
+  }
+}
+}
+
+const char *HLSLSV_GroupIndexAttr::getSpelling() const {
+  switch (getAttributeSpellingListIndex()) {
+  default:
+    llvm_unreachable("Unknown attribute spelling!");
+    return "(No spelling)";
+  case 0:
+    return "SV_GroupIndex";
+  }
+}
+
+
 // HotAttr implementation
 
 HotAttr *HotAttr::CreateImplicit(ASTContext &Ctx, const AttributeCommonInfo &CommonInfo) {
@@ -16097,6 +16164,87 @@ const char *NoProfileFunctionAttr::getSpelling() const {
     return "no_profile_instrument_function";
   case 2:
     return "no_profile_instrument_function";
+  }
+}
+
+
+// NoRandomizeLayoutAttr implementation
+
+NoRandomizeLayoutAttr *NoRandomizeLayoutAttr::CreateImplicit(ASTContext &Ctx, const AttributeCommonInfo &CommonInfo) {
+  auto *A = new (Ctx) NoRandomizeLayoutAttr(Ctx, CommonInfo);
+  A->setImplicit(true);
+  if (!A->isAttributeSpellingListCalculated() && !A->getAttrName())
+    A->setAttributeSpellingListIndex(0);
+  return A;
+}
+
+NoRandomizeLayoutAttr *NoRandomizeLayoutAttr::Create(ASTContext &Ctx, const AttributeCommonInfo &CommonInfo) {
+  auto *A = new (Ctx) NoRandomizeLayoutAttr(Ctx, CommonInfo);
+  if (!A->isAttributeSpellingListCalculated() && !A->getAttrName())
+    A->setAttributeSpellingListIndex(0);
+  return A;
+}
+
+NoRandomizeLayoutAttr *NoRandomizeLayoutAttr::CreateImplicit(ASTContext &Ctx, SourceRange Range, AttributeCommonInfo::Syntax Syntax) {
+  AttributeCommonInfo I(Range, NoSemaHandlerAttribute, Syntax);
+  return CreateImplicit(Ctx, I);
+}
+
+NoRandomizeLayoutAttr *NoRandomizeLayoutAttr::Create(ASTContext &Ctx, SourceRange Range, AttributeCommonInfo::Syntax Syntax) {
+  AttributeCommonInfo I(Range, NoSemaHandlerAttribute, Syntax);
+  return Create(Ctx, I);
+}
+
+NoRandomizeLayoutAttr::NoRandomizeLayoutAttr(ASTContext &Ctx, const AttributeCommonInfo &CommonInfo
+             )
+  : InheritableAttr(Ctx, CommonInfo, attr::NoRandomizeLayout, false, false)
+  {
+}
+
+NoRandomizeLayoutAttr *NoRandomizeLayoutAttr::clone(ASTContext &C) const {
+  auto *A = new (C) NoRandomizeLayoutAttr(C, *this);
+  A->Inherited = Inherited;
+  A->IsPackExpansion = IsPackExpansion;
+  A->setImplicit(Implicit);
+  return A;
+}
+
+void NoRandomizeLayoutAttr::printPretty(raw_ostream &OS, const PrintingPolicy &Policy) const {
+  bool IsFirstArgument = true; (void)IsFirstArgument;
+  unsigned TrailingOmittedArgs = 0; (void)TrailingOmittedArgs;
+  switch (getAttributeSpellingListIndex()) {
+  default:
+    llvm_unreachable("Unknown attribute spelling!");
+    break;
+  case 0 : {
+    OS << " __attribute__((no_randomize_layout";
+    OS << "))";
+    break;
+  }
+  case 1 : {
+    OS << " [[gnu::no_randomize_layout";
+    OS << "]]";
+    break;
+  }
+  case 2 : {
+    OS << " [[gnu::no_randomize_layout";
+    OS << "]]";
+    break;
+  }
+}
+}
+
+const char *NoRandomizeLayoutAttr::getSpelling() const {
+  switch (getAttributeSpellingListIndex()) {
+  default:
+    llvm_unreachable("Unknown attribute spelling!");
+    return "(No spelling)";
+  case 0:
+    return "no_randomize_layout";
+  case 1:
+    return "no_randomize_layout";
+  case 2:
+    return "no_randomize_layout";
   }
 }
 
@@ -23896,6 +24044,87 @@ const char *RISCVInterruptAttr::getSpelling() const {
     return "interrupt";
   case 2:
     return "interrupt";
+  }
+}
+
+
+// RandomizeLayoutAttr implementation
+
+RandomizeLayoutAttr *RandomizeLayoutAttr::CreateImplicit(ASTContext &Ctx, const AttributeCommonInfo &CommonInfo) {
+  auto *A = new (Ctx) RandomizeLayoutAttr(Ctx, CommonInfo);
+  A->setImplicit(true);
+  if (!A->isAttributeSpellingListCalculated() && !A->getAttrName())
+    A->setAttributeSpellingListIndex(0);
+  return A;
+}
+
+RandomizeLayoutAttr *RandomizeLayoutAttr::Create(ASTContext &Ctx, const AttributeCommonInfo &CommonInfo) {
+  auto *A = new (Ctx) RandomizeLayoutAttr(Ctx, CommonInfo);
+  if (!A->isAttributeSpellingListCalculated() && !A->getAttrName())
+    A->setAttributeSpellingListIndex(0);
+  return A;
+}
+
+RandomizeLayoutAttr *RandomizeLayoutAttr::CreateImplicit(ASTContext &Ctx, SourceRange Range, AttributeCommonInfo::Syntax Syntax) {
+  AttributeCommonInfo I(Range, NoSemaHandlerAttribute, Syntax);
+  return CreateImplicit(Ctx, I);
+}
+
+RandomizeLayoutAttr *RandomizeLayoutAttr::Create(ASTContext &Ctx, SourceRange Range, AttributeCommonInfo::Syntax Syntax) {
+  AttributeCommonInfo I(Range, NoSemaHandlerAttribute, Syntax);
+  return Create(Ctx, I);
+}
+
+RandomizeLayoutAttr::RandomizeLayoutAttr(ASTContext &Ctx, const AttributeCommonInfo &CommonInfo
+             )
+  : InheritableAttr(Ctx, CommonInfo, attr::RandomizeLayout, false, false)
+  {
+}
+
+RandomizeLayoutAttr *RandomizeLayoutAttr::clone(ASTContext &C) const {
+  auto *A = new (C) RandomizeLayoutAttr(C, *this);
+  A->Inherited = Inherited;
+  A->IsPackExpansion = IsPackExpansion;
+  A->setImplicit(Implicit);
+  return A;
+}
+
+void RandomizeLayoutAttr::printPretty(raw_ostream &OS, const PrintingPolicy &Policy) const {
+  bool IsFirstArgument = true; (void)IsFirstArgument;
+  unsigned TrailingOmittedArgs = 0; (void)TrailingOmittedArgs;
+  switch (getAttributeSpellingListIndex()) {
+  default:
+    llvm_unreachable("Unknown attribute spelling!");
+    break;
+  case 0 : {
+    OS << " __attribute__((randomize_layout";
+    OS << "))";
+    break;
+  }
+  case 1 : {
+    OS << " [[gnu::randomize_layout";
+    OS << "]]";
+    break;
+  }
+  case 2 : {
+    OS << " [[gnu::randomize_layout";
+    OS << "]]";
+    break;
+  }
+}
+}
+
+const char *RandomizeLayoutAttr::getSpelling() const {
+  switch (getAttributeSpellingListIndex()) {
+  default:
+    llvm_unreachable("Unknown attribute spelling!");
+    return "(No spelling)";
+  case 0:
+    return "randomize_layout";
+  case 1:
+    return "randomize_layout";
+  case 2:
+    return "randomize_layout";
   }
 }
 
@@ -32116,6 +32345,8 @@ const char *Attr::getSpelling() const {
     return cast<HIPManagedAttr>(this)->getSpelling();
   case attr::HLSLNumThreads:
     return cast<HLSLNumThreadsAttr>(this)->getSpelling();
+  case attr::HLSLSV_GroupIndex:
+    return cast<HLSLSV_GroupIndexAttr>(this)->getSpelling();
   case attr::Hot:
     return cast<HotAttr>(this)->getSpelling();
   case attr::IBAction:
@@ -32234,6 +32465,8 @@ const char *Attr::getSpelling() const {
     return cast<NoMips16Attr>(this)->getSpelling();
   case attr::NoProfileFunction:
     return cast<NoProfileFunctionAttr>(this)->getSpelling();
+  case attr::NoRandomizeLayout:
+    return cast<NoRandomizeLayoutAttr>(this)->getSpelling();
   case attr::NoReturn:
     return cast<NoReturnAttr>(this)->getSpelling();
   case attr::NoSanitize:
@@ -32412,6 +32645,8 @@ const char *Attr::getSpelling() const {
     return cast<PureAttr>(this)->getSpelling();
   case attr::RISCVInterrupt:
     return cast<RISCVInterruptAttr>(this)->getSpelling();
+  case attr::RandomizeLayout:
+    return cast<RandomizeLayoutAttr>(this)->getSpelling();
   case attr::RegCall:
     return cast<RegCallAttr>(this)->getSpelling();
   case attr::Reinitializes:
@@ -32822,6 +33057,8 @@ Attr *Attr::clone(ASTContext &C) const {
     return cast<HIPManagedAttr>(this)->clone(C);
   case attr::HLSLNumThreads:
     return cast<HLSLNumThreadsAttr>(this)->clone(C);
+  case attr::HLSLSV_GroupIndex:
+    return cast<HLSLSV_GroupIndexAttr>(this)->clone(C);
   case attr::Hot:
     return cast<HotAttr>(this)->clone(C);
   case attr::IBAction:
@@ -32940,6 +33177,8 @@ Attr *Attr::clone(ASTContext &C) const {
     return cast<NoMips16Attr>(this)->clone(C);
   case attr::NoProfileFunction:
     return cast<NoProfileFunctionAttr>(this)->clone(C);
+  case attr::NoRandomizeLayout:
+    return cast<NoRandomizeLayoutAttr>(this)->clone(C);
   case attr::NoReturn:
     return cast<NoReturnAttr>(this)->clone(C);
   case attr::NoSanitize:
@@ -33118,6 +33357,8 @@ Attr *Attr::clone(ASTContext &C) const {
     return cast<PureAttr>(this)->clone(C);
   case attr::RISCVInterrupt:
     return cast<RISCVInterruptAttr>(this)->clone(C);
+  case attr::RandomizeLayout:
+    return cast<RandomizeLayoutAttr>(this)->clone(C);
   case attr::RegCall:
     return cast<RegCallAttr>(this)->clone(C);
   case attr::Reinitializes:
@@ -33528,6 +33769,8 @@ void Attr::printPretty(raw_ostream &OS, const PrintingPolicy &Policy) const {
     return cast<HIPManagedAttr>(this)->printPretty(OS, Policy);
   case attr::HLSLNumThreads:
     return cast<HLSLNumThreadsAttr>(this)->printPretty(OS, Policy);
+  case attr::HLSLSV_GroupIndex:
+    return cast<HLSLSV_GroupIndexAttr>(this)->printPretty(OS, Policy);
   case attr::Hot:
     return cast<HotAttr>(this)->printPretty(OS, Policy);
   case attr::IBAction:
@@ -33646,6 +33889,8 @@ void Attr::printPretty(raw_ostream &OS, const PrintingPolicy &Policy) const {
     return cast<NoMips16Attr>(this)->printPretty(OS, Policy);
   case attr::NoProfileFunction:
     return cast<NoProfileFunctionAttr>(this)->printPretty(OS, Policy);
+  case attr::NoRandomizeLayout:
+    return cast<NoRandomizeLayoutAttr>(this)->printPretty(OS, Policy);
   case attr::NoReturn:
     return cast<NoReturnAttr>(this)->printPretty(OS, Policy);
   case attr::NoSanitize:
@@ -33824,6 +34069,8 @@ void Attr::printPretty(raw_ostream &OS, const PrintingPolicy &Policy) const {
     return cast<PureAttr>(this)->printPretty(OS, Policy);
   case attr::RISCVInterrupt:
     return cast<RISCVInterruptAttr>(this)->printPretty(OS, Policy);
+  case attr::RandomizeLayout:
+    return cast<RandomizeLayoutAttr>(this)->printPretty(OS, Policy);
   case attr::RegCall:
     return cast<RegCallAttr>(this)->printPretty(OS, Policy);
   case attr::Reinitializes:

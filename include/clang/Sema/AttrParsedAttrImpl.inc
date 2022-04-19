@@ -5583,6 +5583,50 @@ bool isParamExpr(size_t N) const override {
 static const ParsedAttrInfoHLSLNumThreads Instance;
 };
 const ParsedAttrInfoHLSLNumThreads ParsedAttrInfoHLSLNumThreads::Instance;
+static constexpr ParsedAttrInfo::Spelling HLSLSV_GroupIndexSpellings[] = {
+  {AttributeCommonInfo::AS_HLSLSemantic, "SV_GroupIndex"},
+};
+struct ParsedAttrInfoHLSLSV_GroupIndex final : public ParsedAttrInfo {
+  constexpr ParsedAttrInfoHLSLSV_GroupIndex() : ParsedAttrInfo(
+    /*AttrKind=*/ParsedAttr::AT_HLSLSV_GroupIndex,
+    /*NumArgs=*/0,
+    /*OptArgs=*/0,
+    /*NumArgMembers=*/0,
+    /*HasCustomParsing=*/0,
+    /*AcceptsExprPack=*/0,
+    /*IsTargetSpecific=*/0,
+    /*IsType=*/0,
+    /*IsStmt=*/0,
+    /*IsKnownToGCC=*/0,
+    /*IsSupportedByPragmaAttribute=*/0,
+    /*Spellings=*/HLSLSV_GroupIndexSpellings,
+    /*ArgNames=*/{}) {}
+bool diagAppertainsToDecl(Sema &S, const ParsedAttr &Attr, const Decl *D) const override {
+  if (!isa<ParmVarDecl>(D) && !isGlobalVar(D)) {
+    S.Diag(Attr.getLoc(), diag::warn_attribute_wrong_decl_type_str)
+      << Attr << "parameters and global variables";
+    return false;
+  }
+  return true;
+}
+
+bool diagAppertainsToStmt(Sema &S, const ParsedAttr &AL, const Stmt *St) const override {
+  S.Diag(AL.getLoc(), diag::err_decl_attribute_invalid_on_stmt)
+    << AL << St->getBeginLoc();
+  return false;
+}
+
+bool acceptsLangOpts(const LangOptions &LangOpts) const override {
+  return LangOpts.HLSL;
+}
+
+bool isParamExpr(size_t N) const override {
+  return false;
+}
+
+static const ParsedAttrInfoHLSLSV_GroupIndex Instance;
+};
+const ParsedAttrInfoHLSLSV_GroupIndex ParsedAttrInfoHLSLSV_GroupIndex::Instance;
 static constexpr ParsedAttrInfo::Spelling HotSpellings[] = {
   {AttributeCommonInfo::AS_GNU, "hot"},
   {AttributeCommonInfo::AS_CXX11, "gnu::hot"},
@@ -8292,6 +8336,67 @@ bool isParamExpr(size_t N) const override {
 static const ParsedAttrInfoNoProfileFunction Instance;
 };
 const ParsedAttrInfoNoProfileFunction ParsedAttrInfoNoProfileFunction::Instance;
+static constexpr ParsedAttrInfo::Spelling NoRandomizeLayoutSpellings[] = {
+  {AttributeCommonInfo::AS_GNU, "no_randomize_layout"},
+  {AttributeCommonInfo::AS_CXX11, "gnu::no_randomize_layout"},
+  {AttributeCommonInfo::AS_C2x, "gnu::no_randomize_layout"},
+};
+struct ParsedAttrInfoNoRandomizeLayout final : public ParsedAttrInfo {
+  constexpr ParsedAttrInfoNoRandomizeLayout() : ParsedAttrInfo(
+    /*AttrKind=*/ParsedAttr::AT_NoRandomizeLayout,
+    /*NumArgs=*/0,
+    /*OptArgs=*/0,
+    /*NumArgMembers=*/0,
+    /*HasCustomParsing=*/0,
+    /*AcceptsExprPack=*/0,
+    /*IsTargetSpecific=*/0,
+    /*IsType=*/0,
+    /*IsStmt=*/0,
+    /*IsKnownToGCC=*/1,
+    /*IsSupportedByPragmaAttribute=*/1,
+    /*Spellings=*/NoRandomizeLayoutSpellings,
+    /*ArgNames=*/{}) {}
+bool diagAppertainsToDecl(Sema &S, const ParsedAttr &Attr, const Decl *D) const override {
+  if (!isa<RecordDecl>(D)) {
+    S.Diag(Attr.getLoc(), diag::warn_attribute_wrong_decl_type_str)
+      << Attr << "structs, unions, and classes";
+    return false;
+  }
+  return true;
+}
+
+bool diagAppertainsToStmt(Sema &S, const ParsedAttr &AL, const Stmt *St) const override {
+  S.Diag(AL.getLoc(), diag::err_decl_attribute_invalid_on_stmt)
+    << AL << St->getBeginLoc();
+  return false;
+}
+
+  using ParsedAttrInfo::diagMutualExclusion;
+
+  bool diagMutualExclusion(Sema &S, const ParsedAttr &AL, const Decl *D) const override {
+    if (const auto *A = D->getAttr<RandomizeLayoutAttr>()) {
+      S.Diag(AL.getLoc(), diag::err_attributes_are_not_compatible) << AL << A;
+      S.Diag(A->getLocation(), diag::note_conflicting_attribute);      
+return false;
+    }
+    return true;
+  }
+
+bool acceptsLangOpts(const LangOptions &LangOpts) const override {
+  return (!LangOpts.CPlusPlus);
+}
+
+void getPragmaAttributeMatchRules(llvm::SmallVectorImpl<std::pair<attr::SubjectMatchRule, bool>> &MatchRules, const LangOptions &LangOpts) const override {
+  MatchRules.push_back(std::make_pair(attr::SubjectMatchRule_record, /*IsSupported=*/true));
+}
+
+bool isParamExpr(size_t N) const override {
+  return false;
+}
+
+static const ParsedAttrInfoNoRandomizeLayout Instance;
+};
+const ParsedAttrInfoNoRandomizeLayout ParsedAttrInfoNoRandomizeLayout::Instance;
 static constexpr ParsedAttrInfo::Spelling NoReturnSpellings[] = {
   {AttributeCommonInfo::AS_GNU, "noreturn"},
   {AttributeCommonInfo::AS_CXX11, "gnu::noreturn"},
@@ -11947,6 +12052,67 @@ bool isParamExpr(size_t N) const override {
 static const ParsedAttrInfoPure Instance;
 };
 const ParsedAttrInfoPure ParsedAttrInfoPure::Instance;
+static constexpr ParsedAttrInfo::Spelling RandomizeLayoutSpellings[] = {
+  {AttributeCommonInfo::AS_GNU, "randomize_layout"},
+  {AttributeCommonInfo::AS_CXX11, "gnu::randomize_layout"},
+  {AttributeCommonInfo::AS_C2x, "gnu::randomize_layout"},
+};
+struct ParsedAttrInfoRandomizeLayout final : public ParsedAttrInfo {
+  constexpr ParsedAttrInfoRandomizeLayout() : ParsedAttrInfo(
+    /*AttrKind=*/ParsedAttr::AT_RandomizeLayout,
+    /*NumArgs=*/0,
+    /*OptArgs=*/0,
+    /*NumArgMembers=*/0,
+    /*HasCustomParsing=*/0,
+    /*AcceptsExprPack=*/0,
+    /*IsTargetSpecific=*/0,
+    /*IsType=*/0,
+    /*IsStmt=*/0,
+    /*IsKnownToGCC=*/1,
+    /*IsSupportedByPragmaAttribute=*/1,
+    /*Spellings=*/RandomizeLayoutSpellings,
+    /*ArgNames=*/{}) {}
+bool diagAppertainsToDecl(Sema &S, const ParsedAttr &Attr, const Decl *D) const override {
+  if (!isa<RecordDecl>(D)) {
+    S.Diag(Attr.getLoc(), diag::warn_attribute_wrong_decl_type_str)
+      << Attr << "structs, unions, and classes";
+    return false;
+  }
+  return true;
+}
+
+bool diagAppertainsToStmt(Sema &S, const ParsedAttr &AL, const Stmt *St) const override {
+  S.Diag(AL.getLoc(), diag::err_decl_attribute_invalid_on_stmt)
+    << AL << St->getBeginLoc();
+  return false;
+}
+
+  using ParsedAttrInfo::diagMutualExclusion;
+
+  bool diagMutualExclusion(Sema &S, const ParsedAttr &AL, const Decl *D) const override {
+    if (const auto *A = D->getAttr<NoRandomizeLayoutAttr>()) {
+      S.Diag(AL.getLoc(), diag::err_attributes_are_not_compatible) << AL << A;
+      S.Diag(A->getLocation(), diag::note_conflicting_attribute);      
+return false;
+    }
+    return true;
+  }
+
+bool acceptsLangOpts(const LangOptions &LangOpts) const override {
+  return (!LangOpts.CPlusPlus);
+}
+
+void getPragmaAttributeMatchRules(llvm::SmallVectorImpl<std::pair<attr::SubjectMatchRule, bool>> &MatchRules, const LangOptions &LangOpts) const override {
+  MatchRules.push_back(std::make_pair(attr::SubjectMatchRule_record, /*IsSupported=*/true));
+}
+
+bool isParamExpr(size_t N) const override {
+  return false;
+}
+
+static const ParsedAttrInfoRandomizeLayout Instance;
+};
+const ParsedAttrInfoRandomizeLayout ParsedAttrInfoRandomizeLayout::Instance;
 static constexpr ParsedAttrInfo::Spelling RegCallSpellings[] = {
   {AttributeCommonInfo::AS_GNU, "regcall"},
   {AttributeCommonInfo::AS_CXX11, "gnu::regcall"},
@@ -15909,6 +16075,7 @@ static const ParsedAttrInfo *AttrInfoMap[] = {
 &ParsedAttrInfoGuardedVar::Instance,
 &ParsedAttrInfoHIPManaged::Instance,
 &ParsedAttrInfoHLSLNumThreads::Instance,
+&ParsedAttrInfoHLSLSV_GroupIndex::Instance,
 &ParsedAttrInfoHot::Instance,
 &ParsedAttrInfoIBAction::Instance,
 &ParsedAttrInfoIBOutlet::Instance,
@@ -15966,6 +16133,7 @@ static const ParsedAttrInfo *AttrInfoMap[] = {
 &ParsedAttrInfoNoMicroMips::Instance,
 &ParsedAttrInfoNoMips16::Instance,
 &ParsedAttrInfoNoProfileFunction::Instance,
+&ParsedAttrInfoNoRandomizeLayout::Instance,
 &ParsedAttrInfoNoReturn::Instance,
 &ParsedAttrInfoNoSanitize::Instance,
 &ParsedAttrInfoNoSanitizeSpecific::Instance,
@@ -16047,6 +16215,7 @@ static const ParsedAttrInfo *AttrInfoMap[] = {
 &ParsedAttrInfoPtr32::Instance,
 &ParsedAttrInfoPtr64::Instance,
 &ParsedAttrInfoPure::Instance,
+&ParsedAttrInfoRandomizeLayout::Instance,
 &ParsedAttrInfoRegCall::Instance,
 &ParsedAttrInfoRegparm::Instance,
 &ParsedAttrInfoReinitializes::Instance,
@@ -16461,6 +16630,14 @@ static bool DiagnoseMutualExclusions(Sema &S, const NamedDecl *D, const Attr *A)
     }
     return true;
   }
+  if (const auto *Second = dyn_cast<NoRandomizeLayoutAttr>(A)) {
+    if (const auto *First = D->getAttr<RandomizeLayoutAttr>()) {
+      S.Diag(First->getLocation(), diag::err_attributes_are_not_compatible) << First << Second;
+      S.Diag(Second->getLocation(), diag::note_conflicting_attribute);
+      return false;
+    }
+    return true;
+  }
   if (const auto *Second = dyn_cast<NoSpeculativeLoadHardeningAttr>(A)) {
     if (const auto *First = D->getAttr<SpeculativeLoadHardeningAttr>()) {
       S.Diag(First->getLocation(), diag::err_attributes_are_not_compatible) << First << Second;
@@ -16487,6 +16664,14 @@ static bool DiagnoseMutualExclusions(Sema &S, const NamedDecl *D, const Attr *A)
   }
   if (const auto *Second = dyn_cast<PointerAttr>(A)) {
     if (const auto *First = D->getAttr<OwnerAttr>()) {
+      S.Diag(First->getLocation(), diag::err_attributes_are_not_compatible) << First << Second;
+      S.Diag(Second->getLocation(), diag::note_conflicting_attribute);
+      return false;
+    }
+    return true;
+  }
+  if (const auto *Second = dyn_cast<RandomizeLayoutAttr>(A)) {
+    if (const auto *First = D->getAttr<NoRandomizeLayoutAttr>()) {
       S.Diag(First->getLocation(), diag::err_attributes_are_not_compatible) << First << Second;
       S.Diag(Second->getLocation(), diag::note_conflicting_attribute);
       return false;

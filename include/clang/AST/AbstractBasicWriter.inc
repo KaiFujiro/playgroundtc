@@ -1199,6 +1199,12 @@ public:
     return;
     }
 
+    case TemplateName::UsingTemplate: {
+    const UsingShadowDecl* foundDecl = ( node.getAsUsingShadowDecl() );
+    subW.find("foundDecl").writeUsingShadowDeclRef(foundDecl);
+    return;
+    }
+
     case TemplateName::OverloadedTemplate: {
     llvm::ArrayRef<const NamedDecl*> overloads = ( node.getAsOverloadedTemplate()->decls() );
     subW.find("overloads").writeArray(overloads);

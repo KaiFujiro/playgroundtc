@@ -476,6 +476,10 @@
   bool VisitHLSLNumThreadsAttr(HLSLNumThreadsAttr *A) {
     return true; 
   }
+  bool TraverseHLSLSV_GroupIndexAttr(HLSLSV_GroupIndexAttr *A);
+  bool VisitHLSLSV_GroupIndexAttr(HLSLSV_GroupIndexAttr *A) {
+    return true; 
+  }
   bool TraverseHotAttr(HotAttr *A);
   bool VisitHotAttr(HotAttr *A) {
     return true; 
@@ -710,6 +714,10 @@
   }
   bool TraverseNoProfileFunctionAttr(NoProfileFunctionAttr *A);
   bool VisitNoProfileFunctionAttr(NoProfileFunctionAttr *A) {
+    return true; 
+  }
+  bool TraverseNoRandomizeLayoutAttr(NoRandomizeLayoutAttr *A);
+  bool VisitNoRandomizeLayoutAttr(NoRandomizeLayoutAttr *A) {
     return true; 
   }
   bool TraverseNoReturnAttr(NoReturnAttr *A);
@@ -1066,6 +1074,10 @@
   }
   bool TraverseRISCVInterruptAttr(RISCVInterruptAttr *A);
   bool VisitRISCVInterruptAttr(RISCVInterruptAttr *A) {
+    return true; 
+  }
+  bool TraverseRandomizeLayoutAttr(RandomizeLayoutAttr *A);
+  bool VisitRandomizeLayoutAttr(RandomizeLayoutAttr *A) {
     return true; 
   }
   bool TraverseRegCallAttr(RegCallAttr *A);
@@ -2570,6 +2582,15 @@ bool VISITORCLASS<Derived>::TraverseHLSLNumThreadsAttr(HLSLNumThreadsAttr *A) {
 }
 
 template <typename Derived>
+bool VISITORCLASS<Derived>::TraverseHLSLSV_GroupIndexAttr(HLSLSV_GroupIndexAttr *A) {
+  if (!getDerived().VisitAttr(A))
+    return false;
+  if (!getDerived().VisitHLSLSV_GroupIndexAttr(A))
+    return false;
+  return true;
+}
+
+template <typename Derived>
 bool VISITORCLASS<Derived>::TraverseHotAttr(HotAttr *A) {
   if (!getDerived().VisitAttr(A))
     return false;
@@ -3111,6 +3132,15 @@ bool VISITORCLASS<Derived>::TraverseNoProfileFunctionAttr(NoProfileFunctionAttr 
   if (!getDerived().VisitAttr(A))
     return false;
   if (!getDerived().VisitNoProfileFunctionAttr(A))
+    return false;
+  return true;
+}
+
+template <typename Derived>
+bool VISITORCLASS<Derived>::TraverseNoRandomizeLayoutAttr(NoRandomizeLayoutAttr *A) {
+  if (!getDerived().VisitAttr(A))
+    return false;
+  if (!getDerived().VisitNoRandomizeLayoutAttr(A))
     return false;
   return true;
 }
@@ -3991,6 +4021,15 @@ bool VISITORCLASS<Derived>::TraverseRISCVInterruptAttr(RISCVInterruptAttr *A) {
   if (!getDerived().VisitAttr(A))
     return false;
   if (!getDerived().VisitRISCVInterruptAttr(A))
+    return false;
+  return true;
+}
+
+template <typename Derived>
+bool VISITORCLASS<Derived>::TraverseRandomizeLayoutAttr(RandomizeLayoutAttr *A) {
+  if (!getDerived().VisitAttr(A))
+    return false;
+  if (!getDerived().VisitRandomizeLayoutAttr(A))
     return false;
   return true;
 }
@@ -5042,6 +5081,8 @@ bool VISITORCLASS<Derived>::TraverseAttr(Attr *A) {
       return getDerived().TraverseHIPManagedAttr(cast<HIPManagedAttr>(A));
     case attr::HLSLNumThreads:
       return getDerived().TraverseHLSLNumThreadsAttr(cast<HLSLNumThreadsAttr>(A));
+    case attr::HLSLSV_GroupIndex:
+      return getDerived().TraverseHLSLSV_GroupIndexAttr(cast<HLSLSV_GroupIndexAttr>(A));
     case attr::Hot:
       return getDerived().TraverseHotAttr(cast<HotAttr>(A));
     case attr::IBAction:
@@ -5160,6 +5201,8 @@ bool VISITORCLASS<Derived>::TraverseAttr(Attr *A) {
       return getDerived().TraverseNoMips16Attr(cast<NoMips16Attr>(A));
     case attr::NoProfileFunction:
       return getDerived().TraverseNoProfileFunctionAttr(cast<NoProfileFunctionAttr>(A));
+    case attr::NoRandomizeLayout:
+      return getDerived().TraverseNoRandomizeLayoutAttr(cast<NoRandomizeLayoutAttr>(A));
     case attr::NoReturn:
       return getDerived().TraverseNoReturnAttr(cast<NoReturnAttr>(A));
     case attr::NoSanitize:
@@ -5338,6 +5381,8 @@ bool VISITORCLASS<Derived>::TraverseAttr(Attr *A) {
       return getDerived().TraversePureAttr(cast<PureAttr>(A));
     case attr::RISCVInterrupt:
       return getDerived().TraverseRISCVInterruptAttr(cast<RISCVInterruptAttr>(A));
+    case attr::RandomizeLayout:
+      return getDerived().TraverseRandomizeLayoutAttr(cast<RandomizeLayoutAttr>(A));
     case attr::RegCall:
       return getDerived().TraverseRegCallAttr(cast<RegCallAttr>(A));
     case attr::Reinitializes:
