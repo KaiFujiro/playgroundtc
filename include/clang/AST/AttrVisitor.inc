@@ -480,6 +480,10 @@
   bool VisitHLSLSV_GroupIndexAttr(HLSLSV_GroupIndexAttr *A) {
     return true; 
   }
+  bool TraverseHLSLShaderAttr(HLSLShaderAttr *A);
+  bool VisitHLSLShaderAttr(HLSLShaderAttr *A) {
+    return true; 
+  }
   bool TraverseHotAttr(HotAttr *A);
   bool VisitHotAttr(HotAttr *A) {
     return true; 
@@ -2586,6 +2590,15 @@ bool VISITORCLASS<Derived>::TraverseHLSLSV_GroupIndexAttr(HLSLSV_GroupIndexAttr 
   if (!getDerived().VisitAttr(A))
     return false;
   if (!getDerived().VisitHLSLSV_GroupIndexAttr(A))
+    return false;
+  return true;
+}
+
+template <typename Derived>
+bool VISITORCLASS<Derived>::TraverseHLSLShaderAttr(HLSLShaderAttr *A) {
+  if (!getDerived().VisitAttr(A))
+    return false;
+  if (!getDerived().VisitHLSLShaderAttr(A))
     return false;
   return true;
 }
@@ -5083,6 +5096,8 @@ bool VISITORCLASS<Derived>::TraverseAttr(Attr *A) {
       return getDerived().TraverseHLSLNumThreadsAttr(cast<HLSLNumThreadsAttr>(A));
     case attr::HLSLSV_GroupIndex:
       return getDerived().TraverseHLSLSV_GroupIndexAttr(cast<HLSLSV_GroupIndexAttr>(A));
+    case attr::HLSLShader:
+      return getDerived().TraverseHLSLShaderAttr(cast<HLSLShaderAttr>(A));
     case attr::Hot:
       return getDerived().TraverseHotAttr(cast<HotAttr>(A));
     case attr::IBAction:

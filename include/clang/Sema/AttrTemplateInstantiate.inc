@@ -607,6 +607,10 @@ Attr *instantiateTemplateAttribute(const Attr *At, ASTContext &C, Sema &S,
       const auto *A = cast<HLSLSV_GroupIndexAttr>(At);
       return A->clone(C);
     }
+    case attr::HLSLShader: {
+      const auto *A = cast<HLSLShaderAttr>(At);
+      return A->clone(C);
+    }
     case attr::Hot: {
       const auto *A = cast<HotAttr>(At);
       return A->clone(C);
@@ -2012,6 +2016,9 @@ Attr *instantiateTemplateAttributeForDecl(const Attr *At,
       return nullptr;
     }
     case attr::HLSLSV_GroupIndex: {
+      return nullptr;
+    }
+    case attr::HLSLShader: {
       return nullptr;
     }
     case attr::Hot: {

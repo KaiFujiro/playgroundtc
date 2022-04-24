@@ -1225,8 +1225,8 @@ public:
     subW.find("qualifier").writeNestedNameSpecifier(qualifier);
     bool hasTemplateKeyword = ( qtn->hasTemplateKeyword() );
     subW.find("hasTemplateKeyword").writeBool(hasTemplateKeyword);
-    const TemplateDecl* declaration = ( qtn->getTemplateDecl() );
-    subW.find("declaration").writeTemplateDeclRef(declaration);
+    TemplateName underlyingTemplateName = ( qtn->getUnderlyingTemplate() );
+    subW.find("underlyingTemplateName").writeTemplateName(underlyingTemplateName);
     return;
     }
 

@@ -942,6 +942,11 @@
         return 0;
     break;
   }
+  case AT_HLSLShader: {
+    if (Name == "shader" && getSyntax() == AttributeCommonInfo::AS_Microsoft && Scope == "")
+        return 0;
+    break;
+  }
   case AT_Hot: {
     if (Name == "hot" && getSyntax() == AttributeCommonInfo::AS_GNU && Scope == "")
         return 0;

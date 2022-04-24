@@ -4419,6 +4419,54 @@ public:
   static bool classof(const Attr *A) { return A->getKind() == attr::HLSLSV_GroupIndex; }
 };
 
+class HLSLShaderAttr : public InheritableAttr {
+public:
+  enum ShaderType {
+    Pixel,
+    Vertex,
+    Geometry,
+    Hull,
+    Domain,
+    Compute,
+    RayGeneration,
+    Intersection,
+    AnyHit,
+    ClosestHit,
+    Miss,
+    Callable,
+    Mesh,
+    Amplification
+  };
+private:
+  ShaderType type;
+
+public:
+  // Factory methods
+  static HLSLShaderAttr *CreateImplicit(ASTContext &Ctx, ShaderType Type, const AttributeCommonInfo &CommonInfo = {SourceRange{}});
+  static HLSLShaderAttr *Create(ASTContext &Ctx, ShaderType Type, const AttributeCommonInfo &CommonInfo);
+  static HLSLShaderAttr *CreateImplicit(ASTContext &Ctx, ShaderType Type, SourceRange Range, AttributeCommonInfo::Syntax Syntax);
+  static HLSLShaderAttr *Create(ASTContext &Ctx, ShaderType Type, SourceRange Range, AttributeCommonInfo::Syntax Syntax);
+
+  // Constructors
+  HLSLShaderAttr(ASTContext &Ctx, const AttributeCommonInfo &CommonInfo
+              , ShaderType Type
+             );
+
+  HLSLShaderAttr *clone(ASTContext &C) const;
+  void printPretty(raw_ostream &OS,
+                   const PrintingPolicy &Policy) const;
+  const char *getSpelling() const;
+  ShaderType getType() const {
+    return type;
+  }
+
+  static bool ConvertStrToShaderType(StringRef Val, ShaderType &Out);
+  static const char *ConvertShaderTypeToStr(ShaderType Val);
+
+
+  static bool classof(const Attr *A) { return A->getKind() == attr::HLSLShader; }
+};
+
 class HotAttr : public InheritableAttr {
 public:
   enum Spelling {

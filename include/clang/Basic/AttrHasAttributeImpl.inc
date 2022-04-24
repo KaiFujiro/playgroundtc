@@ -459,6 +459,7 @@ case AttrSyntax::Declspec:
 case AttrSyntax::Microsoft:
   return llvm::StringSwitch<int>(Name)
     .Case("numthreads", 1)
+    .Case("shader", 1)
     .Case("uuid", 1)
     .Default(0);
 case AttrSyntax::Pragma:

@@ -11103,6 +11103,124 @@ const char *HLSLSV_GroupIndexAttr::getSpelling() const {
 }
 
 
+// HLSLShaderAttr implementation
+
+HLSLShaderAttr *HLSLShaderAttr::CreateImplicit(ASTContext &Ctx, ShaderType Type, const AttributeCommonInfo &CommonInfo) {
+  auto *A = new (Ctx) HLSLShaderAttr(Ctx, CommonInfo, Type);
+  A->setImplicit(true);
+  if (!A->isAttributeSpellingListCalculated() && !A->getAttrName())
+    A->setAttributeSpellingListIndex(0);
+  return A;
+}
+
+HLSLShaderAttr *HLSLShaderAttr::Create(ASTContext &Ctx, ShaderType Type, const AttributeCommonInfo &CommonInfo) {
+  auto *A = new (Ctx) HLSLShaderAttr(Ctx, CommonInfo, Type);
+  if (!A->isAttributeSpellingListCalculated() && !A->getAttrName())
+    A->setAttributeSpellingListIndex(0);
+  return A;
+}
+
+HLSLShaderAttr *HLSLShaderAttr::CreateImplicit(ASTContext &Ctx, ShaderType Type, SourceRange Range, AttributeCommonInfo::Syntax Syntax) {
+  AttributeCommonInfo I(Range, NoSemaHandlerAttribute, Syntax);
+  return CreateImplicit(Ctx, Type, I);
+}
+
+HLSLShaderAttr *HLSLShaderAttr::Create(ASTContext &Ctx, ShaderType Type, SourceRange Range, AttributeCommonInfo::Syntax Syntax) {
+  AttributeCommonInfo I(Range, NoSemaHandlerAttribute, Syntax);
+  return Create(Ctx, Type, I);
+}
+
+HLSLShaderAttr::HLSLShaderAttr(ASTContext &Ctx, const AttributeCommonInfo &CommonInfo
+              , ShaderType Type
+             )
+  : InheritableAttr(Ctx, CommonInfo, attr::HLSLShader, false, false)
+              , type(Type)
+  {
+}
+
+
+
+bool HLSLShaderAttr::ConvertStrToShaderType(StringRef Val, ShaderType &Out) {
+  Optional<ShaderType> R = llvm::StringSwitch<Optional<ShaderType>>(Val)
+    .Case("pixel", HLSLShaderAttr::Pixel)
+    .Case("vertex", HLSLShaderAttr::Vertex)
+    .Case("geometry", HLSLShaderAttr::Geometry)
+    .Case("hull", HLSLShaderAttr::Hull)
+    .Case("domain", HLSLShaderAttr::Domain)
+    .Case("compute", HLSLShaderAttr::Compute)
+    .Case("raygeneration", HLSLShaderAttr::RayGeneration)
+    .Case("intersection", HLSLShaderAttr::Intersection)
+    .Case("anyhit", HLSLShaderAttr::AnyHit)
+    .Case("closesthit", HLSLShaderAttr::ClosestHit)
+    .Case("miss", HLSLShaderAttr::Miss)
+    .Case("callable", HLSLShaderAttr::Callable)
+    .Case("mesh", HLSLShaderAttr::Mesh)
+    .Case("amplification", HLSLShaderAttr::Amplification)
+    .Default(Optional<ShaderType>());
+  if (R) {
+    Out = *R;
+      return true;
+    }
+  return false;
+}
+
+const char *HLSLShaderAttr::ConvertShaderTypeToStr(ShaderType Val) {
+  switch(Val) {
+  case HLSLShaderAttr::Pixel: return "pixel";
+  case HLSLShaderAttr::Vertex: return "vertex";
+  case HLSLShaderAttr::Geometry: return "geometry";
+  case HLSLShaderAttr::Hull: return "hull";
+  case HLSLShaderAttr::Domain: return "domain";
+  case HLSLShaderAttr::Compute: return "compute";
+  case HLSLShaderAttr::RayGeneration: return "raygeneration";
+  case HLSLShaderAttr::Intersection: return "intersection";
+  case HLSLShaderAttr::AnyHit: return "anyhit";
+  case HLSLShaderAttr::ClosestHit: return "closesthit";
+  case HLSLShaderAttr::Miss: return "miss";
+  case HLSLShaderAttr::Callable: return "callable";
+  case HLSLShaderAttr::Mesh: return "mesh";
+  case HLSLShaderAttr::Amplification: return "amplification";
+  }
+  llvm_unreachable("No enumerator with that value");
+}
+HLSLShaderAttr *HLSLShaderAttr::clone(ASTContext &C) const {
+  auto *A = new (C) HLSLShaderAttr(C, *this, type);
+  A->Inherited = Inherited;
+  A->IsPackExpansion = IsPackExpansion;
+  A->setImplicit(Implicit);
+  return A;
+}
+
+void HLSLShaderAttr::printPretty(raw_ostream &OS, const PrintingPolicy &Policy) const {
+  bool IsFirstArgument = true; (void)IsFirstArgument;
+  unsigned TrailingOmittedArgs = 0; (void)TrailingOmittedArgs;
+  switch (getAttributeSpellingListIndex()) {
+  default:
+    llvm_unreachable("Unknown attribute spelling!");
+    break;
+  case 0 : {
+    OS << "[shader";
+    DelimitAttributeArgument(OS, IsFirstArgument);
+    OS << "\"" << HLSLShaderAttr::ConvertShaderTypeToStr(getType()) << "\"";
+    if (!IsFirstArgument)
+      OS << ")";
+    OS << "]";
+    break;
+  }
+}
+}
+
+const char *HLSLShaderAttr::getSpelling() const {
+  switch (getAttributeSpellingListIndex()) {
+  default:
+    llvm_unreachable("Unknown attribute spelling!");
+    return "(No spelling)";
+  case 0:
+    return "shader";
+  }
+}
+
+
 // HotAttr implementation
 
 HotAttr *HotAttr::CreateImplicit(ASTContext &Ctx, const AttributeCommonInfo &CommonInfo) {
@@ -32347,6 +32465,8 @@ const char *Attr::getSpelling() const {
     return cast<HLSLNumThreadsAttr>(this)->getSpelling();
   case attr::HLSLSV_GroupIndex:
     return cast<HLSLSV_GroupIndexAttr>(this)->getSpelling();
+  case attr::HLSLShader:
+    return cast<HLSLShaderAttr>(this)->getSpelling();
   case attr::Hot:
     return cast<HotAttr>(this)->getSpelling();
   case attr::IBAction:
@@ -33059,6 +33179,8 @@ Attr *Attr::clone(ASTContext &C) const {
     return cast<HLSLNumThreadsAttr>(this)->clone(C);
   case attr::HLSLSV_GroupIndex:
     return cast<HLSLSV_GroupIndexAttr>(this)->clone(C);
+  case attr::HLSLShader:
+    return cast<HLSLShaderAttr>(this)->clone(C);
   case attr::Hot:
     return cast<HotAttr>(this)->clone(C);
   case attr::IBAction:
@@ -33771,6 +33893,8 @@ void Attr::printPretty(raw_ostream &OS, const PrintingPolicy &Policy) const {
     return cast<HLSLNumThreadsAttr>(this)->printPretty(OS, Policy);
   case attr::HLSLSV_GroupIndex:
     return cast<HLSLSV_GroupIndexAttr>(this)->printPretty(OS, Policy);
+  case attr::HLSLShader:
+    return cast<HLSLShaderAttr>(this)->printPretty(OS, Policy);
   case attr::Hot:
     return cast<HotAttr>(this)->printPretty(OS, Policy);
   case attr::IBAction:

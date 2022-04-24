@@ -5627,6 +5627,52 @@ bool isParamExpr(size_t N) const override {
 static const ParsedAttrInfoHLSLSV_GroupIndex Instance;
 };
 const ParsedAttrInfoHLSLSV_GroupIndex ParsedAttrInfoHLSLSV_GroupIndex::Instance;
+static constexpr ParsedAttrInfo::Spelling HLSLShaderSpellings[] = {
+  {AttributeCommonInfo::AS_Microsoft, "shader"},
+};
+static constexpr const char *HLSLShaderArgNames[] = {
+"Type",};
+struct ParsedAttrInfoHLSLShader final : public ParsedAttrInfo {
+  constexpr ParsedAttrInfoHLSLShader() : ParsedAttrInfo(
+    /*AttrKind=*/ParsedAttr::AT_HLSLShader,
+    /*NumArgs=*/1,
+    /*OptArgs=*/0,
+    /*NumArgMembers=*/1,
+    /*HasCustomParsing=*/0,
+    /*AcceptsExprPack=*/0,
+    /*IsTargetSpecific=*/0,
+    /*IsType=*/0,
+    /*IsStmt=*/0,
+    /*IsKnownToGCC=*/0,
+    /*IsSupportedByPragmaAttribute=*/0,
+    /*Spellings=*/HLSLShaderSpellings,
+    /*ArgNames=*/HLSLShaderArgNames) {}
+bool diagAppertainsToDecl(Sema &S, const ParsedAttr &Attr, const Decl *D) const override {
+  if (!isHLSLEntry(D)) {
+    S.Diag(Attr.getLoc(), diag::warn_attribute_wrong_decl_type_str)
+      << Attr << "global functions";
+    return false;
+  }
+  return true;
+}
+
+bool diagAppertainsToStmt(Sema &S, const ParsedAttr &AL, const Stmt *St) const override {
+  S.Diag(AL.getLoc(), diag::err_decl_attribute_invalid_on_stmt)
+    << AL << St->getBeginLoc();
+  return false;
+}
+
+bool acceptsLangOpts(const LangOptions &LangOpts) const override {
+  return LangOpts.HLSL;
+}
+
+bool isParamExpr(size_t N) const override {
+  return false;
+}
+
+static const ParsedAttrInfoHLSLShader Instance;
+};
+const ParsedAttrInfoHLSLShader ParsedAttrInfoHLSLShader::Instance;
 static constexpr ParsedAttrInfo::Spelling HotSpellings[] = {
   {AttributeCommonInfo::AS_GNU, "hot"},
   {AttributeCommonInfo::AS_CXX11, "gnu::hot"},
@@ -16076,6 +16122,7 @@ static const ParsedAttrInfo *AttrInfoMap[] = {
 &ParsedAttrInfoHIPManaged::Instance,
 &ParsedAttrInfoHLSLNumThreads::Instance,
 &ParsedAttrInfoHLSLSV_GroupIndex::Instance,
+&ParsedAttrInfoHLSLShader::Instance,
 &ParsedAttrInfoHot::Instance,
 &ParsedAttrInfoIBAction::Instance,
 &ParsedAttrInfoIBOutlet::Instance,

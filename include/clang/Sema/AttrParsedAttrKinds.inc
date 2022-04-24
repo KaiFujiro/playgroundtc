@@ -2244,6 +2244,10 @@ static AttributeCommonInfo::Kind getAttrKind(StringRef Name, AttributeCommonInfo
     if (memcmp(Name.data()+0, "uuid", 4) != 0)
       break;
     return AttributeCommonInfo::AT_Uuid;	 // "uuid"
+  case 6:	 // 1 string to match.
+    if (memcmp(Name.data()+0, "shader", 6) != 0)
+      break;
+    return AttributeCommonInfo::AT_HLSLShader;	 // "shader"
   case 10:	 // 1 string to match.
     if (memcmp(Name.data()+0, "numthreads", 10) != 0)
       break;

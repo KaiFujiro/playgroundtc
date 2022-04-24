@@ -309,6 +309,53 @@
     OS << " " << SA->getY();
     OS << " " << SA->getZ();
   }
+  void VisitHLSLShaderAttr(const HLSLShaderAttr *A) {
+    const auto *SA = cast<HLSLShaderAttr>(A); (void)SA;
+    switch(SA->getType()) {
+    case HLSLShaderAttr::Pixel:
+      OS << " Pixel";
+      break;
+    case HLSLShaderAttr::Vertex:
+      OS << " Vertex";
+      break;
+    case HLSLShaderAttr::Geometry:
+      OS << " Geometry";
+      break;
+    case HLSLShaderAttr::Hull:
+      OS << " Hull";
+      break;
+    case HLSLShaderAttr::Domain:
+      OS << " Domain";
+      break;
+    case HLSLShaderAttr::Compute:
+      OS << " Compute";
+      break;
+    case HLSLShaderAttr::RayGeneration:
+      OS << " RayGeneration";
+      break;
+    case HLSLShaderAttr::Intersection:
+      OS << " Intersection";
+      break;
+    case HLSLShaderAttr::AnyHit:
+      OS << " AnyHit";
+      break;
+    case HLSLShaderAttr::ClosestHit:
+      OS << " ClosestHit";
+      break;
+    case HLSLShaderAttr::Miss:
+      OS << " Miss";
+      break;
+    case HLSLShaderAttr::Callable:
+      OS << " Callable";
+      break;
+    case HLSLShaderAttr::Mesh:
+      OS << " Mesh";
+      break;
+    case HLSLShaderAttr::Amplification:
+      OS << " Amplification";
+      break;
+    }
+  }
   void VisitIBOutletCollectionAttr(const IBOutletCollectionAttr *A) {
     const auto *SA = cast<IBOutletCollectionAttr>(A); (void)SA;
     if (SA->getInterfaceLoc())    OS << " " << SA->getInterface().getAsString();

@@ -1025,10 +1025,10 @@ public:
     case TemplateName::QualifiedTemplate: {
     NestedNameSpecifier * qualifier = subR.find("qualifier").readNestedNameSpecifier();
     bool hasTemplateKeyword = subR.find("hasTemplateKeyword").readBool();
-    TemplateDecl* declaration = subR.find("declaration").readTemplateDeclRef();
+    TemplateName underlyingTemplateName = subR.find("underlyingTemplateName").readTemplateName();
     
     return ctx.getQualifiedTemplateName(qualifier, hasTemplateKeyword,
-                                        declaration);
+                                        underlyingTemplateName);
   
     }
 
