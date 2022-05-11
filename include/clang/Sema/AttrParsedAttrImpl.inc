@@ -8057,6 +8057,7 @@ static const ParsedAttrInfoNoEscape Instance;
 };
 const ParsedAttrInfoNoEscape ParsedAttrInfoNoEscape::Instance;
 static constexpr ParsedAttrInfo::Spelling NoInlineSpellings[] = {
+  {AttributeCommonInfo::AS_Keyword, "__noinline__"},
   {AttributeCommonInfo::AS_GNU, "noinline"},
   {AttributeCommonInfo::AS_CXX11, "gnu::noinline"},
   {AttributeCommonInfo::AS_C2x, "gnu::noinline"},

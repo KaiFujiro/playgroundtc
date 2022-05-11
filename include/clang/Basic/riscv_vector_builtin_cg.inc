@@ -4100,6 +4100,7 @@ case RISCVVector::BI__builtin_rvv_vslide1up_vx_m:
   break;
 case RISCVVector::BI__builtin_rvv_vslidedown_vx:
   ID = Intrinsic::riscv_vslidedown;
+  Ops.push_back(ConstantInt::get(Ops.back()->getType(), TAIL_UNDISTURBED));
   IntrinsicTypes = {ResultType, Ops.back()->getType()};
   break;
 case RISCVVector::BI__builtin_rvv_vslidedown_vx_m:
@@ -4110,6 +4111,7 @@ case RISCVVector::BI__builtin_rvv_vslidedown_vx_m:
   break;
 case RISCVVector::BI__builtin_rvv_vslideup_vx:
   ID = Intrinsic::riscv_vslideup;
+  Ops.push_back(ConstantInt::get(Ops.back()->getType(), TAIL_UNDISTURBED));
   IntrinsicTypes = {ResultType, Ops.back()->getType()};
   break;
 case RISCVVector::BI__builtin_rvv_vslideup_vx_m:

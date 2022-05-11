@@ -6032,11 +6032,15 @@ static AttributeCommonInfo::Kind getAttrKind(StringRef Name, AttributeCommonInfo
       return AttributeCommonInfo::AT_VectorCall;	 // "_vectorcall"
     }
     break;
-  case 12:	 // 3 strings to match.
+  case 12:	 // 4 strings to match.
     if (memcmp(Name.data()+0, "__", 2) != 0)
       break;
     switch (Name[2]) {
     default: break;
+    case 'n':	 // 1 string to match.
+      if (memcmp(Name.data()+3, "oinline__", 9) != 0)
+        break;
+      return AttributeCommonInfo::AT_NoInline;	 // "__noinline__"
     case 'r':	 // 1 string to match.
       if (memcmp(Name.data()+3, "ead_write", 9) != 0)
         break;

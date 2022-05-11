@@ -205,8 +205,6 @@
   __interceptor_localtime;
   __interceptor_localtime_r;
   __interceptor_lrand48_r;
-  __interceptor_lstat;
-  __interceptor_lstat64;
   __interceptor_mallinfo;
   __interceptor_malloc;
   __interceptor_malloc_stats;
@@ -370,8 +368,6 @@
   __interceptor_snprintf;
   __interceptor_sprintf;
   __interceptor_sscanf;
-  __interceptor_stat;
-  __interceptor_stat64;
   __interceptor_statfs;
   __interceptor_statfs64;
   __interceptor_statvfs;
@@ -1387,8 +1383,6 @@
   localtime;
   localtime_r;
   lrand48_r;
-  lstat;
-  lstat64;
   mallinfo;
   malloc;
   malloc_stats;
@@ -1548,8 +1542,6 @@
   snprintf;
   sprintf;
   sscanf;
-  stat;
-  stat64;
   statfs;
   statfs64;
   statvfs;

@@ -227,6 +227,7 @@ enum class Clause {
   OMPC_append_args,
   OMPC_atomic_default_mem_order,
   OMPC_bind,
+  OMPC_cancellation_construct_type,
   OMPC_capture,
   OMPC_collapse,
   OMPC_compare,
@@ -312,7 +313,7 @@ enum class Clause {
   OMPC_write,
 };
 
-static constexpr std::size_t Clause_enumSize = 94;
+static constexpr std::size_t Clause_enumSize = 95;
 
 constexpr auto OMPC_acq_rel = llvm::omp::Clause::OMPC_acq_rel;
 constexpr auto OMPC_acquire = llvm::omp::Clause::OMPC_acquire;
@@ -325,6 +326,7 @@ constexpr auto OMPC_allocator = llvm::omp::Clause::OMPC_allocator;
 constexpr auto OMPC_append_args = llvm::omp::Clause::OMPC_append_args;
 constexpr auto OMPC_atomic_default_mem_order = llvm::omp::Clause::OMPC_atomic_default_mem_order;
 constexpr auto OMPC_bind = llvm::omp::Clause::OMPC_bind;
+constexpr auto OMPC_cancellation_construct_type = llvm::omp::Clause::OMPC_cancellation_construct_type;
 constexpr auto OMPC_capture = llvm::omp::Clause::OMPC_capture;
 constexpr auto OMPC_collapse = llvm::omp::Clause::OMPC_collapse;
 constexpr auto OMPC_compare = llvm::omp::Clause::OMPC_compare;
@@ -409,6 +411,20 @@ constexpr auto OMPC_uses_allocators = llvm::omp::Clause::OMPC_uses_allocators;
 constexpr auto OMPC_when = llvm::omp::Clause::OMPC_when;
 constexpr auto OMPC_write = llvm::omp::Clause::OMPC_write;
 
+enum class CancellationConstructType {
+  OMP_CANCELLATION_CONSTRUCT_Parallel=1,
+  OMP_CANCELLATION_CONSTRUCT_Loop=2,
+  OMP_CANCELLATION_CONSTRUCT_Sections=3,
+  OMP_CANCELLATION_CONSTRUCT_Taskgroup=4,
+  OMP_CANCELLATION_CONSTRUCT_None=5,
+};
+
+constexpr auto OMP_CANCELLATION_CONSTRUCT_Parallel = llvm::omp::CancellationConstructType::OMP_CANCELLATION_CONSTRUCT_Parallel;
+constexpr auto OMP_CANCELLATION_CONSTRUCT_Loop = llvm::omp::CancellationConstructType::OMP_CANCELLATION_CONSTRUCT_Loop;
+constexpr auto OMP_CANCELLATION_CONSTRUCT_Sections = llvm::omp::CancellationConstructType::OMP_CANCELLATION_CONSTRUCT_Sections;
+constexpr auto OMP_CANCELLATION_CONSTRUCT_Taskgroup = llvm::omp::CancellationConstructType::OMP_CANCELLATION_CONSTRUCT_Taskgroup;
+constexpr auto OMP_CANCELLATION_CONSTRUCT_None = llvm::omp::CancellationConstructType::OMP_CANCELLATION_CONSTRUCT_None;
+
 enum class MemoryOrderKind {
   OMP_MEMORY_ORDER_SeqCst=1,
   OMP_MEMORY_ORDER_AcqRel=2,
@@ -477,6 +493,8 @@ llvm::StringRef getOpenMPClauseName(Clause C);
 /// Return true if \p C is a valid clause for \p D in version \p Version.
 bool isAllowedClauseForDirective(Directive D, Clause C, unsigned Version);
 
+CancellationConstructType getCancellationConstructType(StringRef);
+llvm::StringRef getOpenMPCancellationConstructTypeName(CancellationConstructType);
 MemoryOrderKind getMemoryOrderKind(StringRef);
 llvm::StringRef getOpenMPMemoryOrderKindName(MemoryOrderKind);
 OrderKind getOrderKind(StringRef);

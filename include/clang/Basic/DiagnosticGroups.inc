@@ -310,576 +310,578 @@ static const int16_t DiagArrays[] = {
   /* DiagArray360 */ diag::warn_header_guard, -1,
   /* DiagArray361 */ diag::warn_using_directive_in_header, -1,
   /* DiagArray362 */ diag::warn_ignored_hip_only_option, -1,
-  /* DiagArray363 */ diag::warn_condition_is_idiomatic_assignment, -1,
-  /* DiagArray364 */ diag::ext_cannot_use_trivial_abi, diag::warn_alias_to_weak_alias, diag::warn_alias_with_section, diag::warn_aligned_attr_underaligned, diag::warn_attr_abi_tag_namespace, diag::warn_attribute_after_definition_ignored, diag::warn_attribute_cmse_entry_static, diag::warn_attribute_dllexport_explicit_instantiation_def, diag::warn_attribute_has_no_effect_on_compile_time_if, diag::warn_attribute_has_no_effect_on_infinite_loop, diag::warn_attribute_iboutlet, diag::warn_attribute_ignored, diag::warn_attribute_ignored_for_field_of_type, diag::warn_attribute_ignored_no_calls_in_stmt, diag::warn_attribute_ignored_on_inline, diag::warn_attribute_ignored_on_non_definition, diag::warn_attribute_invalid_on_definition, diag::warn_attribute_no_decl, diag::warn_attribute_nonnull_no_pointers, diag::warn_attribute_nonnull_parm_no_args, diag::warn_attribute_not_on_decl, diag::warn_attribute_pointer_or_reference_only, diag::warn_attribute_pointers_only, diag::warn_attribute_precede_definition, diag::warn_attribute_return_pointers_only, diag::warn_attribute_return_pointers_refs_only, diag::warn_attribute_sentinel_named_arguments, diag::warn_attribute_sentinel_not_variadic, diag::warn_attribute_type_not_supported, diag::warn_attribute_unknown_visibility, diag::warn_attribute_void_function_method, diag::warn_attribute_weak_on_field, diag::warn_attribute_weak_on_local, diag::warn_attribute_wrong_decl_type, diag::warn_attribute_wrong_decl_type_str, diag::warn_attributes_likelihood_ifstmt_conflict, diag::warn_block_literal_attributes_on_omitted_return_type, diag::warn_cconv_unsupported, diag::warn_cxx11_gnu_attribute_on_type, diag::warn_declspec_allocator_nonpointer, diag::warn_declspec_attribute_ignored, diag::warn_deprecated_anonymous_namespace, diag::warn_deprecated_ignored_on_using, diag::warn_dllimport_dropped_from_inline_function, diag::warn_duplicate_attribute, diag::warn_duplicate_attribute_exact, diag::warn_function_attribute_ignored_in_stmt, diag::warn_function_stmt_attribute_precedence, diag::warn_gc_attribute_weak_on_local, diag::warn_gnu_inline_attribute_requires_inline, diag::warn_ignored_ms_inheritance, diag::warn_ignored_objc_externally_retained, diag::warn_import_on_definition, diag::warn_internal_linkage_local_storage, diag::warn_interrupt_attribute_invalid, diag::warn_microsoft_qualifiers_ignored, diag::warn_mig_server_routine_does_not_return_kern_return_t, diag::warn_mismatched_import, diag::warn_mmap_unknown_attribute, diag::warn_nocf_check_attribute_ignored, diag::warn_noderef_on_non_pointer_or_array, diag::warn_nothrow_attribute_ignored, diag::warn_ns_attribute_wrong_parameter_type, diag::warn_ns_attribute_wrong_return_type, diag::warn_objc_direct_ignored, diag::warn_objc_direct_property_ignored, diag::warn_opencl_attr_deprecated_ignored, diag::warn_require_const_init_added_too_late, diag::warn_riscv_repeated_interrupt_attribute, diag::warn_sycl_kernel_invalid_template_param_type, diag::warn_sycl_kernel_num_of_function_params, diag::warn_sycl_kernel_num_of_template_params, diag::warn_sycl_kernel_return_type, diag::warn_transparent_union_attribute_field_size_align, diag::warn_transparent_union_attribute_floating, diag::warn_transparent_union_attribute_not_definition, diag::warn_transparent_union_attribute_zero_fields, diag::warn_type_attribute_wrong_type, diag::warn_unhandled_ms_attribute_ignored, diag::warn_unsupported_target_attribute, diag::warn_wrong_clang_attr_namespace, -1,
-  /* DiagArray365 */ diag::warn_missing_sdksettings_for_availability_checking, -1,
-  /* DiagArray366 */ diag::warn_drv_unsupported_opt_for_target, diag::warn_ignored_gcc_optimization, -1,
-  /* DiagArray367 */ diag::warn_pragma_intrinsic_builtin, -1,
-  /* DiagArray368 */ diag::warn_pragma_optimize, -1,
-  /* DiagArray369 */ diag::warn_pragma_align_expected_equal, diag::warn_pragma_align_invalid_option, diag::warn_pragma_comment_ignored, diag::warn_pragma_debug_missing_argument, diag::warn_pragma_debug_unexpected_command, diag::warn_pragma_debug_unknown_module, diag::warn_pragma_expected_action_or_r_paren, diag::warn_pragma_expected_colon, diag::warn_pragma_expected_colon_r_paren, diag::warn_pragma_expected_comma, diag::warn_pragma_expected_identifier, diag::warn_pragma_expected_init_seg, diag::warn_pragma_expected_integer, diag::warn_pragma_expected_lparen, diag::warn_pragma_expected_non_wide_string, diag::warn_pragma_expected_predicate, diag::warn_pragma_expected_punc, diag::warn_pragma_expected_rparen, diag::warn_pragma_expected_section_label_or_name, diag::warn_pragma_expected_section_name, diag::warn_pragma_expected_section_push_pop_or_name, diag::warn_pragma_expected_string, diag::warn_pragma_extra_tokens_at_eol, diag::warn_pragma_force_cuda_host_device_bad_arg, diag::warn_pragma_fp_ignored, diag::warn_pragma_init_seg_unsupported_target, diag::warn_pragma_invalid_action, diag::warn_pragma_invalid_argument, diag::warn_pragma_invalid_specific_action, diag::warn_pragma_missing_argument, diag::warn_pragma_ms_fenv_access, diag::warn_pragma_ms_struct, diag::warn_pragma_options_align_reset_failed, diag::warn_pragma_options_expected_align, diag::warn_pragma_pack_invalid_alignment, diag::warn_pragma_pack_malformed, diag::warn_pragma_pop_failed, diag::warn_pragma_pop_macro_no_push, diag::warn_pragma_unknown_extension, diag::warn_pragma_unsupported_action, diag::warn_pragma_unsupported_extension, diag::warn_pragma_unused_expected_var, diag::warn_pragma_unused_expected_var_arg, diag::warn_pragma_unused_undeclared_var, diag::warn_stdc_unknown_rounding_mode, -1,
-  /* DiagArray370 */ diag::warn_arc_lifetime_result_type, diag::warn_block_literal_qualifiers_on_omitted_return_type, diag::warn_qual_return_type, diag::warn_typecheck_function_qualifiers_ignored, -1,
-  /* DiagArray371 */ diag::warn_typecheck_reference_qualifiers, -1,
-  /* DiagArray373 */ diag::warn_auto_implicit_atomic_property, diag::warn_implicit_atomic_property, -1,
-  /* DiagArray374 */ diag::warn_impcast_integer_float_precision_constant, -1,
-  /* DiagArray375 */ diag::warn_impcast_floating_point_to_bool, -1,
-  /* DiagArray376 */ diag::ext_implicit_exception_spec_mismatch, -1,
-  /* DiagArray377 */ diag::warn_unannotated_fallthrough, -1,
-  /* DiagArray378 */ diag::warn_unannotated_fallthrough_per_function, -1,
-  /* DiagArray379 */ diag::warn_impcast_fixed_point_range, -1,
-  /* DiagArray380 */ diag::warn_impcast_float_precision, diag::warn_impcast_float_result_precision, -1,
-  /* DiagArray381 */ diag::ext_implicit_function_decl_c99, diag::ext_implicit_lib_function_decl, diag::ext_implicit_lib_function_decl_c99, diag::warn_builtin_unknown, diag::warn_implicit_function_decl, -1,
-  /* DiagArray382 */ diag::ext_missing_type_specifier, -1,
-  /* DiagArray383 */ diag::warn_impcast_high_order_zero_bits, diag::warn_impcast_integer_precision, -1,
-  /* DiagArray384 */ diag::warn_impcast_integer_float_precision, -1,
-  /* DiagArray385 */ diag::warn_implicitly_retains_self, -1,
-  /* DiagArray386 */ diag::ext_integer_literal_too_large_for_signed, -1,
-  /* DiagArray388 */ diag::ext_pp_import_directive, -1,
-  /* DiagArray389 */ diag::warn_inaccessible_base_class, -1,
-  /* DiagArray390 */ diag::pp_include_next_absolute_path, -1,
-  /* DiagArray391 */ diag::pp_include_next_in_primary, -1,
-  /* DiagArray392 */ diag::warn_deep_exception_specs_differ, diag::warn_incompatible_exception_specs, -1,
-  /* DiagArray393 */ diag::ext_typecheck_convert_incompatible_function_pointer, -1,
-  /* DiagArray394 */ diag::warn_redecl_library_builtin, -1,
-  /* DiagArray395 */ diag::warn_cxx_ms_struct, diag::warn_npot_ms_struct, -1,
-  /* DiagArray396 */ diag::ext_typecheck_convert_incompatible_pointer, -1,
-  /* DiagArray397 */ diag::ext_nested_pointer_qualifier_mismatch, diag::ext_typecheck_convert_discards_qualifiers, diag::warn_bad_cxx_cast_nested_pointer_addr_space, -1,
-  /* DiagArray398 */ diag::warn_property_types_are_incompatible, -1,
-  /* DiagArray399 */ diag::warn_incompatible_sysroot, -1,
-  /* DiagArray400 */ diag::warn_mmap_incomplete_framework_module_declaration, -1,
-  /* DiagArray401 */ diag::warn_undef_method_impl, -1,
-  /* DiagArray403 */ diag::warn_implicit_decl_no_jmp_buf, -1,
-  /* DiagArray404 */ diag::warn_missing_submodule, diag::warn_mmap_umbrella_dir_not_found, diag::warn_uncovered_module_header, -1,
-  /* DiagArray405 */ diag::warn_redeclaration_without_attribute_prev_attribute_ignored, diag::warn_redeclaration_without_import_attribute, -1,
-  /* DiagArray406 */ diag::warn_inconsistent_destructor_marked_not_override_overriding, -1,
-  /* DiagArray407 */ diag::warn_inconsistent_function_marked_not_override_overriding, -1,
-  /* DiagArray408 */ diag::ext_increment_bool, -1,
-  /* DiagArray409 */ diag::warn_infinite_recursive_function, -1,
-  /* DiagArray411 */ diag::ext_initializer_overrides, diag::warn_initializer_overrides, -1,
-  /* DiagArray412 */ diag::ext_out_of_line_qualified_id_type_names_constructor, -1,
-  /* DiagArray414 */ diag::warn_fe_inline_asm, -1,
-  /* DiagArray415 */ diag::warn_inline_namespace_reopened_noninline, -1,
-  /* DiagArray416 */ diag::ext_operator_new_delete_declared_inline, -1,
-  /* DiagArray417 */ diag::warn_explicit_instantiation_after_specialization, -1,
-  /* DiagArray418 */ diag::ext_typecheck_convert_int_pointer, diag::ext_typecheck_convert_pointer_int, -1,
-  /* DiagArray420 */ diag::warn_enum_constant_in_bool_context, diag::warn_left_shift_in_bool_context, -1,
-  /* DiagArray421 */ diag::warn_int_to_pointer_cast, -1,
-  /* DiagArray422 */ diag::warn_int_to_void_pointer_cast, -1,
-  /* DiagArray423 */ diag::warn_integer_constant_overflow, -1,
-  /* DiagArray424 */ diag::warn_anyx86_interrupt_regsave, -1,
-  /* DiagArray425 */ diag::warn_drv_missing_plugin_arg, diag::warn_drv_missing_plugin_name, diag::warn_drv_msp430_hwmult_mismatch, diag::warn_drv_msp430_hwmult_no_device, diag::warn_drv_msp430_hwmult_unsupported, diag::warn_drv_object_size_disabled_O0, diag::warn_drv_optimization_value, diag::warn_target_unsupported_extension, -1,
-  /* DiagArray426 */ diag::ext_constexpr_function_never_constant_expr, -1,
-  /* DiagArray427 */ diag::warn_iboutlet_object_type, diag::warn_iboutletcollection_property_assign, -1,
-  /* DiagArray428 */ diag::warn_invalid_initializer_from_system_header, -1,
-  /* DiagArray429 */ diag::warn_invalid_ios_deployment_target, -1,
-  /* DiagArray430 */ diag::warn_attribute_no_builtin_invalid_builtin_name, -1,
-  /* DiagArray431 */ diag::warn_falloff_noreturn_function, diag::warn_noreturn_function_has_return_expr, -1,
-  /* DiagArray432 */ diag::ext_offsetof_non_pod_type, diag::ext_offsetof_non_standardlayout_type, -1,
-  /* DiagArray433 */ diag::warn_drv_ps_sdk_dir, diag::warn_drv_unable_to_find_directory_expected, -1,
-  /* DiagArray434 */ diag::ext_partial_spec_not_more_specialized_than_primary, -1,
-  /* DiagArray436 */ diag::ext_empty_character, diag::ext_unterminated_char_or_string, -1,
-  /* DiagArray437 */ diag::warn_bad_character_encoding, diag::warn_bad_string_encoding, -1,
-  /* DiagArray438 */ diag::ext_pp_bad_paste_ms, -1,
-  /* DiagArray439 */ diag::warn_jump_out_of_seh_finally, -1,
-  /* DiagArray440 */ diag::ext_keyword_as_ident, -1,
-  /* DiagArray441 */ diag::warn_pp_macro_hides_keyword, -1,
-  /* DiagArray442 */ diag::ext_param_promoted_not_compatible_with_prototype, -1,
-  /* DiagArray443 */ diag::ext_token_used, -1,
-  /* DiagArray444 */ diag::warn_parameter_size, diag::warn_return_value_size, -1,
-  /* DiagArray446 */ diag::warn_fe_linking_module, -1,
-  /* DiagArray447 */ diag::warn_impcast_literal_float_to_integer, diag::warn_impcast_literal_float_to_integer_out_of_range, -1,
-  /* DiagArray448 */ diag::warn_float_compare_literal, diag::warn_float_overflow, diag::warn_float_underflow, -1,
-  /* DiagArray449 */ diag::ext_template_arg_local_type, -1,
-  /* DiagArray450 */ diag::warn_logical_not_on_lhs_of_check, -1,
-  /* DiagArray451 */ diag::warn_logical_and_in_logical_or, -1,
-  /* DiagArray452 */ diag::ext_c99_longlong, -1,
-  /* DiagArray454 */ diag::ext_pp_macro_redef, -1,
-  /* DiagArray455 */ diag::ext_main_used, diag::ext_noreturn_main, diag::ext_variadic_main, diag::warn_main_one_arg, diag::warn_main_redefined, diag::warn_main_returns_bool_literal, diag::warn_static_main, -1,
-  /* DiagArray456 */ diag::ext_main_returns_nonint, -1,
-  /* DiagArray457 */ diag::warn_has_warning_invalid_option, -1,
-  /* DiagArray458 */ diag::ext_many_braces_around_init, -1,
-  /* DiagArray459 */ diag::warn_max_tokens, diag::warn_max_tokens_total, -1,
-  /* DiagArray460 */ diag::warn_max_unsigned_zero, -1,
-  /* DiagArray461 */ diag::warn_suspicious_sizeof_memset, -1,
-  /* DiagArray462 */ diag::warn_memsize_comparison, -1,
-  /* DiagArray463 */ diag::warn_non_contravariant_param_types, diag::warn_non_covariant_ret_types, -1,
-  /* DiagArray465 */ diag::ext_ms_abstract_keyword, -1,
-  /* DiagArray466 */ diag::ext_anonymous_record_with_type, diag::ext_ms_anonymous_record, -1,
-  /* DiagArray467 */ diag::ext_ms_cast_fn_obj, diag::ext_ms_impcast_fn_obj, -1,
-  /* DiagArray468 */ diag::ext_charize_microsoft, -1,
-  /* DiagArray469 */ diag::ext_comment_paste_microsoft, -1,
-  /* DiagArray470 */ diag::ext_default_init_const, -1,
-  /* DiagArray471 */ diag::ext_pp_operator_used_as_macro_name, -1,
-  /* DiagArray472 */ diag::ext_param_default_argument_redefinition, -1,
-  /* DiagArray473 */ diag::warn_attribute_section_drectve, -1,
-  /* DiagArray474 */ diag::ext_ctrl_z_eof_microsoft, -1,
-  /* DiagArray475 */ diag::ext_ms_forward_ref_enum, -1,
-  /* DiagArray476 */ diag::ext_enumerator_too_large, -1,
-  /* DiagArray477 */ diag::ext_ellipsis_exception_spec, diag::ext_incomplete_in_exception_spec, diag::ext_mismatched_exception_spec, diag::ext_mismatched_exception_spec_explicit_instantiation, diag::ext_override_exception_spec, -1,
-  /* DiagArray478 */ diag::warn_microsoft_dependent_exists, -1,
-  /* DiagArray479 */ diag::ext_ms_explicit_constructor_call, -1,
-  /* DiagArray480 */ diag::warn_member_extra_qualification, -1,
-  /* DiagArray481 */ diag::ext_ms_c_enum_fixed_underlying_type, -1,
-  /* DiagArray482 */ diag::ext_flexible_array_empty_aggregate_ms, diag::ext_flexible_array_union_ms, -1,
-  /* DiagArray483 */ diag::ext_goto_into_protected_scope, -1,
-  /* DiagArray484 */ diag::ext_ms_ambiguous_direct_base, -1,
-  /* DiagArray485 */ diag::ext_pp_include_search_ms, -1,
-  /* DiagArray486 */ diag::ext_mutable_reference, -1,
-  /* DiagArray487 */ diag::ext_pure_function_definition, -1,
-  /* DiagArray488 */ diag::ext_static_non_static, -1,
-  /* DiagArray489 */ diag::ext_ms_sealed_keyword, -1,
-  /* DiagArray490 */ diag::ext_ms_static_assert, -1,
-  /* DiagArray491 */ diag::ext_explicit_instantiation_duplicate, diag::ext_found_in_dependent_base, diag::ext_found_later_in_class, diag::ext_ms_delayed_template_argument, diag::ext_ms_deref_template_argument, diag::ext_ms_template_spec_redecl_out_of_scope, diag::ext_ms_template_type_arg_missing_typename, diag::ext_static_out_of_line, diag::ext_undeclared_unqual_id_with_dependent_base, -1,
-  /* DiagArray492 */ diag::ext_template_param_shadow, -1,
-  /* DiagArray493 */ diag::ext_union_member_of_reference_type, -1,
-  /* DiagArray494 */ diag::ext_friend_tag_redecl_outside_namespace, -1,
-  /* DiagArray495 */ diag::ext_ms_using_declaration_inaccessible, -1,
-  /* DiagArray496 */ diag::ext_pseudo_dtor_on_void, -1,
-  /* DiagArray497 */ diag::warn_profile_data_misexpect, -1,
-  /* DiagArray498 */ diag::warn_misleading_indentation, -1,
-  /* DiagArray499 */ diag::warn_mismatched_delete_new, -1,
-  /* DiagArray500 */ diag::warn_conflicting_param_types, -1,
-  /* DiagArray501 */ diag::warn_conflicting_ret_types, -1,
-  /* DiagArray502 */ diag::warn_struct_class_previous_tag_mismatch, diag::warn_struct_class_tag_mismatch, -1,
-  /* DiagArray503 */ diag::warn_missing_braces, -1,
-  /* DiagArray504 */ diag::ext_constinit_missing, -1,
-  /* DiagArray505 */ diag::ext_no_declarators, diag::ext_standalone_specifier, diag::ext_typedef_without_a_name, diag::warn_standalone_specifier, -1,
-  /* DiagArray506 */ diag::ext_missing_exception_specification, -1,
-  /* DiagArray507 */ diag::warn_missing_field_initializers, -1,
-  /* DiagArray510 */ diag::warn_missing_method_return_type, -1,
-  /* DiagArray511 */ diag::warn_overriding_method_missing_noescape, -1,
-  /* DiagArray512 */ diag::warn_suggest_noreturn_block, diag::warn_suggest_noreturn_function, -1,
-  /* DiagArray513 */ diag::warn_cconv_knr, -1,
-  /* DiagArray514 */ diag::warn_missing_prototype, -1,
-  /* DiagArray515 */ diag::warn_missing_selector_name, -1,
-  /* DiagArray516 */ diag::warn_missing_sysroot, -1,
-  /* DiagArray517 */ diag::warn_missing_variable_declarations, -1,
-  /* DiagArray518 */ diag::warn_assume_attribute_string_unknown_suggested, -1,
-  /* DiagArray519 */ diag::remark_module_build, diag::remark_module_build_done, diag::remark_module_lock_failure, diag::remark_module_lock_timeout, -1,
-  /* DiagArray520 */ diag::warn_module_conflict, diag::warn_module_system_bit_conflict, -1,
-  /* DiagArray521 */ diag::warn_module_config_mismatch, -1,
-  /* DiagArray522 */ diag::warn_duplicate_module_file_extension, -1,
-  /* DiagArray523 */ diag::remark_module_import, -1,
-  /* DiagArray524 */ diag::ext_module_import_in_extern_c, -1,
-  /* DiagArray525 */ diag::remark_module_lock, -1,
-  /* DiagArray526 */ diag::ext_equivalent_internal_linkage_decl_in_modules, -1,
-  /* DiagArray527 */ diag::ext_module_import_not_at_top_level_noop, -1,
-  /* DiagArray531 */ diag::warn_drv_msvc_not_found, -1,
-  /* DiagArray532 */ diag::warn_multichar_character_literal, -1,
-  /* DiagArray533 */ diag::warn_vbase_moved_multiple_times, -1,
-  /* DiagArray535 */ diag::ext_anonymous_record_with_anonymous_type, -1,
-  /* DiagArray537 */ diag::warn_operator_new_returns_null, -1,
-  /* DiagArray538 */ diag::ext_no_newline_eof, diag::warn_no_newline_eof, -1,
-  /* DiagArray539 */ diag::warn_dereference_of_noderef_type, diag::warn_dereference_of_noderef_type_no_decl, diag::warn_noderef_to_dereferenceable_pointer, -1,
-  /* DiagArray541 */ diag::ext_non_c_like_anon_struct_in_typedef, -1,
-  /* DiagArray543 */ diag::warn_non_literal_null_pointer, -1,
-  /* DiagArray544 */ diag::warn_non_modular_include_in_framework_module, -1,
-  /* DiagArray545 */ diag::warn_non_modular_include_in_module, -1,
-  /* DiagArray546 */ diag::warn_cannot_pass_non_pod_arg_to_vararg, diag::warn_non_pod_vararg_with_format_string, diag::warn_second_parameter_to_va_arg_not_pod, diag::warn_second_parameter_to_va_arg_ownership_qualified, -1,
-  /* DiagArray547 */ diag::warn_alignment_not_power_of_two, -1,
-  /* DiagArray548 */ diag::warn_non_virtual_dtor, -1,
-  /* DiagArray549 */ diag::warn_null_arg, diag::warn_null_ret, -1,
-  /* DiagArray551 */ diag::pp_nonportable_path, -1,
-  /* DiagArray552 */ diag::pp_nonportable_system_path, -1,
-  /* DiagArray553 */ diag::warn_neon_vector_initializer_non_portable, -1,
-  /* DiagArray554 */ diag::warn_cstruct_memaccess, -1,
-  /* DiagArray555 */ diag::warn_nsconsumed_attribute_mismatch, -1,
-  /* DiagArray556 */ diag::warn_nsreturns_retained_attribute_mismatch, -1,
-  /* DiagArray557 */ diag::warn_null_in_arithmetic_operation, diag::warn_null_in_comparison_operation, -1,
-  /* DiagArray558 */ diag::null_in_char_or_string, diag::null_in_file, -1,
-  /* DiagArray559 */ diag::warn_impcast_null_pointer_to_integer, -1,
-  /* DiagArray560 */ diag::warn_binding_null_to_reference, diag::warn_indirection_through_null, -1,
-  /* DiagArray561 */ diag::warn_pointer_arith_null_ptr, -1,
-  /* DiagArray562 */ diag::warn_pointer_sub_null_ptr, -1,
-  /* DiagArray563 */ diag::warn_conflicting_nullability_attr_overriding_param_types, diag::warn_conflicting_nullability_attr_overriding_ret_types, diag::warn_mismatched_nullability_attr, diag::warn_null_resettable_setter, diag::warn_nullability_duplicate, -1,
-  /* DiagArray564 */ diag::warn_nullability_missing, -1,
-  /* DiagArray565 */ diag::warn_nullability_missing_array, -1,
-  /* DiagArray566 */ diag::warn_nullability_declspec, -1,
-  /* DiagArray567 */ diag::ext_nullability, -1,
-  /* DiagArray568 */ diag::warn_nullability_inferred_on_nested_type, -1,
-  /* DiagArray569 */ diag::warn_nullability_lost, -1,
-  /* DiagArray570 */ diag::warn_autosynthesis_property_ivar_match, -1,
-  /* DiagArray571 */ diag::warn_impcast_constant_value_to_objc_bool, -1,
-  /* DiagArray572 */ diag::warn_objc_boxing_invalid_utf8_string, -1,
-  /* DiagArray573 */ diag::warn_objc_circular_container, -1,
-  /* DiagArray575 */ diag::warn_objc_designated_init_missing_super_call, diag::warn_objc_designated_init_non_designated_init_call, diag::warn_objc_designated_init_non_super_designated_init_call, diag::warn_objc_implementation_missing_designated_init_override, diag::warn_objc_secondary_init_missing_init_call, diag::warn_objc_secondary_init_super_init_call, -1,
-  /* DiagArray576 */ diag::warn_nsdictionary_duplicate_key, -1,
-  /* DiagArray577 */ diag::warn_superclass_variable_sized_type_not_at_end, diag::warn_variable_sized_ivar_visibility, -1,
-  /* DiagArray578 */ diag::warn_forward_class_redefinition, -1,
-  /* DiagArray579 */ diag::warn_ivars_in_interface, -1,
-  /* DiagArray580 */ diag::warn_objc_literal_comparison, -1,
-  /* DiagArray581 */ diag::warn_impcast_objective_c_literal_to_bool, diag::warn_objc_collection_literal_element, -1,
-  /* DiagArray582 */ diag::warn_pp_objc_macro_redef_ignored, -1,
-  /* DiagArray583 */ diag::warn_messaging_unqualified_id, -1,
-  /* DiagArray584 */ diag::warn_class_method_not_found, diag::warn_class_method_not_found_with_typo, diag::warn_inst_method_not_found, diag::warn_instance_method_not_found_with_typo, diag::warn_instance_method_on_class_found, diag::warn_root_inst_method_not_found, -1,
-  /* DiagArray585 */ diag::warn_missing_explicit_synthesis, -1,
-  /* DiagArray586 */ diag::warn_objc_missing_super_call, -1,
-  /* DiagArray587 */ diag::warn_multiple_method_decl, -1,
-  /* DiagArray588 */ diag::warn_objc_property_retain_of_block, -1,
-  /* DiagArray589 */ diag::warn_objc_pointer_cxx_catch_fragile, -1,
-  /* DiagArray590 */ diag::warn_objc_property_assign_on_object, -1,
-  /* DiagArray591 */ diag::warn_impl_required_for_class_property, diag::warn_impl_required_in_category_for_class_property, diag::warn_setter_getter_impl_required, diag::warn_setter_getter_impl_required_in_category, -1,
-  /* DiagArray592 */ diag::warn_property_implicitly_mismatched, -1,
-  /* DiagArray593 */ diag::warn_cocoa_naming_owned_rule, -1,
-  /* DiagArray594 */ diag::warn_objc_property_default_assign_on_object, diag::warn_objc_property_no_assignment_attribute, -1,
-  /* DiagArray595 */ diag::warn_autosynthesis_property_in_superclass, diag::warn_no_autosynthesis_property, diag::warn_no_autosynthesis_shared_ivar_property, -1,
-  /* DiagArray596 */ diag::warn_category_method_impl_match, -1,
-  /* DiagArray597 */ diag::warn_auto_synthesizing_protocol_property, -1,
-  /* DiagArray598 */ diag::warn_objc_redundant_qualified_class_type, -1,
-  /* DiagArray599 */ diag::warn_objc_readonly_property_has_setter, -1,
-  /* DiagArray601 */ diag::warn_objc_redundant_literal_use, -1,
-  /* DiagArray602 */ diag::warn_objc_root_class_missing, -1,
-  /* DiagArray604 */ diag::warn_impcast_float_to_objc_signed_char_bool, -1,
-  /* DiagArray605 */ diag::warn_impcast_int_to_objc_signed_char_bool, -1,
-  /* DiagArray606 */ diag::warn_objc_string_literal_comparison, -1,
-  /* DiagArray607 */ diag::warn_concatenated_nsarray_literal, -1,
-  /* DiagArray608 */ diag::warn_objc_unsafe_perform_selector, -1,
-  /* DiagArray609 */ diag::warn_odr_different_num_template_parameters, diag::warn_odr_different_template_parameter_kind, diag::warn_odr_field_type_inconsistent, diag::warn_odr_function_type_inconsistent, diag::warn_odr_ivar_type_inconsistent, diag::warn_odr_non_type_parameter_type_inconsistent, diag::warn_odr_objc_method_num_params_inconsistent, diag::warn_odr_objc_method_param_type_inconsistent, diag::warn_odr_objc_method_result_type_inconsistent, diag::warn_odr_objc_method_variadic_inconsistent, diag::warn_odr_objc_property_impl_kind_inconsistent, diag::warn_odr_objc_property_type_inconsistent, diag::warn_odr_objc_superclass_inconsistent, diag::warn_odr_objc_synthesize_ivar_inconsistent, diag::warn_odr_parameter_pack_non_pack, diag::warn_odr_tag_type_inconsistent, diag::warn_odr_variable_multiple_def, diag::warn_odr_variable_type_inconsistent, -1,
-  /* DiagArray610 */ diag::warn_old_style_cast, -1,
-  /* DiagArray612 */ diag::ext_opencl_ext_vector_type_rgba_selector, -1,
-  /* DiagArray614 */ diag::ext_omp_attributes, -1,
-  /* DiagArray615 */ diag::warn_omp_alignment_not_power_of_two, diag::warn_omp_allocate_thread_on_task_target_directive, diag::warn_omp_ctx_incompatible_property_for_selector, diag::warn_omp_ctx_incompatible_score_for_property, diag::warn_omp_ctx_incompatible_selector_for_set, diag::warn_omp_ctx_selector_without_properties, diag::warn_omp_declare_variant_ctx_mutiple_use, diag::warn_omp_declare_variant_ctx_not_a_property, diag::warn_omp_declare_variant_ctx_not_a_selector, diag::warn_omp_declare_variant_ctx_not_a_set, diag::warn_omp_declare_variant_expected, diag::warn_omp_declare_variant_string_literal_or_identifier, diag::warn_omp_linear_step_zero, diag::warn_omp_more_one_device_type_clause, diag::warn_omp_more_one_interop_type, diag::warn_omp_unknown_assumption_clause_missing_id, diag::warn_omp_unknown_assumption_clause_without_args, diag::warn_omp_used_different_allocator, -1,
-  /* DiagArray616 */ diag::ext_omp_loop_not_canonical_init, diag::warn_omp_loop_64_bit_var, -1,
-  /* DiagArray617 */ diag::warn_omp_non_trivial_type_mapped, -1,
-  /* DiagArray618 */ diag::warn_drv_omp_offload_target_duplicate, diag::warn_omp_declare_target_after_first_use, diag::warn_omp_not_in_target_context, -1,
-  /* DiagArray619 */ diag::warn_drv_fine_grained_bitfield_accesses_ignored, diag::warn_drv_fjmc_for_elf_only, diag::warn_drv_jmc_requires_debuginfo, diag::warn_drv_moutline_atomics_unsupported_opt, diag::warn_drv_moutline_unsupported_opt, diag::warn_drv_needs_hvx, diag::warn_drv_ps4_force_pic, diag::warn_drv_unsupported_longcalls, diag::warn_drv_unsupported_option_for_offload_arch_req_feature, diag::warn_drv_unsupported_option_for_target, diag::warn_drv_unsupported_pic_with_mabicalls, diag::warn_drv_unsupported_sdata, -1,
-  /* DiagArray620 */ diag::ext_typecheck_ordered_comparison_of_function_pointers, diag::warn_typecheck_ordered_comparison_of_function_pointers, -1,
-  /* DiagArray621 */ diag::ext_out_of_line_declaration, -1,
-  /* DiagArray622 */ diag::ext_use_out_of_scope_declaration, -1,
-  /* DiagArray623 */ diag::warn_overaligned_type, -1,
-  /* DiagArray625 */ diag::ext_string_too_long, -1,
-  /* DiagArray626 */ diag::warn_overloaded_shift_in_comparison, -1,
-  /* DiagArray627 */ diag::warn_overloaded_virtual, -1,
-  /* DiagArray629 */ diag::warn_fe_override_module, -1,
-  /* DiagArray630 */ diag::warn_conflicting_overriding_param_modifiers, diag::warn_conflicting_overriding_param_types, diag::warn_conflicting_overriding_ret_type_modifiers, diag::warn_conflicting_overriding_ret_types, diag::warn_conflicting_overriding_variadic, diag::warn_non_contravariant_overriding_param_types, diag::warn_non_covariant_overriding_ret_types, -1,
-  /* DiagArray631 */ diag::warn_drv_overriding_flag_option, -1,
-  /* DiagArray632 */ diag::warn_unnecessary_packed, -1,
-  /* DiagArray633 */ diag::warn_padded_struct_anon_field, diag::warn_padded_struct_field, diag::warn_padded_struct_size, -1,
-  /* DiagArray634 */ diag::warn_condition_is_assignment, diag::warn_precedence_bitwise_rel, diag::warn_precedence_conditional, -1,
-  /* DiagArray635 */ diag::warn_equality_with_extra_parens, -1,
-  /* DiagArray637 */ diag::remark_fe_backend_optimization_remark, -1,
-  /* DiagArray638 */ diag::remark_fe_backend_optimization_remark_analysis, diag::remark_fe_backend_optimization_remark_analysis_aliasing, diag::remark_fe_backend_optimization_remark_analysis_fpcommute, -1,
-  /* DiagArray639 */ diag::warn_fe_backend_optimization_failure, -1,
-  /* DiagArray640 */ diag::remark_fe_backend_optimization_remark_missed, -1,
-  /* DiagArray641 */ diag::warn_module_uses_date_time, -1,
-  /* DiagArray642 */ diag::ext_aggregate_init_not_constant, diag::ext_anonymous_record_with_type, diag::ext_anonymous_struct_union_qualified, diag::ext_array_size_conversion, diag::ext_auto_new_list_init, diag::ext_c99_array_usage, diag::ext_c99_compound_literal, diag::ext_c99_feature, diag::ext_c99_flexible_array_member, diag::ext_c99_variable_decl_in_for_loop, diag::ext_cast_fn_obj, diag::ext_clang_diagnose_if, diag::ext_clang_enable_if, diag::ext_cxx11_enum_fixed_underlying_type, diag::ext_designated_init, diag::ext_dtor_name_ambiguous, diag::ext_dtor_named_in_wrong_scope, diag::ext_duplicate_declspec, diag::ext_ellipsis_exception_spec, diag::ext_empty_fnmacro_arg, diag::ext_enum_value_not_int, diag::ext_enumerator_list_comma_c, diag::ext_enumerator_list_comma_cxx, diag::ext_explicit_instantiation_without_qualified_id, diag::ext_expr_not_ice, diag::ext_extern_template, diag::ext_extra_semi, diag::ext_forward_ref_enum, diag::ext_freestanding_complex, diag::ext_gnu_array_range, diag::ext_hex_constant_invalid, diag::ext_hex_literal_invalid, diag::ext_ident_list_in_param, diag::ext_in_class_initializer_non_constant, diag::ext_integer_complement_complex, diag::ext_integer_increment_complex, diag::ext_internal_in_extern_inline_quiet, diag::ext_line_comment, diag::ext_main_used, diag::ext_mixed_decls_code, diag::ext_multi_line_line_comment, diag::ext_named_variadic_macro, diag::ext_no_newline_eof, diag::ext_nonstandard_escape, diag::ext_ns_enum_attribute, diag::ext_opencl_double_without_pragma, diag::ext_param_not_declared, diag::ext_pointer_to_const_ref_member_on_rvalue, diag::ext_pp_bad_vaargs_use, diag::ext_pp_comma_expr, diag::ext_pp_ident_directive, diag::ext_pp_line_too_big, diag::ext_pp_opencl_variadic_macros, diag::ext_pp_warning_directive, diag::ext_return_has_void_expr, diag::ext_rvalue_to_reference_access_ctor, diag::ext_rvalue_to_reference_temp_copy_no_viable, diag::ext_sizeof_alignof_function_type, diag::ext_sizeof_alignof_void_type, diag::ext_subscript_non_lvalue, diag::ext_subscript_overload, diag::ext_thread_before, diag::ext_typecheck_addrof_void, diag::ext_typecheck_cast_nonscalar, diag::ext_typecheck_comparison_of_fptr_to_void, diag::ext_typecheck_cond_one_void, diag::ext_typecheck_convert_pointer_void_func, diag::ext_typecheck_ordered_comparison_of_pointer_and_zero, diag::ext_variadic_macro, diag::warn_defined_in_function_type_macro, diag::warn_format_conversion_argument_type_mismatch_pedantic, diag::warn_kern_is_method, diag::warn_strict_prototypes, -1,
-  /* DiagArray643 */ diag::warn_opencl_unsupported_core_feature, diag::warn_pragma_extension_is_core, -1,
-  /* DiagArray645 */ diag::warn_pessimizing_move_on_initialization, diag::warn_pessimizing_move_on_return, -1,
-  /* DiagArray646 */ diag::ext_sizeof_alignof_function_type, diag::ext_sizeof_alignof_void_type, diag::warn_sub_ptr_zero_size_types, -1,
-  /* DiagArray647 */ diag::warn_cast_nonnull_to_bool, diag::warn_impcast_pointer_to_bool, -1,
-  /* DiagArray648 */ diag::warn_pointer_compare, -1,
-  /* DiagArray649 */ diag::ext_typecheck_comparison_of_pointer_integer, -1,
-  /* DiagArray650 */ diag::ext_typecheck_convert_incompatible_pointer_sign, -1,
-  /* DiagArray651 */ diag::warn_pointer_to_enum_cast, -1,
-  /* DiagArray652 */ diag::warn_pointer_to_int_cast, -1,
-  /* DiagArray653 */ diag::ext_typecheck_cond_incompatible_pointers, -1,
-  /* DiagArray654 */ diag::warn_poison_system_directories, -1,
-  /* DiagArray655 */ diag::warn_potentially_direct_selector_expression, -1,
-  /* DiagArray656 */ diag::warn_side_effects_typeid, -1,
-  /* DiagArray657 */ diag::warn_pragma_attribute_unused, -1,
-  /* DiagArray658 */ diag::pp_pragma_once_in_main_file, -1,
-  /* DiagArray659 */ diag::warn_pragma_pack_modified_after_include, diag::warn_pragma_pack_no_pop_eof, -1,
-  /* DiagArray660 */ diag::warn_pragma_pack_non_default_at_include, -1,
-  /* DiagArray661 */ diag::pp_pragma_sysheader_in_main_file, -1,
-  /* DiagArray662 */ diag::warn_no_support_for_eval_method_source_on_m32, diag::warn_redefine_extname_not_applied, -1,
-  /* DiagArray663 */ diag::warn_cxx11_compat_constexpr_body_invalid_stmt, diag::warn_cxx11_compat_constexpr_body_multiple_return, diag::warn_cxx11_compat_constexpr_body_no_return, diag::warn_cxx11_compat_constexpr_local_var, diag::warn_cxx11_compat_constexpr_type_definition, diag::warn_cxx11_compat_decltype_auto_type_specifier, diag::warn_cxx11_compat_deduced_return_type, diag::warn_cxx11_compat_digit_separator, diag::warn_cxx11_compat_generic_lambda, diag::warn_cxx11_compat_init_capture, diag::warn_cxx11_compat_variable_template, -1,
-  /* DiagArray665 */ diag::warn_cxx14_compat_class_template_argument_deduction, diag::warn_cxx14_compat_constexpr_if, diag::warn_cxx14_compat_constexpr_on_lambda, diag::warn_cxx14_compat_decomp_decl, diag::warn_cxx14_compat_fold_expression, diag::warn_cxx14_compat_init_statement, diag::warn_cxx14_compat_inline_variable, diag::warn_cxx14_compat_nested_namespace_definition, diag::warn_cxx14_compat_star_this_lambda_capture, diag::warn_cxx14_compat_static_assert_no_message, diag::warn_cxx14_compat_template_nontype_parm_auto_type, diag::warn_cxx14_compat_template_template_param_typename, diag::warn_cxx14_compat_u8_character_literal, diag::warn_cxx14_compat_using_attribute_ns, diag::warn_cxx17_compat_multi_using_declaration, diag::warn_cxx17_compat_using_declaration_pack, diag::warn_for_range_begin_end_types_differ, -1,
-  /* DiagArray666 */ diag::warn_cxx14_compat_ns_enum_attribute, diag::warn_cxx17_hex_literal, -1,
-  /* DiagArray667 */ diag::warn_cxx17_compat_adl_only_template_id, diag::warn_cxx17_compat_bitfield_member_init, diag::warn_cxx17_compat_constexpr_body_invalid_stmt, diag::warn_cxx17_compat_constexpr_ctor_missing_init, diag::warn_cxx17_compat_constexpr_function_try_block, diag::warn_cxx17_compat_constexpr_local_var_no_init, diag::warn_cxx17_compat_constexpr_union_ctor_no_init, diag::warn_cxx17_compat_constexpr_virtual, diag::warn_cxx17_compat_decomp_decl_spec, diag::warn_cxx17_compat_defaulted_comparison, diag::warn_cxx17_compat_defaulted_method_type_mismatch, diag::warn_cxx17_compat_equals_this_lambda_capture, diag::warn_cxx17_compat_explicit_bool, diag::warn_cxx17_compat_for_range_init_stmt, diag::warn_cxx17_compat_init_capture_pack, diag::warn_cxx17_compat_inline_nested_namespace_definition, diag::warn_cxx17_compat_lambda_def_ctor_assign, diag::warn_cxx17_compat_lambda_template_parameter_list, diag::warn_cxx17_compat_missing_varargs_arg, diag::warn_cxx17_compat_spaceship, diag::warn_cxx17_compat_template_nontype_parm_type, diag::warn_cxx17_compat_unicode_type, diag::warn_cxx17_compat_using_decl_class_member_enumerator, diag::warn_cxx17_compat_using_decl_non_member_enumerator, diag::warn_cxx17_compat_using_decl_scoped_enumerator, diag::warn_cxx17_compat_using_enum_declaration, -1,
-  /* DiagArray668 */ diag::warn_cxx17_compat_designated_init, diag::warn_cxx17_compat_pointer_to_const_ref_member_on_rvalue, -1,
-  /* DiagArray669 */ diag::ext_subscript_overload, diag::warn_cxx20_alias_in_init_statement, diag::warn_cxx20_compat_auto_expr, diag::warn_cxx20_compat_consteval_if, diag::warn_cxx20_compat_constexpr_body_invalid_stmt, diag::warn_cxx20_compat_constexpr_var, diag::warn_cxx20_compat_decl_attrs_on_lambda, diag::warn_cxx20_compat_size_t_suffix, -1,
-  /* DiagArray671 */ diag::warn_c17_compat_bit_int, diag::warn_c17_compat_static_assert_no_message, diag::warn_c2x_compat_bitint_suffix, diag::warn_c2x_compat_digit_separator, -1,
-  /* DiagArray673 */ diag::warn_omp51_compat_attributes, -1,
-  /* DiagArray674 */ diag::ext_predef_outside_function, -1,
-  /* DiagArray675 */ diag::warn_private_extern, -1,
-  /* DiagArray676 */ diag::warn_use_of_private_header_outside_module, -1,
-  /* DiagArray677 */ diag::warn_mmap_mismatched_private_module_name, diag::warn_mmap_mismatched_private_submodule, diag::warn_mmap_redundant_export_as, diag::warn_no_priv_submodule_use_toplevel, -1,
-  /* DiagArray678 */ diag::warn_profile_data_missing, -1,
-  /* DiagArray679 */ diag::warn_profile_data_out_of_date, -1,
-  /* DiagArray680 */ diag::warn_profile_data_unprofiled, -1,
-  /* DiagArray681 */ diag::warn_property_access_suggest, -1,
-  /* DiagArray682 */ diag::warn_property_attr_mismatch, diag::warn_property_attribute, diag::warn_property_redecl_getter_mismatch, diag::warn_readonly_property, -1,
-  /* DiagArray683 */ diag::warn_unimplemented_protocol_method, -1,
-  /* DiagArray684 */ diag::warn_protocol_property_mismatch, -1,
-  /* DiagArray685 */ diag::warn_avx_calling_convention, -1,
-  /* DiagArray686 */ diag::err_func_returning_qualified_void, -1,
-  /* DiagArray687 */ diag::warn_quoted_include_in_framework_header, -1,
-  /* DiagArray689 */ diag::warn_for_range_ref_binds_ret_temp, -1,
-  /* DiagArray690 */ diag::warn_for_range_const_ref_binds_temp_built_from_ref, diag::warn_for_range_copy, -1,
-  /* DiagArray691 */ diag::warn_auto_readonly_iboutlet_property, -1,
-  /* DiagArray692 */ diag::warn_bad_receiver_type, -1,
-  /* DiagArray693 */ diag::warn_receiver_forward_class, diag::warn_receiver_forward_instance, -1,
-  /* DiagArray694 */ diag::ext_member_redeclared, -1,
-  /* DiagArray695 */ diag::warn_consteval_if_always_true, -1,
-  /* DiagArray697 */ diag::warn_redundant_move_on_return, -1,
-  /* DiagArray698 */ diag::warn_redundant_parens_around_declarator, -1,
-  /* DiagArray699 */ diag::ext_register_storage_class, -1,
-  /* DiagArray700 */ diag::warn_reinterpret_different_from_static, -1,
-  /* DiagArray701 */ diag::remark_fe_backend_plugin, -1,
-  /* DiagArray703 */ diag::warn_initializer_out_of_order, diag::warn_some_initializers_out_of_order, -1,
-  /* DiagArray704 */ diag::ext_designated_init_reordered, -1,
-  /* DiagArray705 */ diag::warn_objc_requires_super_protocol, -1,
-  /* DiagArray707 */ diag::warn_reserved_extern_symbol, -1,
-  /* DiagArray708 */ diag::warn_pp_macro_is_reserved_id, -1,
-  /* DiagArray709 */ diag::ext_ms_reserved_user_defined_literal, diag::ext_reserved_user_defined_literal, -1,
-  /* DiagArray710 */ diag::warn_pragma_restrict_expansion_macro_use, -1,
-  /* DiagArray711 */ diag::ext_retained_language_linkage, -1,
-  /* DiagArray712 */ diag::warn_ret_addr_label, diag::warn_ret_local_temp_addr_ref, diag::warn_ret_stack_addr_ref, -1,
-  /* DiagArray714 */ diag::ext_return_has_expr, diag::ext_return_missing_expr, diag::warn_falloff_nonvoid_coroutine, diag::warn_falloff_nonvoid_function, diag::warn_falloff_nonvoid_lambda, diag::warn_maybe_falloff_nonvoid_coroutine, diag::warn_maybe_falloff_nonvoid_function, diag::warn_maybe_falloff_nonvoid_lambda, diag::warn_return_missing_expr, -1,
-  /* DiagArray715 */ diag::warn_return_value_udt, diag::warn_return_value_udt_incomplete, -1,
-  /* DiagArray716 */ diag::ext_ovl_rewrite_equalequal_not_bool, -1,
-  /* DiagArray717 */ diag::remark_cc1_round_trip_generated, -1,
-  /* DiagArray718 */ diag::warn_no_dynamic_cast_with_rtti_disabled, diag::warn_no_typeid_with_rtti_disabled, -1,
-  /* DiagArray719 */ diag::remark_sanitize_address_insert_extra_padding_accepted, diag::remark_sanitize_address_insert_extra_padding_rejected, -1,
-  /* DiagArray720 */ diag::remark_pp_search_path_usage, -1,
-  /* DiagArray721 */ diag::warn_attribute_section_on_redeclaration, diag::warn_duplicate_codeseg_attribute, diag::warn_mismatched_section, -1,
-  /* DiagArray722 */ diag::warn_unimplemented_selector, -1,
-  /* DiagArray723 */ diag::warn_multiple_selectors, -1,
-  /* DiagArray724 */ diag::warn_self_assignment_builtin, -1,
-  /* DiagArray725 */ diag::warn_identity_field_assign, -1,
-  /* DiagArray726 */ diag::warn_self_assignment_overloaded, -1,
-  /* DiagArray727 */ diag::warn_self_move, -1,
-  /* DiagArray728 */ diag::warn_semicolon_before_method_body, -1,
-  /* DiagArray729 */ diag::warn_missing_sentinel, diag::warn_not_enough_argument, -1,
-  /* DiagArray731 */ diag::warn_fe_serialized_diag_failure, diag::warn_fe_serialized_diag_failure_during_finalisation, diag::warn_fe_serialized_diag_merge_failure, -1,
-  /* DiagArray732 */ diag::warn_decl_shadow, -1,
-  /* DiagArray734 */ diag::warn_shadow_field, -1,
-  /* DiagArray735 */ diag::warn_ctor_parm_shadows_field, -1,
-  /* DiagArray736 */ diag::warn_modifying_shadowing_decl, -1,
-  /* DiagArray737 */ diag::warn_ivar_use_hidden, -1,
-  /* DiagArray738 */ diag::warn_decl_shadow_uncaptured_local, -1,
-  /* DiagArray739 */ diag::warn_shift_negative, -1,
-  /* DiagArray740 */ diag::warn_shift_gt_typewidth, -1,
-  /* DiagArray741 */ diag::warn_shift_lhs_negative, -1,
-  /* DiagArray742 */ diag::warn_addition_in_bitshift, -1,
-  /* DiagArray743 */ diag::warn_shift_result_gt_typewidth, -1,
-  /* DiagArray744 */ diag::warn_shift_result_sets_sign_bit, -1,
-  /* DiagArray745 */ diag::warn_impcast_integer_64_32, -1,
-  /* DiagArray746 */ diag::warn_mixed_sign_comparison, -1,
-  /* DiagArray747 */ diag::warn_impcast_integer_sign, diag::warn_impcast_integer_sign_conditional, diag::warn_impcast_nonnegative_result, -1,
-  /* DiagArray749 */ diag::warn_no_underlying_type_specified_for_enum_bitfield, -1,
-  /* DiagArray750 */ diag::ext_wchar_t_sign_spec, -1,
-  /* DiagArray751 */ diag::warn_sizeof_array_param, -1,
-  /* DiagArray752 */ diag::warn_sizeof_array_decay, -1,
-  /* DiagArray753 */ diag::warn_division_sizeof_array, -1,
-  /* DiagArray754 */ diag::warn_division_sizeof_ptr, -1,
-  /* DiagArray755 */ diag::warn_sizeof_pointer_expr_memaccess, diag::warn_sizeof_pointer_type_memaccess, -1,
-  /* DiagArray756 */ diag::warn_slash_u_filename, -1,
-  /* DiagArray757 */ diag::warn_slh_does_not_support_asm_goto, -1,
-  /* DiagArray758 */ diag::warn_sometimes_uninit_var, -1,
-  /* DiagArray759 */ diag::warn_fe_source_mgr, -1,
-  /* DiagArray760 */ diag::warn_omp_declare_variant_after_emitted, diag::warn_omp_declare_variant_after_used, diag::warn_omp_declare_variant_marked_as_declare_variant, diag::warn_omp_declare_variant_score_not_constant, diag::warn_omp_nesting_simd, diag::warn_pragma_omp_ignored, diag::warn_unknown_declare_variant_isa_trait, -1,
-  /* DiagArray761 */ diag::warn_sampler_initializer_invalid_bits, -1,
-  /* DiagArray763 */ diag::warn_stack_exhausted, -1,
-  /* DiagArray764 */ diag::warn_stack_clash_protection_inline_asm, -1,
-  /* DiagArray765 */ diag::ext_in_class_initializer_float_type_cxx11, -1,
-  /* DiagArray766 */ diag::ext_internal_in_extern_inline, diag::ext_internal_in_extern_inline_quiet, -1,
-  /* DiagArray767 */ diag::warn_static_inline_explicit_inst_ignored, -1,
-  /* DiagArray768 */ diag::warn_static_local_in_extern_inline, -1,
-  /* DiagArray769 */ diag::warn_static_self_reference_in_init, -1,
-  /* DiagArray770 */ diag::warn_drv_libstdcxx_not_found, -1,
-  /* DiagArray782 */ diag::warn_strict_potentially_direct_selector_expression, -1,
-  /* DiagArray783 */ diag::warn_strict_prototypes, -1,
-  /* DiagArray784 */ diag::warn_strict_multiple_method_decl, -1,
-  /* DiagArray785 */ diag::warn_stringcompare, -1,
-  /* DiagArray786 */ diag::warn_concatenated_literal_array_init, -1,
-  /* DiagArray787 */ diag::warn_impcast_string_literal_to_bool, -1,
-  /* DiagArray788 */ diag::warn_string_plus_char, -1,
-  /* DiagArray789 */ diag::warn_string_plus_int, -1,
-  /* DiagArray790 */ diag::warn_strlcpycat_wrong_size, -1,
-  /* DiagArray791 */ diag::warn_strncat_large_size, diag::warn_strncat_src_size, diag::warn_strncat_wrong_size, -1,
-  /* DiagArray792 */ diag::warn_suggest_destructor_marked_not_override_overriding, -1,
-  /* DiagArray793 */ diag::warn_suggest_function_marked_not_override_overriding, -1,
-  /* DiagArray794 */ diag::ext_typecheck_base_super, -1,
-  /* DiagArray795 */ diag::warn_suspicious_bzero_size, -1,
-  /* DiagArray797 */ diag::warn_attr_swift_name_decl_kind, diag::warn_attr_swift_name_decl_missing_params, diag::warn_attr_swift_name_function, diag::warn_attr_swift_name_getter_parameters, diag::warn_attr_swift_name_invalid_identifier, diag::warn_attr_swift_name_missing_parameters, diag::warn_attr_swift_name_multiple_selfs, diag::warn_attr_swift_name_num_params, diag::warn_attr_swift_name_setter_parameters, diag::warn_attr_swift_name_subscript_getter_newValue, diag::warn_attr_swift_name_subscript_invalid_parameter, diag::warn_attr_swift_name_subscript_setter_multiple_newValues, diag::warn_attr_swift_name_subscript_setter_no_newValue, -1,
-  /* DiagArray798 */ diag::warn_case_value_overflow, diag::warn_missing_case, diag::warn_not_in_enum, -1,
-  /* DiagArray799 */ diag::warn_bool_switch_condition, -1,
-  /* DiagArray801 */ diag::warn_def_missing_case, -1,
-  /* DiagArray802 */ diag::warn_sync_fetch_and_nand_semantics_change, -1,
-  /* DiagArray804 */ diag::warn_target_clone_mixed_values, -1,
-  /* DiagArray805 */ diag::warn_comparison_bitwise_always, diag::warn_comparison_bitwise_or, -1,
-  /* DiagArray806 */ diag::warn_alignment_builtin_useless, diag::warn_comparison_always, -1,
-  /* DiagArray807 */ diag::warn_integer_constants_in_conditional_always_true, diag::warn_left_shift_always, diag::warn_tautological_bool_compare, -1,
-  /* DiagArray809 */ diag::warn_out_of_range_compare, -1,
-  /* DiagArray810 */ diag::warn_tautological_compare_objc_bool, -1,
-  /* DiagArray811 */ diag::warn_tautological_overlap_comparison, -1,
-  /* DiagArray812 */ diag::warn_nonnull_expr_compare, diag::warn_null_pointer_compare, -1,
-  /* DiagArray813 */ diag::warn_tautological_constant_compare, -1,
-  /* DiagArray814 */ diag::warn_address_of_reference_null_compare, diag::warn_this_null_compare, -1,
-  /* DiagArray815 */ diag::warn_unsigned_char_always_true_comparison, -1,
-  /* DiagArray816 */ diag::warn_unsigned_enum_always_true_comparison, -1,
-  /* DiagArray817 */ diag::warn_unsigned_always_true_comparison, -1,
-  /* DiagArray818 */ diag::warn_tautological_compare_value_range, -1,
-  /* DiagArray819 */ diag::warn_tcb_enforcement_violation, -1,
-  /* DiagArray820 */ diag::ext_typecheck_decl_incomplete_type, -1,
-  /* DiagArray822 */ diag::warn_acquired_before, diag::warn_acquired_before_after_cycle, diag::warn_cannot_resolve_lock, diag::warn_double_lock, diag::warn_expecting_lock_held_on_loop, diag::warn_expecting_locked, diag::warn_fun_excludes_mutex, diag::warn_fun_requires_lock, diag::warn_fun_requires_negative_cap, diag::warn_lock_exclusive_and_shared, diag::warn_lock_some_predecessors, diag::warn_no_unlock, diag::warn_unlock_but_no_lock, diag::warn_unlock_kind_mismatch, diag::warn_var_deref_requires_any_lock, diag::warn_var_deref_requires_lock, diag::warn_variable_requires_any_lock, diag::warn_variable_requires_lock, -1,
-  /* DiagArray823 */ diag::warn_thread_attribute_argument_not_lockable, diag::warn_thread_attribute_decl_not_lockable, diag::warn_thread_attribute_decl_not_pointer, diag::warn_thread_attribute_ignored, diag::warn_thread_attribute_not_on_capability_member, diag::warn_thread_attribute_not_on_non_static_member, -1,
-  /* DiagArray824 */ diag::warn_thread_safety_beta, -1,
-  /* DiagArray825 */ diag::warn_acquire_requires_negative_cap, -1,
-  /* DiagArray826 */ diag::warn_fun_requires_lock_precise, diag::warn_var_deref_requires_lock_precise, diag::warn_variable_requires_lock_precise, -1,
-  /* DiagArray827 */ diag::warn_guarded_pass_by_reference, diag::warn_pt_guarded_pass_by_reference, -1,
-  /* DiagArray828 */ diag::warn_thread_safety_verbose, -1,
-  /* DiagArray829 */ diag::trigraph_converted, diag::trigraph_ends_block_comment, diag::trigraph_ignored, diag::trigraph_ignored_block_comment, -1,
-  /* DiagArray831 */ diag::warn_type_safety_null_pointer_required, diag::warn_type_safety_type_mismatch, diag::warn_type_tag_for_datatype_wrong_kind, -1,
-  /* DiagArray832 */ diag::ext_redefinition_of_typedef, -1,
-  /* DiagArray833 */ diag::ext_typename_missing, -1,
-  /* DiagArray834 */ diag::warn_fe_unable_to_open_stats_file, -1,
-  /* DiagArray835 */ diag::warn_unaligned_access, -1,
-  /* DiagArray836 */ diag::warn_imp_cast_drops_unaligned, -1,
-  /* DiagArray837 */ diag::warn_unavailable_fwdclass_message, -1,
-  /* DiagArray838 */ diag::warn_undeclared_selector, diag::warn_undeclared_selector_with_typo, -1,
-  /* DiagArray839 */ diag::warn_pp_undef_identifier, -1,
-  /* DiagArray840 */ diag::warn_pp_undef_prefix, -1,
-  /* DiagArray841 */ diag::warn_address_of_reference_bool_conversion, diag::warn_this_bool_conversion, -1,
-  /* DiagArray842 */ diag::warn_func_template_missing, -1,
-  /* DiagArray843 */ diag::warn_undefined_inline, -1,
-  /* DiagArray844 */ diag::warn_undefined_internal, -1,
-  /* DiagArray845 */ diag::ext_undefined_internal_type, -1,
-  /* DiagArray846 */ diag::warn_pointer_indirection_from_incompatible_type, diag::warn_undefined_reinterpret_cast, -1,
-  /* DiagArray847 */ diag::warn_var_template_missing, -1,
-  /* DiagArray848 */ diag::warn_throw_underaligned_obj, -1,
-  /* DiagArray849 */ diag::warn_side_effects_unevaluated_context, -1,
-  /* DiagArray850 */ diag::warn_unguarded_availability, -1,
-  /* DiagArray851 */ diag::warn_unguarded_availability_new, -1,
-  /* DiagArray852 */ diag::warn_delimited_ucn_empty, diag::warn_delimited_ucn_incomplete, diag::warn_ucn_escape_incomplete, diag::warn_ucn_escape_no_digits, diag::warn_ucn_escape_surrogate, diag::warn_ucn_not_valid_in_c89, diag::warn_ucn_not_valid_in_c89_literal, -1,
-  /* DiagArray853 */ diag::warn_utf8_symbol_homoglyph, -1,
-  /* DiagArray854 */ diag::ext_unicode_whitespace, -1,
-  /* DiagArray855 */ diag::warn_utf8_symbol_zero_width, -1,
-  /* DiagArray856 */ diag::warn_base_class_is_uninit, diag::warn_field_is_uninit, diag::warn_reference_field_is_uninit, diag::warn_uninit_byref_blockvar_captured_by_block, diag::warn_uninit_self_reference_in_init, diag::warn_uninit_self_reference_in_reference_init, diag::warn_uninit_var, -1,
-  /* DiagArray857 */ diag::warn_uninit_const_reference, -1,
-  /* DiagArray858 */ diag::warn_drv_unknown_argument_clang_cl, diag::warn_drv_unknown_argument_clang_cl_with_suggestion, -1,
-  /* DiagArray859 */ diag::warn_assume_attribute_string_unknown, -1,
-  /* DiagArray860 */ diag::warn_unknown_attribute_ignored, -1,
-  /* DiagArray861 */ diag::warn_drv_new_cuda_version, diag::warn_drv_partially_supported_cuda_version, -1,
-  /* DiagArray862 */ diag::ext_unknown_escape, -1,
-  /* DiagArray863 */ diag::ext_on_off_switch_syntax, diag::ext_pragma_syntax_eod, diag::ext_stdc_pragma_ignored, diag::warn_pragma_diagnostic_cannot_pop, diag::warn_pragma_diagnostic_invalid, diag::warn_pragma_diagnostic_invalid_option, diag::warn_pragma_diagnostic_invalid_token, diag::warn_pragma_exec_charset_expected, diag::warn_pragma_exec_charset_push_invalid, diag::warn_pragma_exec_charset_spec_invalid, diag::warn_pragma_ignored, diag::warn_pragma_include_alias_expected, diag::warn_pragma_include_alias_expected_filename, diag::warn_pragma_include_alias_mismatch_angle, diag::warn_pragma_include_alias_mismatch_quote, diag::warn_pragma_warning_expected, diag::warn_pragma_warning_expected_number, diag::warn_pragma_warning_push_level, diag::warn_pragma_warning_spec_invalid, diag::warn_stdc_fenv_round_not_supported, -1,
-  /* DiagArray864 */ diag::warn_unknown_sanitizer_ignored, -1,
-  /* DiagArray865 */ diag::warn_pragma_diagnostic_unknown_warning, diag::warn_unknown_diag_option, diag::warn_unknown_warning_specifier, -1,
-  /* DiagArray866 */ diag::ext_template_arg_unnamed_type, -1,
-  /* DiagArray867 */ diag::warn_unneeded_internal_decl, diag::warn_unneeded_static_internal_decl, -1,
-  /* DiagArray868 */ diag::warn_unneeded_member_function, -1,
-  /* DiagArray869 */ diag::warn_unqualified_call_to_std_cast_function, -1,
-  /* DiagArray870 */ diag::warn_unreachable, -1,
-  /* DiagArray872 */ diag::warn_unreachable_break, -1,
-  /* DiagArray873 */ diag::warn_unreachable_fallthrough_attr, -1,
-  /* DiagArray874 */ diag::warn_unreachable_loop_increment, -1,
-  /* DiagArray875 */ diag::warn_unreachable_return, -1,
-  /* DiagArray876 */ diag::warn_unsequenced_mod_mod, diag::warn_unsequenced_mod_use, -1,
-  /* DiagArray877 */ diag::warn_drv_unsupported_float_abi_by_lib, -1,
-  /* DiagArray878 */ diag::warn_target_unsupported_abs2008, diag::warn_target_unsupported_abslegacy, -1,
-  /* DiagArray879 */ diag::warn_at_available_unchecked_use, -1,
-  /* DiagArray880 */ diag::warn_target_unsupported_compact_branches, -1,
-  /* DiagArray881 */ diag::warn_attribute_dll_instantiated_base_class, -1,
-  /* DiagArray882 */ diag::warn_fe_backend_unsupported_fp_exceptions, diag::warn_fe_backend_unsupported_fp_rounding, -1,
-  /* DiagArray883 */ diag::warn_template_qualified_friend_ignored, diag::warn_template_qualified_friend_unsupported, -1,
-  /* DiagArray884 */ diag::warn_drv_unsupported_gpopt, -1,
-  /* DiagArray885 */ diag::warn_target_unsupported_nan2008, diag::warn_target_unsupported_nanlegacy, -1,
-  /* DiagArray886 */ diag::warn_drv_dwarf_version_limited_by_target, diag::warn_drv_unsupported_debug_info_opt_for_target, -1,
-  /* DiagArray887 */ diag::warn_attribute_protected_visibility, -1,
-  /* DiagArray888 */ diag::ext_partial_specs_not_deducible, -1,
-  /* DiagArray891 */ diag::warn_unused_but_set_parameter, -1,
-  /* DiagArray892 */ diag::warn_unused_but_set_variable, -1,
-  /* DiagArray893 */ diag::warn_drv_diagnostics_hotness_requires_pgo, diag::warn_drv_diagnostics_misexpect_requires_pgo, diag::warn_drv_empty_joined_argument, diag::warn_drv_input_file_unused, diag::warn_drv_input_file_unused_by_cpp, diag::warn_drv_invalid_arch_name_with_suggestion, diag::warn_drv_preprocessed_input_file_unused, diag::warn_drv_unused_argument, diag::warn_drv_unused_x, diag::warn_ignored_clang_option, diag::warn_ignoring_fdiscard_for_bitcode, diag::warn_ignoring_verify_debuginfo_preserve_export, -1,
-  /* DiagArray894 */ diag::warn_unused_comparison, -1,
-  /* DiagArray895 */ diag::warn_unused_const_variable, -1,
-  /* DiagArray896 */ diag::warn_unused_exception_param, -1,
-  /* DiagArray897 */ diag::warn_unused_function, -1,
-  /* DiagArray898 */ diag::warn_unused_property_expr, -1,
-  /* DiagArray899 */ diag::warn_unused_label, -1,
-  /* DiagArray900 */ diag::warn_unused_lambda_capture, -1,
-  /* DiagArray901 */ diag::warn_unused_local_typedef, -1,
-  /* DiagArray903 */ diag::pp_macro_not_used, -1,
-  /* DiagArray904 */ diag::warn_unused_member_function, -1,
-  /* DiagArray905 */ diag::warn_unused_parameter, -1,
-  /* DiagArray906 */ diag::warn_unused_private_field, -1,
-  /* DiagArray907 */ diag::warn_unused_property_backing_ivar, -1,
-  /* DiagArray908 */ diag::warn_unused_result, diag::warn_unused_result_msg, -1,
-  /* DiagArray909 */ diag::warn_unused_template, -1,
-  /* DiagArray910 */ diag::warn_unused_call, diag::warn_unused_comma_left_operand, diag::warn_unused_constructor, diag::warn_unused_constructor_msg, diag::warn_unused_container_subscript_expr, diag::warn_unused_expr, diag::warn_unused_voidptr, -1,
-  /* DiagArray911 */ diag::warn_unused_variable, -1,
-  /* DiagArray912 */ diag::warn_unused_volatile, -1,
-  /* DiagArray913 */ diag::warn_used_but_marked_unused, -1,
-  /* DiagArray914 */ diag::warn_user_literal_reserved, -1,
-  /* DiagArray915 */ diag::warn_diagnose_if_succeeded, -1,
-  /* DiagArray916 */ diag::warn_second_arg_of_va_start_not_last_named_param, diag::warn_second_parameter_to_va_arg_never_compatible, diag::warn_va_start_type_is_undefined, -1,
-  /* DiagArray917 */ diag::ext_named_variadic_macro, diag::ext_pp_bad_vaopt_use, diag::ext_variadic_macro, -1,
-  /* DiagArray918 */ diag::warn_typecheck_vector_element_sizes_not_equal, -1,
-  /* DiagArray919 */ diag::warn_incompatible_vectors, -1,
-  /* DiagArray921 */ diag::warn_empty_parens_are_function_decl, diag::warn_parens_disambiguated_as_function_declaration, diag::warn_parens_disambiguated_as_variable_declaration, -1,
-  /* DiagArray922 */ diag::warn_decl_in_param_list, diag::warn_redefinition_in_param_list, -1,
-  /* DiagArray923 */ diag::warn_vla_used, -1,
-  /* DiagArray924 */ diag::ext_vla, -1,
-  /* DiagArray925 */ diag::warn_void_pointer_to_enum_cast, -1,
-  /* DiagArray926 */ diag::warn_void_pointer_to_int_cast, -1,
-  /* DiagArray927 */ diag::ext_typecheck_indirection_through_void_pointer, -1,
-  /* DiagArray929 */ diag::warn_wasm_dynamic_exception_spec_ignored, -1,
-  /* DiagArray930 */ diag::warn_weak_template_vtable, -1,
-  /* DiagArray931 */ diag::warn_weak_vtable, -1,
-  /* DiagArray932 */ diag::ext_deprecated_string_literal_conversion, -1,
-  /* DiagArray934 */ diag::warn_xor_used_as_pow, diag::warn_xor_used_as_pow_base, diag::warn_xor_used_as_pow_base_extra, -1,
-  /* DiagArray935 */ diag::warn_zero_as_null_pointer_constant, -1,
-  /* DiagArray936 */ diag::ext_typecheck_zero_array_size, -1,
+  /* DiagArray363 */ diag::ext_hlsl_access_specifiers, -1,
+  /* DiagArray364 */ diag::warn_condition_is_idiomatic_assignment, -1,
+  /* DiagArray365 */ diag::ext_cannot_use_trivial_abi, diag::warn_alias_to_weak_alias, diag::warn_alias_with_section, diag::warn_aligned_attr_underaligned, diag::warn_attr_abi_tag_namespace, diag::warn_attribute_after_definition_ignored, diag::warn_attribute_cmse_entry_static, diag::warn_attribute_dllexport_explicit_instantiation_def, diag::warn_attribute_has_no_effect_on_compile_time_if, diag::warn_attribute_has_no_effect_on_infinite_loop, diag::warn_attribute_iboutlet, diag::warn_attribute_ignored, diag::warn_attribute_ignored_for_field_of_type, diag::warn_attribute_ignored_no_calls_in_stmt, diag::warn_attribute_ignored_on_inline, diag::warn_attribute_ignored_on_non_definition, diag::warn_attribute_invalid_on_definition, diag::warn_attribute_no_decl, diag::warn_attribute_nonnull_no_pointers, diag::warn_attribute_nonnull_parm_no_args, diag::warn_attribute_not_on_decl, diag::warn_attribute_pointer_or_reference_only, diag::warn_attribute_pointers_only, diag::warn_attribute_precede_definition, diag::warn_attribute_return_pointers_only, diag::warn_attribute_return_pointers_refs_only, diag::warn_attribute_sentinel_named_arguments, diag::warn_attribute_sentinel_not_variadic, diag::warn_attribute_type_not_supported, diag::warn_attribute_unknown_visibility, diag::warn_attribute_void_function_method, diag::warn_attribute_weak_on_field, diag::warn_attribute_weak_on_local, diag::warn_attribute_wrong_decl_type, diag::warn_attribute_wrong_decl_type_str, diag::warn_attributes_likelihood_ifstmt_conflict, diag::warn_block_literal_attributes_on_omitted_return_type, diag::warn_cconv_unsupported, diag::warn_cxx11_gnu_attribute_on_type, diag::warn_declspec_allocator_nonpointer, diag::warn_declspec_attribute_ignored, diag::warn_deprecated_anonymous_namespace, diag::warn_deprecated_ignored_on_using, diag::warn_dllimport_dropped_from_inline_function, diag::warn_duplicate_attribute, diag::warn_duplicate_attribute_exact, diag::warn_function_attribute_ignored_in_stmt, diag::warn_function_stmt_attribute_precedence, diag::warn_gc_attribute_weak_on_local, diag::warn_gnu_inline_attribute_requires_inline, diag::warn_ignored_ms_inheritance, diag::warn_ignored_objc_externally_retained, diag::warn_import_on_definition, diag::warn_internal_linkage_local_storage, diag::warn_interrupt_attribute_invalid, diag::warn_microsoft_qualifiers_ignored, diag::warn_mig_server_routine_does_not_return_kern_return_t, diag::warn_mismatched_import, diag::warn_mmap_unknown_attribute, diag::warn_nocf_check_attribute_ignored, diag::warn_noderef_on_non_pointer_or_array, diag::warn_nothrow_attribute_ignored, diag::warn_ns_attribute_wrong_parameter_type, diag::warn_ns_attribute_wrong_return_type, diag::warn_objc_direct_ignored, diag::warn_objc_direct_property_ignored, diag::warn_opencl_attr_deprecated_ignored, diag::warn_require_const_init_added_too_late, diag::warn_riscv_repeated_interrupt_attribute, diag::warn_sycl_kernel_invalid_template_param_type, diag::warn_sycl_kernel_num_of_function_params, diag::warn_sycl_kernel_num_of_template_params, diag::warn_sycl_kernel_return_type, diag::warn_transparent_union_attribute_field_size_align, diag::warn_transparent_union_attribute_floating, diag::warn_transparent_union_attribute_not_definition, diag::warn_transparent_union_attribute_zero_fields, diag::warn_type_attribute_wrong_type, diag::warn_unhandled_ms_attribute_ignored, diag::warn_unsupported_target_attribute, diag::warn_wrong_clang_attr_namespace, -1,
+  /* DiagArray366 */ diag::warn_missing_sdksettings_for_availability_checking, -1,
+  /* DiagArray367 */ diag::warn_drv_unsupported_opt_for_target, diag::warn_ignored_gcc_optimization, -1,
+  /* DiagArray368 */ diag::warn_pragma_intrinsic_builtin, -1,
+  /* DiagArray369 */ diag::warn_pragma_optimize, -1,
+  /* DiagArray370 */ diag::warn_pragma_align_expected_equal, diag::warn_pragma_align_invalid_option, diag::warn_pragma_comment_ignored, diag::warn_pragma_debug_missing_argument, diag::warn_pragma_debug_unexpected_command, diag::warn_pragma_debug_unknown_module, diag::warn_pragma_expected_action_or_r_paren, diag::warn_pragma_expected_colon, diag::warn_pragma_expected_colon_r_paren, diag::warn_pragma_expected_comma, diag::warn_pragma_expected_identifier, diag::warn_pragma_expected_init_seg, diag::warn_pragma_expected_integer, diag::warn_pragma_expected_lparen, diag::warn_pragma_expected_non_wide_string, diag::warn_pragma_expected_predicate, diag::warn_pragma_expected_punc, diag::warn_pragma_expected_rparen, diag::warn_pragma_expected_section_label_or_name, diag::warn_pragma_expected_section_name, diag::warn_pragma_expected_section_push_pop_or_name, diag::warn_pragma_expected_string, diag::warn_pragma_extra_tokens_at_eol, diag::warn_pragma_force_cuda_host_device_bad_arg, diag::warn_pragma_fp_ignored, diag::warn_pragma_init_seg_unsupported_target, diag::warn_pragma_invalid_action, diag::warn_pragma_invalid_argument, diag::warn_pragma_invalid_specific_action, diag::warn_pragma_missing_argument, diag::warn_pragma_ms_fenv_access, diag::warn_pragma_ms_struct, diag::warn_pragma_options_align_reset_failed, diag::warn_pragma_options_expected_align, diag::warn_pragma_pack_invalid_alignment, diag::warn_pragma_pack_malformed, diag::warn_pragma_pop_failed, diag::warn_pragma_pop_macro_no_push, diag::warn_pragma_unknown_extension, diag::warn_pragma_unsupported_action, diag::warn_pragma_unsupported_extension, diag::warn_pragma_unused_expected_var, diag::warn_pragma_unused_expected_var_arg, diag::warn_pragma_unused_undeclared_var, diag::warn_stdc_unknown_rounding_mode, -1,
+  /* DiagArray371 */ diag::warn_arc_lifetime_result_type, diag::warn_block_literal_qualifiers_on_omitted_return_type, diag::warn_qual_return_type, diag::warn_typecheck_function_qualifiers_ignored, -1,
+  /* DiagArray372 */ diag::warn_typecheck_reference_qualifiers, -1,
+  /* DiagArray374 */ diag::warn_auto_implicit_atomic_property, diag::warn_implicit_atomic_property, -1,
+  /* DiagArray375 */ diag::warn_impcast_integer_float_precision_constant, -1,
+  /* DiagArray376 */ diag::warn_impcast_floating_point_to_bool, -1,
+  /* DiagArray377 */ diag::ext_implicit_exception_spec_mismatch, -1,
+  /* DiagArray378 */ diag::warn_unannotated_fallthrough, -1,
+  /* DiagArray379 */ diag::warn_unannotated_fallthrough_per_function, -1,
+  /* DiagArray380 */ diag::warn_impcast_fixed_point_range, -1,
+  /* DiagArray381 */ diag::warn_impcast_float_precision, diag::warn_impcast_float_result_precision, -1,
+  /* DiagArray382 */ diag::ext_implicit_function_decl_c99, diag::ext_implicit_lib_function_decl, diag::ext_implicit_lib_function_decl_c99, diag::warn_builtin_unknown, diag::warn_implicit_function_decl, -1,
+  /* DiagArray383 */ diag::ext_missing_type_specifier, diag::ext_param_not_declared, diag::warn_missing_type_specifier, -1,
+  /* DiagArray384 */ diag::warn_impcast_high_order_zero_bits, diag::warn_impcast_integer_precision, -1,
+  /* DiagArray385 */ diag::warn_impcast_integer_float_precision, -1,
+  /* DiagArray386 */ diag::warn_implicitly_retains_self, -1,
+  /* DiagArray387 */ diag::ext_integer_literal_too_large_for_signed, -1,
+  /* DiagArray389 */ diag::ext_pp_import_directive, -1,
+  /* DiagArray390 */ diag::warn_inaccessible_base_class, -1,
+  /* DiagArray391 */ diag::pp_include_next_absolute_path, -1,
+  /* DiagArray392 */ diag::pp_include_next_in_primary, -1,
+  /* DiagArray393 */ diag::warn_deep_exception_specs_differ, diag::warn_incompatible_exception_specs, -1,
+  /* DiagArray394 */ diag::ext_typecheck_convert_incompatible_function_pointer, -1,
+  /* DiagArray395 */ diag::warn_redecl_library_builtin, -1,
+  /* DiagArray396 */ diag::warn_cxx_ms_struct, diag::warn_npot_ms_struct, -1,
+  /* DiagArray397 */ diag::ext_typecheck_convert_incompatible_pointer, -1,
+  /* DiagArray398 */ diag::ext_nested_pointer_qualifier_mismatch, diag::ext_typecheck_convert_discards_qualifiers, diag::warn_bad_cxx_cast_nested_pointer_addr_space, -1,
+  /* DiagArray399 */ diag::warn_property_types_are_incompatible, -1,
+  /* DiagArray400 */ diag::warn_incompatible_sysroot, -1,
+  /* DiagArray401 */ diag::warn_mmap_incomplete_framework_module_declaration, -1,
+  /* DiagArray402 */ diag::warn_undef_method_impl, -1,
+  /* DiagArray404 */ diag::warn_implicit_decl_no_jmp_buf, -1,
+  /* DiagArray405 */ diag::warn_missing_submodule, diag::warn_mmap_umbrella_dir_not_found, diag::warn_uncovered_module_header, -1,
+  /* DiagArray406 */ diag::warn_redeclaration_without_attribute_prev_attribute_ignored, diag::warn_redeclaration_without_import_attribute, -1,
+  /* DiagArray407 */ diag::warn_inconsistent_destructor_marked_not_override_overriding, -1,
+  /* DiagArray408 */ diag::warn_inconsistent_function_marked_not_override_overriding, -1,
+  /* DiagArray409 */ diag::ext_increment_bool, -1,
+  /* DiagArray410 */ diag::warn_infinite_recursive_function, -1,
+  /* DiagArray412 */ diag::ext_initializer_overrides, diag::warn_initializer_overrides, -1,
+  /* DiagArray413 */ diag::ext_out_of_line_qualified_id_type_names_constructor, -1,
+  /* DiagArray415 */ diag::warn_fe_inline_asm, -1,
+  /* DiagArray416 */ diag::warn_inline_namespace_reopened_noninline, -1,
+  /* DiagArray417 */ diag::ext_operator_new_delete_declared_inline, -1,
+  /* DiagArray418 */ diag::warn_explicit_instantiation_after_specialization, -1,
+  /* DiagArray419 */ diag::ext_typecheck_convert_int_pointer, diag::ext_typecheck_convert_pointer_int, -1,
+  /* DiagArray421 */ diag::warn_enum_constant_in_bool_context, diag::warn_left_shift_in_bool_context, -1,
+  /* DiagArray422 */ diag::warn_int_to_pointer_cast, -1,
+  /* DiagArray423 */ diag::warn_int_to_void_pointer_cast, -1,
+  /* DiagArray424 */ diag::warn_integer_constant_overflow, -1,
+  /* DiagArray425 */ diag::warn_anyx86_interrupt_regsave, -1,
+  /* DiagArray426 */ diag::warn_drv_missing_plugin_arg, diag::warn_drv_missing_plugin_name, diag::warn_drv_msp430_hwmult_mismatch, diag::warn_drv_msp430_hwmult_no_device, diag::warn_drv_msp430_hwmult_unsupported, diag::warn_drv_object_size_disabled_O0, diag::warn_drv_optimization_value, diag::warn_target_unsupported_extension, -1,
+  /* DiagArray427 */ diag::ext_constexpr_function_never_constant_expr, -1,
+  /* DiagArray428 */ diag::warn_iboutlet_object_type, diag::warn_iboutletcollection_property_assign, -1,
+  /* DiagArray429 */ diag::warn_invalid_initializer_from_system_header, -1,
+  /* DiagArray430 */ diag::warn_invalid_ios_deployment_target, -1,
+  /* DiagArray431 */ diag::warn_attribute_no_builtin_invalid_builtin_name, -1,
+  /* DiagArray432 */ diag::warn_falloff_noreturn_function, diag::warn_noreturn_function_has_return_expr, -1,
+  /* DiagArray433 */ diag::ext_offsetof_non_pod_type, diag::ext_offsetof_non_standardlayout_type, -1,
+  /* DiagArray434 */ diag::warn_drv_ps_sdk_dir, diag::warn_drv_unable_to_find_directory_expected, -1,
+  /* DiagArray435 */ diag::ext_partial_spec_not_more_specialized_than_primary, -1,
+  /* DiagArray437 */ diag::ext_empty_character, diag::ext_unterminated_char_or_string, -1,
+  /* DiagArray438 */ diag::warn_bad_character_encoding, diag::warn_bad_string_encoding, -1,
+  /* DiagArray439 */ diag::ext_pp_bad_paste_ms, -1,
+  /* DiagArray440 */ diag::warn_jump_out_of_seh_finally, -1,
+  /* DiagArray441 */ diag::ext_keyword_as_ident, -1,
+  /* DiagArray442 */ diag::warn_pp_macro_hides_keyword, -1,
+  /* DiagArray443 */ diag::ext_param_promoted_not_compatible_with_prototype, -1,
+  /* DiagArray444 */ diag::ext_token_used, -1,
+  /* DiagArray445 */ diag::warn_parameter_size, diag::warn_return_value_size, -1,
+  /* DiagArray447 */ diag::warn_fe_linking_module, -1,
+  /* DiagArray448 */ diag::warn_impcast_literal_float_to_integer, diag::warn_impcast_literal_float_to_integer_out_of_range, -1,
+  /* DiagArray449 */ diag::warn_float_compare_literal, diag::warn_float_overflow, diag::warn_float_underflow, -1,
+  /* DiagArray450 */ diag::ext_template_arg_local_type, -1,
+  /* DiagArray451 */ diag::warn_logical_not_on_lhs_of_check, -1,
+  /* DiagArray452 */ diag::warn_logical_and_in_logical_or, -1,
+  /* DiagArray453 */ diag::ext_c99_longlong, -1,
+  /* DiagArray455 */ diag::ext_pp_macro_redef, -1,
+  /* DiagArray456 */ diag::ext_main_used, diag::ext_noreturn_main, diag::ext_variadic_main, diag::warn_main_one_arg, diag::warn_main_redefined, diag::warn_main_returns_bool_literal, diag::warn_static_main, -1,
+  /* DiagArray457 */ diag::ext_main_returns_nonint, -1,
+  /* DiagArray458 */ diag::warn_has_warning_invalid_option, -1,
+  /* DiagArray459 */ diag::ext_many_braces_around_init, -1,
+  /* DiagArray460 */ diag::warn_max_tokens, diag::warn_max_tokens_total, -1,
+  /* DiagArray461 */ diag::warn_max_unsigned_zero, -1,
+  /* DiagArray462 */ diag::warn_suspicious_sizeof_memset, -1,
+  /* DiagArray463 */ diag::warn_memsize_comparison, -1,
+  /* DiagArray464 */ diag::warn_non_contravariant_param_types, diag::warn_non_covariant_ret_types, -1,
+  /* DiagArray466 */ diag::ext_ms_abstract_keyword, -1,
+  /* DiagArray467 */ diag::ext_anonymous_record_with_type, diag::ext_ms_anonymous_record, -1,
+  /* DiagArray468 */ diag::ext_ms_cast_fn_obj, diag::ext_ms_impcast_fn_obj, -1,
+  /* DiagArray469 */ diag::ext_charize_microsoft, -1,
+  /* DiagArray470 */ diag::ext_comment_paste_microsoft, -1,
+  /* DiagArray471 */ diag::ext_default_init_const, -1,
+  /* DiagArray472 */ diag::ext_pp_operator_used_as_macro_name, -1,
+  /* DiagArray473 */ diag::ext_param_default_argument_redefinition, -1,
+  /* DiagArray474 */ diag::warn_attribute_section_drectve, -1,
+  /* DiagArray475 */ diag::ext_ctrl_z_eof_microsoft, -1,
+  /* DiagArray476 */ diag::ext_ms_forward_ref_enum, -1,
+  /* DiagArray477 */ diag::ext_enumerator_too_large, -1,
+  /* DiagArray478 */ diag::ext_ellipsis_exception_spec, diag::ext_incomplete_in_exception_spec, diag::ext_mismatched_exception_spec, diag::ext_mismatched_exception_spec_explicit_instantiation, diag::ext_override_exception_spec, -1,
+  /* DiagArray479 */ diag::warn_microsoft_dependent_exists, -1,
+  /* DiagArray480 */ diag::ext_ms_explicit_constructor_call, -1,
+  /* DiagArray481 */ diag::warn_member_extra_qualification, -1,
+  /* DiagArray482 */ diag::ext_ms_c_enum_fixed_underlying_type, -1,
+  /* DiagArray483 */ diag::ext_flexible_array_empty_aggregate_ms, diag::ext_flexible_array_union_ms, -1,
+  /* DiagArray484 */ diag::ext_goto_into_protected_scope, -1,
+  /* DiagArray485 */ diag::ext_ms_ambiguous_direct_base, -1,
+  /* DiagArray486 */ diag::ext_pp_include_search_ms, -1,
+  /* DiagArray487 */ diag::ext_mutable_reference, -1,
+  /* DiagArray488 */ diag::ext_pure_function_definition, -1,
+  /* DiagArray489 */ diag::ext_static_non_static, -1,
+  /* DiagArray490 */ diag::ext_ms_sealed_keyword, -1,
+  /* DiagArray491 */ diag::ext_ms_static_assert, -1,
+  /* DiagArray492 */ diag::ext_explicit_instantiation_duplicate, diag::ext_found_in_dependent_base, diag::ext_found_later_in_class, diag::ext_ms_delayed_template_argument, diag::ext_ms_deref_template_argument, diag::ext_ms_template_spec_redecl_out_of_scope, diag::ext_ms_template_type_arg_missing_typename, diag::ext_static_out_of_line, diag::ext_undeclared_unqual_id_with_dependent_base, diag::ext_unqualified_base_class, -1,
+  /* DiagArray493 */ diag::ext_template_param_shadow, -1,
+  /* DiagArray494 */ diag::ext_union_member_of_reference_type, -1,
+  /* DiagArray495 */ diag::ext_friend_tag_redecl_outside_namespace, -1,
+  /* DiagArray496 */ diag::ext_ms_using_declaration_inaccessible, -1,
+  /* DiagArray497 */ diag::ext_pseudo_dtor_on_void, -1,
+  /* DiagArray498 */ diag::warn_profile_data_misexpect, -1,
+  /* DiagArray499 */ diag::warn_misleading_indentation, -1,
+  /* DiagArray500 */ diag::warn_mismatched_delete_new, -1,
+  /* DiagArray501 */ diag::warn_conflicting_param_types, -1,
+  /* DiagArray502 */ diag::warn_conflicting_ret_types, -1,
+  /* DiagArray503 */ diag::warn_struct_class_previous_tag_mismatch, diag::warn_struct_class_tag_mismatch, -1,
+  /* DiagArray504 */ diag::warn_missing_braces, -1,
+  /* DiagArray505 */ diag::ext_constinit_missing, -1,
+  /* DiagArray506 */ diag::ext_no_declarators, diag::ext_standalone_specifier, diag::ext_typedef_without_a_name, diag::warn_standalone_specifier, -1,
+  /* DiagArray507 */ diag::ext_missing_exception_specification, -1,
+  /* DiagArray508 */ diag::warn_missing_field_initializers, -1,
+  /* DiagArray511 */ diag::warn_missing_method_return_type, -1,
+  /* DiagArray512 */ diag::warn_overriding_method_missing_noescape, -1,
+  /* DiagArray513 */ diag::warn_suggest_noreturn_block, diag::warn_suggest_noreturn_function, -1,
+  /* DiagArray514 */ diag::warn_cconv_knr, -1,
+  /* DiagArray515 */ diag::warn_missing_prototype, -1,
+  /* DiagArray516 */ diag::warn_missing_selector_name, -1,
+  /* DiagArray517 */ diag::warn_missing_sysroot, -1,
+  /* DiagArray518 */ diag::warn_missing_variable_declarations, -1,
+  /* DiagArray519 */ diag::warn_assume_attribute_string_unknown_suggested, -1,
+  /* DiagArray520 */ diag::remark_module_build, diag::remark_module_build_done, diag::remark_module_lock_failure, diag::remark_module_lock_timeout, -1,
+  /* DiagArray521 */ diag::warn_module_conflict, diag::warn_module_system_bit_conflict, -1,
+  /* DiagArray522 */ diag::warn_module_config_mismatch, -1,
+  /* DiagArray523 */ diag::warn_duplicate_module_file_extension, -1,
+  /* DiagArray524 */ diag::remark_module_import, -1,
+  /* DiagArray525 */ diag::ext_module_import_in_extern_c, -1,
+  /* DiagArray526 */ diag::remark_module_lock, -1,
+  /* DiagArray527 */ diag::ext_equivalent_internal_linkage_decl_in_modules, -1,
+  /* DiagArray528 */ diag::ext_module_import_not_at_top_level_noop, -1,
+  /* DiagArray532 */ diag::warn_drv_msvc_not_found, -1,
+  /* DiagArray533 */ diag::warn_multichar_character_literal, -1,
+  /* DiagArray534 */ diag::warn_vbase_moved_multiple_times, -1,
+  /* DiagArray536 */ diag::ext_anonymous_record_with_anonymous_type, -1,
+  /* DiagArray538 */ diag::warn_operator_new_returns_null, -1,
+  /* DiagArray539 */ diag::ext_no_newline_eof, diag::warn_no_newline_eof, -1,
+  /* DiagArray540 */ diag::warn_dereference_of_noderef_type, diag::warn_dereference_of_noderef_type_no_decl, diag::warn_noderef_to_dereferenceable_pointer, -1,
+  /* DiagArray542 */ diag::ext_non_c_like_anon_struct_in_typedef, -1,
+  /* DiagArray544 */ diag::warn_non_literal_null_pointer, -1,
+  /* DiagArray545 */ diag::warn_non_modular_include_in_framework_module, -1,
+  /* DiagArray546 */ diag::warn_non_modular_include_in_module, -1,
+  /* DiagArray547 */ diag::warn_cannot_pass_non_pod_arg_to_vararg, diag::warn_non_pod_vararg_with_format_string, diag::warn_second_parameter_to_va_arg_not_pod, diag::warn_second_parameter_to_va_arg_ownership_qualified, -1,
+  /* DiagArray548 */ diag::warn_alignment_not_power_of_two, -1,
+  /* DiagArray549 */ diag::warn_non_virtual_dtor, -1,
+  /* DiagArray550 */ diag::warn_null_arg, diag::warn_null_ret, -1,
+  /* DiagArray552 */ diag::pp_nonportable_path, -1,
+  /* DiagArray553 */ diag::pp_nonportable_system_path, -1,
+  /* DiagArray554 */ diag::warn_neon_vector_initializer_non_portable, -1,
+  /* DiagArray555 */ diag::warn_cstruct_memaccess, -1,
+  /* DiagArray556 */ diag::warn_nsconsumed_attribute_mismatch, -1,
+  /* DiagArray557 */ diag::warn_nsreturns_retained_attribute_mismatch, -1,
+  /* DiagArray558 */ diag::warn_null_in_arithmetic_operation, diag::warn_null_in_comparison_operation, -1,
+  /* DiagArray559 */ diag::null_in_char_or_string, diag::null_in_file, -1,
+  /* DiagArray560 */ diag::warn_impcast_null_pointer_to_integer, -1,
+  /* DiagArray561 */ diag::warn_binding_null_to_reference, diag::warn_indirection_through_null, -1,
+  /* DiagArray562 */ diag::warn_pointer_arith_null_ptr, -1,
+  /* DiagArray563 */ diag::warn_pointer_sub_null_ptr, -1,
+  /* DiagArray564 */ diag::warn_conflicting_nullability_attr_overriding_param_types, diag::warn_conflicting_nullability_attr_overriding_ret_types, diag::warn_mismatched_nullability_attr, diag::warn_null_resettable_setter, diag::warn_nullability_duplicate, -1,
+  /* DiagArray565 */ diag::warn_nullability_missing, -1,
+  /* DiagArray566 */ diag::warn_nullability_missing_array, -1,
+  /* DiagArray567 */ diag::warn_nullability_declspec, -1,
+  /* DiagArray568 */ diag::ext_nullability, -1,
+  /* DiagArray569 */ diag::warn_nullability_inferred_on_nested_type, -1,
+  /* DiagArray570 */ diag::warn_nullability_lost, -1,
+  /* DiagArray571 */ diag::warn_autosynthesis_property_ivar_match, -1,
+  /* DiagArray572 */ diag::warn_impcast_constant_value_to_objc_bool, -1,
+  /* DiagArray573 */ diag::warn_objc_boxing_invalid_utf8_string, -1,
+  /* DiagArray574 */ diag::warn_objc_circular_container, -1,
+  /* DiagArray576 */ diag::warn_objc_designated_init_missing_super_call, diag::warn_objc_designated_init_non_designated_init_call, diag::warn_objc_designated_init_non_super_designated_init_call, diag::warn_objc_implementation_missing_designated_init_override, diag::warn_objc_secondary_init_missing_init_call, diag::warn_objc_secondary_init_super_init_call, -1,
+  /* DiagArray577 */ diag::warn_nsdictionary_duplicate_key, -1,
+  /* DiagArray578 */ diag::warn_superclass_variable_sized_type_not_at_end, diag::warn_variable_sized_ivar_visibility, -1,
+  /* DiagArray579 */ diag::warn_forward_class_redefinition, -1,
+  /* DiagArray580 */ diag::warn_ivars_in_interface, -1,
+  /* DiagArray581 */ diag::warn_objc_literal_comparison, -1,
+  /* DiagArray582 */ diag::warn_impcast_objective_c_literal_to_bool, diag::warn_objc_collection_literal_element, -1,
+  /* DiagArray583 */ diag::warn_pp_objc_macro_redef_ignored, -1,
+  /* DiagArray584 */ diag::warn_messaging_unqualified_id, -1,
+  /* DiagArray585 */ diag::warn_class_method_not_found, diag::warn_class_method_not_found_with_typo, diag::warn_inst_method_not_found, diag::warn_instance_method_not_found_with_typo, diag::warn_instance_method_on_class_found, diag::warn_root_inst_method_not_found, -1,
+  /* DiagArray586 */ diag::warn_missing_explicit_synthesis, -1,
+  /* DiagArray587 */ diag::warn_objc_missing_super_call, -1,
+  /* DiagArray588 */ diag::warn_multiple_method_decl, -1,
+  /* DiagArray589 */ diag::warn_objc_property_retain_of_block, -1,
+  /* DiagArray590 */ diag::warn_objc_pointer_cxx_catch_fragile, -1,
+  /* DiagArray591 */ diag::warn_objc_property_assign_on_object, -1,
+  /* DiagArray592 */ diag::warn_impl_required_for_class_property, diag::warn_impl_required_in_category_for_class_property, diag::warn_setter_getter_impl_required, diag::warn_setter_getter_impl_required_in_category, -1,
+  /* DiagArray593 */ diag::warn_property_implicitly_mismatched, -1,
+  /* DiagArray594 */ diag::warn_cocoa_naming_owned_rule, -1,
+  /* DiagArray595 */ diag::warn_objc_property_default_assign_on_object, diag::warn_objc_property_no_assignment_attribute, -1,
+  /* DiagArray596 */ diag::warn_autosynthesis_property_in_superclass, diag::warn_no_autosynthesis_property, diag::warn_no_autosynthesis_shared_ivar_property, -1,
+  /* DiagArray597 */ diag::warn_category_method_impl_match, -1,
+  /* DiagArray598 */ diag::warn_auto_synthesizing_protocol_property, -1,
+  /* DiagArray599 */ diag::warn_objc_redundant_qualified_class_type, -1,
+  /* DiagArray600 */ diag::warn_objc_readonly_property_has_setter, -1,
+  /* DiagArray602 */ diag::warn_objc_redundant_literal_use, -1,
+  /* DiagArray603 */ diag::warn_objc_root_class_missing, -1,
+  /* DiagArray605 */ diag::warn_impcast_float_to_objc_signed_char_bool, -1,
+  /* DiagArray606 */ diag::warn_impcast_int_to_objc_signed_char_bool, -1,
+  /* DiagArray607 */ diag::warn_objc_string_literal_comparison, -1,
+  /* DiagArray608 */ diag::warn_concatenated_nsarray_literal, -1,
+  /* DiagArray609 */ diag::warn_objc_unsafe_perform_selector, -1,
+  /* DiagArray610 */ diag::warn_odr_different_num_template_parameters, diag::warn_odr_different_template_parameter_kind, diag::warn_odr_field_type_inconsistent, diag::warn_odr_function_type_inconsistent, diag::warn_odr_ivar_type_inconsistent, diag::warn_odr_non_type_parameter_type_inconsistent, diag::warn_odr_objc_method_num_params_inconsistent, diag::warn_odr_objc_method_param_type_inconsistent, diag::warn_odr_objc_method_result_type_inconsistent, diag::warn_odr_objc_method_variadic_inconsistent, diag::warn_odr_objc_property_impl_kind_inconsistent, diag::warn_odr_objc_property_type_inconsistent, diag::warn_odr_objc_superclass_inconsistent, diag::warn_odr_objc_synthesize_ivar_inconsistent, diag::warn_odr_parameter_pack_non_pack, diag::warn_odr_tag_type_inconsistent, diag::warn_odr_variable_multiple_def, diag::warn_odr_variable_type_inconsistent, -1,
+  /* DiagArray611 */ diag::warn_old_style_cast, -1,
+  /* DiagArray613 */ diag::ext_opencl_ext_vector_type_rgba_selector, -1,
+  /* DiagArray615 */ diag::ext_omp_attributes, -1,
+  /* DiagArray616 */ diag::warn_omp_alignment_not_power_of_two, diag::warn_omp_allocate_thread_on_task_target_directive, diag::warn_omp_ctx_incompatible_property_for_selector, diag::warn_omp_ctx_incompatible_score_for_property, diag::warn_omp_ctx_incompatible_selector_for_set, diag::warn_omp_ctx_selector_without_properties, diag::warn_omp_declare_variant_ctx_mutiple_use, diag::warn_omp_declare_variant_ctx_not_a_property, diag::warn_omp_declare_variant_ctx_not_a_selector, diag::warn_omp_declare_variant_ctx_not_a_set, diag::warn_omp_declare_variant_expected, diag::warn_omp_declare_variant_string_literal_or_identifier, diag::warn_omp_linear_step_zero, diag::warn_omp_more_one_device_type_clause, diag::warn_omp_more_one_interop_type, diag::warn_omp_unknown_assumption_clause_missing_id, diag::warn_omp_unknown_assumption_clause_without_args, diag::warn_omp_used_different_allocator, -1,
+  /* DiagArray617 */ diag::ext_omp_loop_not_canonical_init, diag::warn_omp_loop_64_bit_var, -1,
+  /* DiagArray618 */ diag::warn_omp_non_trivial_type_mapped, -1,
+  /* DiagArray619 */ diag::warn_drv_omp_offload_target_duplicate, diag::warn_omp_declare_target_after_first_use, diag::warn_omp_not_in_target_context, -1,
+  /* DiagArray620 */ diag::warn_drv_fine_grained_bitfield_accesses_ignored, diag::warn_drv_fjmc_for_elf_only, diag::warn_drv_jmc_requires_debuginfo, diag::warn_drv_moutline_atomics_unsupported_opt, diag::warn_drv_moutline_unsupported_opt, diag::warn_drv_needs_hvx, diag::warn_drv_ps4_force_pic, diag::warn_drv_unsupported_longcalls, diag::warn_drv_unsupported_option_for_offload_arch_req_feature, diag::warn_drv_unsupported_option_for_target, diag::warn_drv_unsupported_pic_with_mabicalls, diag::warn_drv_unsupported_sdata, -1,
+  /* DiagArray621 */ diag::ext_typecheck_ordered_comparison_of_function_pointers, diag::warn_typecheck_ordered_comparison_of_function_pointers, -1,
+  /* DiagArray622 */ diag::ext_out_of_line_declaration, -1,
+  /* DiagArray623 */ diag::ext_use_out_of_scope_declaration, -1,
+  /* DiagArray624 */ diag::warn_overaligned_type, -1,
+  /* DiagArray626 */ diag::ext_string_too_long, -1,
+  /* DiagArray627 */ diag::warn_overloaded_shift_in_comparison, -1,
+  /* DiagArray628 */ diag::warn_overloaded_virtual, -1,
+  /* DiagArray630 */ diag::warn_fe_override_module, -1,
+  /* DiagArray631 */ diag::warn_conflicting_overriding_param_modifiers, diag::warn_conflicting_overriding_param_types, diag::warn_conflicting_overriding_ret_type_modifiers, diag::warn_conflicting_overriding_ret_types, diag::warn_conflicting_overriding_variadic, diag::warn_non_contravariant_overriding_param_types, diag::warn_non_covariant_overriding_ret_types, -1,
+  /* DiagArray632 */ diag::warn_drv_overriding_flag_option, -1,
+  /* DiagArray633 */ diag::warn_unnecessary_packed, -1,
+  /* DiagArray634 */ diag::warn_padded_struct_anon_field, diag::warn_padded_struct_field, diag::warn_padded_struct_size, -1,
+  /* DiagArray635 */ diag::warn_condition_is_assignment, diag::warn_precedence_bitwise_rel, diag::warn_precedence_conditional, -1,
+  /* DiagArray636 */ diag::warn_equality_with_extra_parens, -1,
+  /* DiagArray638 */ diag::remark_fe_backend_optimization_remark, -1,
+  /* DiagArray639 */ diag::remark_fe_backend_optimization_remark_analysis, diag::remark_fe_backend_optimization_remark_analysis_aliasing, diag::remark_fe_backend_optimization_remark_analysis_fpcommute, -1,
+  /* DiagArray640 */ diag::warn_fe_backend_optimization_failure, -1,
+  /* DiagArray641 */ diag::remark_fe_backend_optimization_remark_missed, -1,
+  /* DiagArray642 */ diag::warn_module_uses_date_time, -1,
+  /* DiagArray643 */ diag::ext_aggregate_init_not_constant, diag::ext_anonymous_record_with_type, diag::ext_anonymous_struct_union_qualified, diag::ext_array_size_conversion, diag::ext_auto_new_list_init, diag::ext_c99_array_usage, diag::ext_c99_compound_literal, diag::ext_c99_feature, diag::ext_c99_flexible_array_member, diag::ext_c99_variable_decl_in_for_loop, diag::ext_cast_fn_obj, diag::ext_clang_diagnose_if, diag::ext_clang_enable_if, diag::ext_cxx11_enum_fixed_underlying_type, diag::ext_designated_init, diag::ext_dtor_name_ambiguous, diag::ext_dtor_named_in_wrong_scope, diag::ext_duplicate_declspec, diag::ext_ellipsis_exception_spec, diag::ext_empty_fnmacro_arg, diag::ext_enum_value_not_int, diag::ext_enumerator_list_comma_c, diag::ext_enumerator_list_comma_cxx, diag::ext_explicit_instantiation_without_qualified_id, diag::ext_expr_not_ice, diag::ext_extern_template, diag::ext_extra_semi, diag::ext_forward_ref_enum, diag::ext_freestanding_complex, diag::ext_gnu_array_range, diag::ext_hex_constant_invalid, diag::ext_hex_literal_invalid, diag::ext_ident_list_in_param, diag::ext_in_class_initializer_non_constant, diag::ext_integer_complement_complex, diag::ext_integer_increment_complex, diag::ext_internal_in_extern_inline_quiet, diag::ext_line_comment, diag::ext_main_used, diag::ext_mixed_decls_code, diag::ext_multi_line_line_comment, diag::ext_named_variadic_macro, diag::ext_no_newline_eof, diag::ext_nonstandard_escape, diag::ext_ns_enum_attribute, diag::ext_opencl_double_without_pragma, diag::ext_pointer_to_const_ref_member_on_rvalue, diag::ext_pp_bad_vaargs_use, diag::ext_pp_comma_expr, diag::ext_pp_ident_directive, diag::ext_pp_line_too_big, diag::ext_pp_opencl_variadic_macros, diag::ext_pp_warning_directive, diag::ext_return_has_void_expr, diag::ext_rvalue_to_reference_access_ctor, diag::ext_rvalue_to_reference_temp_copy_no_viable, diag::ext_sizeof_alignof_function_type, diag::ext_sizeof_alignof_void_type, diag::ext_subscript_non_lvalue, diag::ext_subscript_overload, diag::ext_thread_before, diag::ext_typecheck_addrof_void, diag::ext_typecheck_cast_nonscalar, diag::ext_typecheck_comparison_of_fptr_to_void, diag::ext_typecheck_cond_one_void, diag::ext_typecheck_convert_pointer_void_func, diag::ext_typecheck_ordered_comparison_of_pointer_and_zero, diag::ext_variadic_macro, diag::warn_defined_in_function_type_macro, diag::warn_format_conversion_argument_type_mismatch_pedantic, diag::warn_kern_is_method, diag::warn_strict_prototypes, -1,
+  /* DiagArray644 */ diag::warn_opencl_unsupported_core_feature, diag::warn_pragma_extension_is_core, -1,
+  /* DiagArray646 */ diag::warn_pessimizing_move_on_initialization, diag::warn_pessimizing_move_on_return, -1,
+  /* DiagArray647 */ diag::ext_sizeof_alignof_function_type, diag::ext_sizeof_alignof_void_type, diag::warn_sub_ptr_zero_size_types, -1,
+  /* DiagArray648 */ diag::warn_cast_nonnull_to_bool, diag::warn_impcast_pointer_to_bool, -1,
+  /* DiagArray649 */ diag::warn_pointer_compare, -1,
+  /* DiagArray650 */ diag::ext_typecheck_comparison_of_pointer_integer, -1,
+  /* DiagArray651 */ diag::ext_typecheck_convert_incompatible_pointer_sign, -1,
+  /* DiagArray652 */ diag::warn_pointer_to_enum_cast, -1,
+  /* DiagArray653 */ diag::warn_pointer_to_int_cast, -1,
+  /* DiagArray654 */ diag::ext_typecheck_cond_incompatible_pointers, -1,
+  /* DiagArray655 */ diag::warn_poison_system_directories, -1,
+  /* DiagArray656 */ diag::warn_potentially_direct_selector_expression, -1,
+  /* DiagArray657 */ diag::warn_side_effects_typeid, -1,
+  /* DiagArray658 */ diag::warn_pragma_attribute_unused, -1,
+  /* DiagArray659 */ diag::pp_pragma_once_in_main_file, -1,
+  /* DiagArray660 */ diag::warn_pragma_pack_modified_after_include, diag::warn_pragma_pack_no_pop_eof, -1,
+  /* DiagArray661 */ diag::warn_pragma_pack_non_default_at_include, -1,
+  /* DiagArray662 */ diag::pp_pragma_sysheader_in_main_file, -1,
+  /* DiagArray663 */ diag::warn_no_support_for_eval_method_source_on_m32, diag::warn_redefine_extname_not_applied, -1,
+  /* DiagArray664 */ diag::warn_cxx11_compat_constexpr_body_invalid_stmt, diag::warn_cxx11_compat_constexpr_body_multiple_return, diag::warn_cxx11_compat_constexpr_body_no_return, diag::warn_cxx11_compat_constexpr_local_var, diag::warn_cxx11_compat_constexpr_type_definition, diag::warn_cxx11_compat_decltype_auto_type_specifier, diag::warn_cxx11_compat_deduced_return_type, diag::warn_cxx11_compat_digit_separator, diag::warn_cxx11_compat_generic_lambda, diag::warn_cxx11_compat_init_capture, diag::warn_cxx11_compat_variable_template, -1,
+  /* DiagArray666 */ diag::warn_cxx14_compat_class_template_argument_deduction, diag::warn_cxx14_compat_constexpr_if, diag::warn_cxx14_compat_constexpr_on_lambda, diag::warn_cxx14_compat_decomp_decl, diag::warn_cxx14_compat_fold_expression, diag::warn_cxx14_compat_init_statement, diag::warn_cxx14_compat_inline_variable, diag::warn_cxx14_compat_nested_namespace_definition, diag::warn_cxx14_compat_star_this_lambda_capture, diag::warn_cxx14_compat_static_assert_no_message, diag::warn_cxx14_compat_template_nontype_parm_auto_type, diag::warn_cxx14_compat_template_template_param_typename, diag::warn_cxx14_compat_u8_character_literal, diag::warn_cxx14_compat_using_attribute_ns, diag::warn_cxx17_compat_multi_using_declaration, diag::warn_cxx17_compat_using_declaration_pack, diag::warn_for_range_begin_end_types_differ, -1,
+  /* DiagArray667 */ diag::warn_cxx14_compat_ns_enum_attribute, diag::warn_cxx17_hex_literal, -1,
+  /* DiagArray668 */ diag::warn_cxx17_compat_adl_only_template_id, diag::warn_cxx17_compat_bitfield_member_init, diag::warn_cxx17_compat_constexpr_body_invalid_stmt, diag::warn_cxx17_compat_constexpr_ctor_missing_init, diag::warn_cxx17_compat_constexpr_function_try_block, diag::warn_cxx17_compat_constexpr_local_var_no_init, diag::warn_cxx17_compat_constexpr_union_ctor_no_init, diag::warn_cxx17_compat_constexpr_virtual, diag::warn_cxx17_compat_decomp_decl_spec, diag::warn_cxx17_compat_defaulted_comparison, diag::warn_cxx17_compat_defaulted_method_type_mismatch, diag::warn_cxx17_compat_equals_this_lambda_capture, diag::warn_cxx17_compat_explicit_bool, diag::warn_cxx17_compat_for_range_init_stmt, diag::warn_cxx17_compat_init_capture_pack, diag::warn_cxx17_compat_inline_nested_namespace_definition, diag::warn_cxx17_compat_lambda_def_ctor_assign, diag::warn_cxx17_compat_lambda_template_parameter_list, diag::warn_cxx17_compat_missing_varargs_arg, diag::warn_cxx17_compat_spaceship, diag::warn_cxx17_compat_template_nontype_parm_type, diag::warn_cxx17_compat_unicode_type, diag::warn_cxx17_compat_using_decl_class_member_enumerator, diag::warn_cxx17_compat_using_decl_non_member_enumerator, diag::warn_cxx17_compat_using_decl_scoped_enumerator, diag::warn_cxx17_compat_using_enum_declaration, -1,
+  /* DiagArray669 */ diag::warn_cxx17_compat_designated_init, diag::warn_cxx17_compat_pointer_to_const_ref_member_on_rvalue, -1,
+  /* DiagArray670 */ diag::ext_subscript_overload, diag::warn_cxx20_alias_in_init_statement, diag::warn_cxx20_compat_auto_expr, diag::warn_cxx20_compat_consteval_if, diag::warn_cxx20_compat_constexpr_body_invalid_stmt, diag::warn_cxx20_compat_constexpr_var, diag::warn_cxx20_compat_decl_attrs_on_lambda, diag::warn_cxx20_compat_size_t_suffix, -1,
+  /* DiagArray672 */ diag::warn_c17_compat_bit_int, diag::warn_c17_compat_static_assert_no_message, diag::warn_c2x_compat_bitint_suffix, diag::warn_c2x_compat_digit_separator, -1,
+  /* DiagArray674 */ diag::warn_omp51_compat_attributes, -1,
+  /* DiagArray675 */ diag::ext_predef_outside_function, -1,
+  /* DiagArray676 */ diag::warn_private_extern, -1,
+  /* DiagArray677 */ diag::warn_use_of_private_header_outside_module, -1,
+  /* DiagArray678 */ diag::warn_mmap_mismatched_private_module_name, diag::warn_mmap_mismatched_private_submodule, diag::warn_mmap_redundant_export_as, diag::warn_no_priv_submodule_use_toplevel, -1,
+  /* DiagArray679 */ diag::warn_profile_data_missing, -1,
+  /* DiagArray680 */ diag::warn_profile_data_out_of_date, -1,
+  /* DiagArray681 */ diag::warn_profile_data_unprofiled, -1,
+  /* DiagArray682 */ diag::warn_property_access_suggest, -1,
+  /* DiagArray683 */ diag::warn_property_attr_mismatch, diag::warn_property_attribute, diag::warn_property_redecl_getter_mismatch, diag::warn_readonly_property, -1,
+  /* DiagArray684 */ diag::warn_unimplemented_protocol_method, -1,
+  /* DiagArray685 */ diag::warn_protocol_property_mismatch, -1,
+  /* DiagArray686 */ diag::warn_avx_calling_convention, -1,
+  /* DiagArray687 */ diag::err_func_returning_qualified_void, -1,
+  /* DiagArray688 */ diag::warn_quoted_include_in_framework_header, -1,
+  /* DiagArray690 */ diag::warn_for_range_ref_binds_ret_temp, -1,
+  /* DiagArray691 */ diag::warn_for_range_const_ref_binds_temp_built_from_ref, diag::warn_for_range_copy, -1,
+  /* DiagArray692 */ diag::warn_auto_readonly_iboutlet_property, -1,
+  /* DiagArray693 */ diag::warn_bad_receiver_type, -1,
+  /* DiagArray694 */ diag::warn_receiver_forward_class, diag::warn_receiver_forward_instance, -1,
+  /* DiagArray695 */ diag::ext_member_redeclared, -1,
+  /* DiagArray696 */ diag::warn_consteval_if_always_true, -1,
+  /* DiagArray698 */ diag::warn_redundant_move_on_return, -1,
+  /* DiagArray699 */ diag::warn_redundant_parens_around_declarator, -1,
+  /* DiagArray700 */ diag::ext_register_storage_class, -1,
+  /* DiagArray701 */ diag::warn_reinterpret_different_from_static, -1,
+  /* DiagArray702 */ diag::remark_fe_backend_plugin, -1,
+  /* DiagArray704 */ diag::warn_initializer_out_of_order, diag::warn_some_initializers_out_of_order, -1,
+  /* DiagArray705 */ diag::ext_designated_init_reordered, -1,
+  /* DiagArray706 */ diag::warn_objc_requires_super_protocol, -1,
+  /* DiagArray708 */ diag::warn_reserved_extern_symbol, -1,
+  /* DiagArray709 */ diag::warn_pp_macro_is_reserved_id, -1,
+  /* DiagArray710 */ diag::ext_ms_reserved_user_defined_literal, diag::ext_reserved_user_defined_literal, -1,
+  /* DiagArray711 */ diag::warn_pragma_restrict_expansion_macro_use, -1,
+  /* DiagArray712 */ diag::ext_retained_language_linkage, -1,
+  /* DiagArray713 */ diag::warn_ret_addr_label, diag::warn_ret_local_temp_addr_ref, diag::warn_ret_stack_addr_ref, -1,
+  /* DiagArray715 */ diag::ext_return_has_expr, diag::ext_return_missing_expr, diag::warn_falloff_nonvoid_coroutine, diag::warn_falloff_nonvoid_function, diag::warn_falloff_nonvoid_lambda, diag::warn_maybe_falloff_nonvoid_coroutine, diag::warn_maybe_falloff_nonvoid_function, diag::warn_maybe_falloff_nonvoid_lambda, diag::warn_return_missing_expr, -1,
+  /* DiagArray716 */ diag::warn_return_value_udt, diag::warn_return_value_udt_incomplete, -1,
+  /* DiagArray717 */ diag::ext_ovl_rewrite_equalequal_not_bool, -1,
+  /* DiagArray718 */ diag::remark_cc1_round_trip_generated, -1,
+  /* DiagArray719 */ diag::warn_no_dynamic_cast_with_rtti_disabled, diag::warn_no_typeid_with_rtti_disabled, -1,
+  /* DiagArray720 */ diag::remark_sanitize_address_insert_extra_padding_accepted, diag::remark_sanitize_address_insert_extra_padding_rejected, -1,
+  /* DiagArray721 */ diag::remark_pp_search_path_usage, -1,
+  /* DiagArray722 */ diag::warn_attribute_section_on_redeclaration, diag::warn_duplicate_codeseg_attribute, diag::warn_mismatched_section, -1,
+  /* DiagArray723 */ diag::warn_unimplemented_selector, -1,
+  /* DiagArray724 */ diag::warn_multiple_selectors, -1,
+  /* DiagArray725 */ diag::warn_self_assignment_builtin, -1,
+  /* DiagArray726 */ diag::warn_identity_field_assign, -1,
+  /* DiagArray727 */ diag::warn_self_assignment_overloaded, -1,
+  /* DiagArray728 */ diag::warn_self_move, -1,
+  /* DiagArray729 */ diag::warn_semicolon_before_method_body, -1,
+  /* DiagArray730 */ diag::warn_missing_sentinel, diag::warn_not_enough_argument, -1,
+  /* DiagArray732 */ diag::warn_fe_serialized_diag_failure, diag::warn_fe_serialized_diag_failure_during_finalisation, diag::warn_fe_serialized_diag_merge_failure, -1,
+  /* DiagArray733 */ diag::warn_decl_shadow, -1,
+  /* DiagArray735 */ diag::warn_shadow_field, -1,
+  /* DiagArray736 */ diag::warn_ctor_parm_shadows_field, -1,
+  /* DiagArray737 */ diag::warn_modifying_shadowing_decl, -1,
+  /* DiagArray738 */ diag::warn_ivar_use_hidden, -1,
+  /* DiagArray739 */ diag::warn_decl_shadow_uncaptured_local, -1,
+  /* DiagArray740 */ diag::warn_shift_negative, -1,
+  /* DiagArray741 */ diag::warn_shift_gt_typewidth, -1,
+  /* DiagArray742 */ diag::warn_shift_lhs_negative, -1,
+  /* DiagArray743 */ diag::warn_addition_in_bitshift, -1,
+  /* DiagArray744 */ diag::warn_shift_result_gt_typewidth, -1,
+  /* DiagArray745 */ diag::warn_shift_result_sets_sign_bit, -1,
+  /* DiagArray746 */ diag::warn_impcast_integer_64_32, -1,
+  /* DiagArray747 */ diag::warn_mixed_sign_comparison, -1,
+  /* DiagArray748 */ diag::warn_impcast_integer_sign, diag::warn_impcast_integer_sign_conditional, diag::warn_impcast_nonnegative_result, -1,
+  /* DiagArray750 */ diag::warn_no_underlying_type_specified_for_enum_bitfield, -1,
+  /* DiagArray751 */ diag::ext_wchar_t_sign_spec, -1,
+  /* DiagArray752 */ diag::warn_sizeof_array_param, -1,
+  /* DiagArray753 */ diag::warn_sizeof_array_decay, -1,
+  /* DiagArray754 */ diag::warn_division_sizeof_array, -1,
+  /* DiagArray755 */ diag::warn_division_sizeof_ptr, -1,
+  /* DiagArray756 */ diag::warn_sizeof_pointer_expr_memaccess, diag::warn_sizeof_pointer_type_memaccess, -1,
+  /* DiagArray757 */ diag::warn_slash_u_filename, -1,
+  /* DiagArray758 */ diag::warn_slh_does_not_support_asm_goto, -1,
+  /* DiagArray759 */ diag::warn_sometimes_uninit_var, -1,
+  /* DiagArray760 */ diag::warn_fe_source_mgr, -1,
+  /* DiagArray761 */ diag::warn_omp_declare_variant_after_emitted, diag::warn_omp_declare_variant_after_used, diag::warn_omp_declare_variant_marked_as_declare_variant, diag::warn_omp_declare_variant_score_not_constant, diag::warn_omp_nesting_simd, diag::warn_pragma_omp_ignored, diag::warn_unknown_declare_variant_isa_trait, -1,
+  /* DiagArray762 */ diag::warn_sampler_initializer_invalid_bits, -1,
+  /* DiagArray764 */ diag::warn_stack_exhausted, -1,
+  /* DiagArray765 */ diag::warn_stack_clash_protection_inline_asm, -1,
+  /* DiagArray766 */ diag::ext_in_class_initializer_float_type_cxx11, -1,
+  /* DiagArray767 */ diag::ext_internal_in_extern_inline, diag::ext_internal_in_extern_inline_quiet, -1,
+  /* DiagArray768 */ diag::warn_static_inline_explicit_inst_ignored, -1,
+  /* DiagArray769 */ diag::warn_static_local_in_extern_inline, -1,
+  /* DiagArray770 */ diag::warn_static_self_reference_in_init, -1,
+  /* DiagArray771 */ diag::warn_drv_libstdcxx_not_found, -1,
+  /* DiagArray783 */ diag::warn_strict_potentially_direct_selector_expression, -1,
+  /* DiagArray784 */ diag::warn_strict_prototypes, -1,
+  /* DiagArray785 */ diag::warn_strict_multiple_method_decl, -1,
+  /* DiagArray786 */ diag::warn_stringcompare, -1,
+  /* DiagArray787 */ diag::warn_concatenated_literal_array_init, -1,
+  /* DiagArray788 */ diag::warn_impcast_string_literal_to_bool, -1,
+  /* DiagArray789 */ diag::warn_string_plus_char, -1,
+  /* DiagArray790 */ diag::warn_string_plus_int, -1,
+  /* DiagArray791 */ diag::warn_strlcpycat_wrong_size, -1,
+  /* DiagArray792 */ diag::warn_strncat_large_size, diag::warn_strncat_src_size, diag::warn_strncat_wrong_size, -1,
+  /* DiagArray793 */ diag::warn_suggest_destructor_marked_not_override_overriding, -1,
+  /* DiagArray794 */ diag::warn_suggest_function_marked_not_override_overriding, -1,
+  /* DiagArray795 */ diag::ext_typecheck_base_super, -1,
+  /* DiagArray796 */ diag::warn_suspicious_bzero_size, -1,
+  /* DiagArray798 */ diag::warn_attr_swift_name_decl_kind, diag::warn_attr_swift_name_decl_missing_params, diag::warn_attr_swift_name_function, diag::warn_attr_swift_name_getter_parameters, diag::warn_attr_swift_name_invalid_identifier, diag::warn_attr_swift_name_missing_parameters, diag::warn_attr_swift_name_multiple_selfs, diag::warn_attr_swift_name_num_params, diag::warn_attr_swift_name_setter_parameters, diag::warn_attr_swift_name_subscript_getter_newValue, diag::warn_attr_swift_name_subscript_invalid_parameter, diag::warn_attr_swift_name_subscript_setter_multiple_newValues, diag::warn_attr_swift_name_subscript_setter_no_newValue, -1,
+  /* DiagArray799 */ diag::warn_case_value_overflow, diag::warn_missing_case, diag::warn_not_in_enum, -1,
+  /* DiagArray800 */ diag::warn_bool_switch_condition, -1,
+  /* DiagArray802 */ diag::warn_def_missing_case, -1,
+  /* DiagArray803 */ diag::warn_sync_fetch_and_nand_semantics_change, -1,
+  /* DiagArray805 */ diag::warn_target_clone_mixed_values, -1,
+  /* DiagArray806 */ diag::warn_comparison_bitwise_always, diag::warn_comparison_bitwise_or, -1,
+  /* DiagArray807 */ diag::warn_alignment_builtin_useless, diag::warn_comparison_always, -1,
+  /* DiagArray808 */ diag::warn_integer_constants_in_conditional_always_true, diag::warn_left_shift_always, diag::warn_tautological_bool_compare, -1,
+  /* DiagArray810 */ diag::warn_out_of_range_compare, -1,
+  /* DiagArray811 */ diag::warn_tautological_compare_objc_bool, -1,
+  /* DiagArray812 */ diag::warn_tautological_overlap_comparison, -1,
+  /* DiagArray813 */ diag::warn_nonnull_expr_compare, diag::warn_null_pointer_compare, -1,
+  /* DiagArray814 */ diag::warn_tautological_constant_compare, -1,
+  /* DiagArray815 */ diag::warn_address_of_reference_null_compare, diag::warn_this_null_compare, -1,
+  /* DiagArray816 */ diag::warn_unsigned_char_always_true_comparison, -1,
+  /* DiagArray817 */ diag::warn_unsigned_enum_always_true_comparison, -1,
+  /* DiagArray818 */ diag::warn_unsigned_always_true_comparison, -1,
+  /* DiagArray819 */ diag::warn_tautological_compare_value_range, -1,
+  /* DiagArray820 */ diag::warn_tcb_enforcement_violation, -1,
+  /* DiagArray821 */ diag::ext_typecheck_decl_incomplete_type, -1,
+  /* DiagArray823 */ diag::warn_acquired_before, diag::warn_acquired_before_after_cycle, diag::warn_cannot_resolve_lock, diag::warn_double_lock, diag::warn_expecting_lock_held_on_loop, diag::warn_expecting_locked, diag::warn_fun_excludes_mutex, diag::warn_fun_requires_lock, diag::warn_fun_requires_negative_cap, diag::warn_lock_exclusive_and_shared, diag::warn_lock_some_predecessors, diag::warn_no_unlock, diag::warn_unlock_but_no_lock, diag::warn_unlock_kind_mismatch, diag::warn_var_deref_requires_any_lock, diag::warn_var_deref_requires_lock, diag::warn_variable_requires_any_lock, diag::warn_variable_requires_lock, -1,
+  /* DiagArray824 */ diag::warn_thread_attribute_argument_not_lockable, diag::warn_thread_attribute_decl_not_lockable, diag::warn_thread_attribute_decl_not_pointer, diag::warn_thread_attribute_ignored, diag::warn_thread_attribute_not_on_capability_member, diag::warn_thread_attribute_not_on_non_static_member, -1,
+  /* DiagArray825 */ diag::warn_thread_safety_beta, -1,
+  /* DiagArray826 */ diag::warn_acquire_requires_negative_cap, -1,
+  /* DiagArray827 */ diag::warn_fun_requires_lock_precise, diag::warn_var_deref_requires_lock_precise, diag::warn_variable_requires_lock_precise, -1,
+  /* DiagArray828 */ diag::warn_guarded_pass_by_reference, diag::warn_pt_guarded_pass_by_reference, -1,
+  /* DiagArray829 */ diag::warn_thread_safety_verbose, -1,
+  /* DiagArray830 */ diag::trigraph_converted, diag::trigraph_ends_block_comment, diag::trigraph_ignored, diag::trigraph_ignored_block_comment, -1,
+  /* DiagArray832 */ diag::warn_type_safety_null_pointer_required, diag::warn_type_safety_type_mismatch, diag::warn_type_tag_for_datatype_wrong_kind, -1,
+  /* DiagArray833 */ diag::ext_redefinition_of_typedef, -1,
+  /* DiagArray834 */ diag::ext_typename_missing, -1,
+  /* DiagArray835 */ diag::warn_fe_unable_to_open_stats_file, -1,
+  /* DiagArray836 */ diag::warn_unaligned_access, -1,
+  /* DiagArray837 */ diag::warn_imp_cast_drops_unaligned, -1,
+  /* DiagArray838 */ diag::warn_unavailable_fwdclass_message, -1,
+  /* DiagArray839 */ diag::warn_undeclared_selector, diag::warn_undeclared_selector_with_typo, -1,
+  /* DiagArray840 */ diag::warn_pp_undef_identifier, -1,
+  /* DiagArray841 */ diag::warn_pp_undef_prefix, -1,
+  /* DiagArray842 */ diag::warn_address_of_reference_bool_conversion, diag::warn_this_bool_conversion, -1,
+  /* DiagArray843 */ diag::warn_func_template_missing, -1,
+  /* DiagArray844 */ diag::warn_undefined_inline, -1,
+  /* DiagArray845 */ diag::warn_undefined_internal, -1,
+  /* DiagArray846 */ diag::ext_undefined_internal_type, -1,
+  /* DiagArray847 */ diag::warn_pointer_indirection_from_incompatible_type, diag::warn_undefined_reinterpret_cast, -1,
+  /* DiagArray848 */ diag::warn_var_template_missing, -1,
+  /* DiagArray849 */ diag::warn_throw_underaligned_obj, -1,
+  /* DiagArray850 */ diag::warn_side_effects_unevaluated_context, -1,
+  /* DiagArray851 */ diag::warn_unguarded_availability, -1,
+  /* DiagArray852 */ diag::warn_unguarded_availability_new, -1,
+  /* DiagArray853 */ diag::warn_delimited_ucn_empty, diag::warn_delimited_ucn_incomplete, diag::warn_ucn_escape_incomplete, diag::warn_ucn_escape_no_digits, diag::warn_ucn_escape_surrogate, diag::warn_ucn_not_valid_in_c89, diag::warn_ucn_not_valid_in_c89_literal, -1,
+  /* DiagArray854 */ diag::warn_utf8_symbol_homoglyph, -1,
+  /* DiagArray855 */ diag::ext_unicode_whitespace, -1,
+  /* DiagArray856 */ diag::warn_utf8_symbol_zero_width, -1,
+  /* DiagArray857 */ diag::warn_base_class_is_uninit, diag::warn_field_is_uninit, diag::warn_reference_field_is_uninit, diag::warn_uninit_byref_blockvar_captured_by_block, diag::warn_uninit_self_reference_in_init, diag::warn_uninit_self_reference_in_reference_init, diag::warn_uninit_var, -1,
+  /* DiagArray858 */ diag::warn_uninit_const_reference, -1,
+  /* DiagArray859 */ diag::warn_drv_unknown_argument_clang_cl, diag::warn_drv_unknown_argument_clang_cl_with_suggestion, -1,
+  /* DiagArray860 */ diag::warn_assume_attribute_string_unknown, -1,
+  /* DiagArray861 */ diag::warn_unknown_attribute_ignored, -1,
+  /* DiagArray862 */ diag::warn_drv_new_cuda_version, diag::warn_drv_partially_supported_cuda_version, -1,
+  /* DiagArray863 */ diag::ext_unknown_escape, -1,
+  /* DiagArray864 */ diag::ext_on_off_switch_syntax, diag::ext_pragma_syntax_eod, diag::ext_stdc_pragma_ignored, diag::warn_pragma_diagnostic_cannot_pop, diag::warn_pragma_diagnostic_invalid, diag::warn_pragma_diagnostic_invalid_option, diag::warn_pragma_diagnostic_invalid_token, diag::warn_pragma_exec_charset_expected, diag::warn_pragma_exec_charset_push_invalid, diag::warn_pragma_exec_charset_spec_invalid, diag::warn_pragma_ignored, diag::warn_pragma_include_alias_expected, diag::warn_pragma_include_alias_expected_filename, diag::warn_pragma_include_alias_mismatch_angle, diag::warn_pragma_include_alias_mismatch_quote, diag::warn_pragma_warning_expected, diag::warn_pragma_warning_expected_number, diag::warn_pragma_warning_push_level, diag::warn_pragma_warning_spec_invalid, diag::warn_stdc_fenv_round_not_supported, -1,
+  /* DiagArray865 */ diag::warn_unknown_sanitizer_ignored, -1,
+  /* DiagArray866 */ diag::warn_pragma_diagnostic_unknown_warning, diag::warn_unknown_diag_option, diag::warn_unknown_warning_specifier, -1,
+  /* DiagArray867 */ diag::ext_template_arg_unnamed_type, -1,
+  /* DiagArray868 */ diag::warn_unneeded_internal_decl, diag::warn_unneeded_static_internal_decl, -1,
+  /* DiagArray869 */ diag::warn_unneeded_member_function, -1,
+  /* DiagArray870 */ diag::warn_unqualified_call_to_std_cast_function, -1,
+  /* DiagArray871 */ diag::warn_unreachable, -1,
+  /* DiagArray873 */ diag::warn_unreachable_break, -1,
+  /* DiagArray874 */ diag::warn_unreachable_fallthrough_attr, -1,
+  /* DiagArray875 */ diag::warn_unreachable_association, -1,
+  /* DiagArray876 */ diag::warn_unreachable_loop_increment, -1,
+  /* DiagArray877 */ diag::warn_unreachable_return, -1,
+  /* DiagArray878 */ diag::warn_unsequenced_mod_mod, diag::warn_unsequenced_mod_use, -1,
+  /* DiagArray879 */ diag::warn_drv_unsupported_float_abi_by_lib, -1,
+  /* DiagArray880 */ diag::warn_target_unsupported_abs2008, diag::warn_target_unsupported_abslegacy, -1,
+  /* DiagArray881 */ diag::warn_at_available_unchecked_use, -1,
+  /* DiagArray882 */ diag::warn_target_unsupported_compact_branches, -1,
+  /* DiagArray883 */ diag::warn_attribute_dll_instantiated_base_class, -1,
+  /* DiagArray884 */ diag::warn_fe_backend_unsupported_fp_exceptions, diag::warn_fe_backend_unsupported_fp_rounding, -1,
+  /* DiagArray885 */ diag::warn_template_qualified_friend_ignored, diag::warn_template_qualified_friend_unsupported, -1,
+  /* DiagArray886 */ diag::warn_drv_unsupported_gpopt, -1,
+  /* DiagArray887 */ diag::warn_target_unsupported_nan2008, diag::warn_target_unsupported_nanlegacy, -1,
+  /* DiagArray888 */ diag::warn_drv_dwarf_version_limited_by_target, diag::warn_drv_unsupported_debug_info_opt_for_target, -1,
+  /* DiagArray889 */ diag::warn_attribute_protected_visibility, -1,
+  /* DiagArray890 */ diag::ext_partial_specs_not_deducible, -1,
+  /* DiagArray893 */ diag::warn_unused_but_set_parameter, -1,
+  /* DiagArray894 */ diag::warn_unused_but_set_variable, -1,
+  /* DiagArray895 */ diag::warn_drv_diagnostics_hotness_requires_pgo, diag::warn_drv_diagnostics_misexpect_requires_pgo, diag::warn_drv_empty_joined_argument, diag::warn_drv_input_file_unused, diag::warn_drv_input_file_unused_by_cpp, diag::warn_drv_invalid_arch_name_with_suggestion, diag::warn_drv_preprocessed_input_file_unused, diag::warn_drv_unused_argument, diag::warn_drv_unused_x, diag::warn_ignored_clang_option, diag::warn_ignoring_fdiscard_for_bitcode, diag::warn_ignoring_verify_debuginfo_preserve_export, -1,
+  /* DiagArray896 */ diag::warn_unused_comparison, -1,
+  /* DiagArray897 */ diag::warn_unused_const_variable, -1,
+  /* DiagArray898 */ diag::warn_unused_exception_param, -1,
+  /* DiagArray899 */ diag::warn_unused_function, -1,
+  /* DiagArray900 */ diag::warn_unused_property_expr, -1,
+  /* DiagArray901 */ diag::warn_unused_label, -1,
+  /* DiagArray902 */ diag::warn_unused_lambda_capture, -1,
+  /* DiagArray903 */ diag::warn_unused_local_typedef, -1,
+  /* DiagArray905 */ diag::pp_macro_not_used, -1,
+  /* DiagArray906 */ diag::warn_unused_member_function, -1,
+  /* DiagArray907 */ diag::warn_unused_parameter, -1,
+  /* DiagArray908 */ diag::warn_unused_private_field, -1,
+  /* DiagArray909 */ diag::warn_unused_property_backing_ivar, -1,
+  /* DiagArray910 */ diag::warn_unused_result, diag::warn_unused_result_msg, -1,
+  /* DiagArray911 */ diag::warn_unused_template, -1,
+  /* DiagArray912 */ diag::warn_unused_call, diag::warn_unused_comma_left_operand, diag::warn_unused_constructor, diag::warn_unused_constructor_msg, diag::warn_unused_container_subscript_expr, diag::warn_unused_expr, diag::warn_unused_voidptr, -1,
+  /* DiagArray913 */ diag::warn_unused_variable, -1,
+  /* DiagArray914 */ diag::warn_unused_volatile, -1,
+  /* DiagArray915 */ diag::warn_used_but_marked_unused, -1,
+  /* DiagArray916 */ diag::warn_user_literal_reserved, -1,
+  /* DiagArray917 */ diag::warn_diagnose_if_succeeded, -1,
+  /* DiagArray918 */ diag::warn_second_arg_of_va_start_not_last_named_param, diag::warn_second_parameter_to_va_arg_never_compatible, diag::warn_va_start_type_is_undefined, -1,
+  /* DiagArray919 */ diag::ext_named_variadic_macro, diag::ext_pp_bad_vaopt_use, diag::ext_variadic_macro, -1,
+  /* DiagArray920 */ diag::warn_typecheck_vector_element_sizes_not_equal, -1,
+  /* DiagArray921 */ diag::warn_incompatible_vectors, -1,
+  /* DiagArray923 */ diag::warn_empty_parens_are_function_decl, diag::warn_parens_disambiguated_as_function_declaration, diag::warn_parens_disambiguated_as_variable_declaration, -1,
+  /* DiagArray924 */ diag::warn_decl_in_param_list, diag::warn_redefinition_in_param_list, -1,
+  /* DiagArray925 */ diag::warn_vla_used, -1,
+  /* DiagArray926 */ diag::ext_vla, -1,
+  /* DiagArray927 */ diag::warn_void_pointer_to_enum_cast, -1,
+  /* DiagArray928 */ diag::warn_void_pointer_to_int_cast, -1,
+  /* DiagArray929 */ diag::ext_typecheck_indirection_through_void_pointer, -1,
+  /* DiagArray931 */ diag::warn_wasm_dynamic_exception_spec_ignored, -1,
+  /* DiagArray932 */ diag::warn_weak_template_vtable, -1,
+  /* DiagArray933 */ diag::warn_weak_vtable, -1,
+  /* DiagArray934 */ diag::ext_deprecated_string_literal_conversion, -1,
+  /* DiagArray936 */ diag::warn_xor_used_as_pow, diag::warn_xor_used_as_pow_base, diag::warn_xor_used_as_pow_base_extra, -1,
+  /* DiagArray937 */ diag::warn_zero_as_null_pointer_constant, -1,
+  /* DiagArray938 */ diag::ext_typecheck_zero_array_size, -1,
 };
 
 static const int16_t DiagSubGroups[] = {
   /* Empty */ -1,
   /* DiagSubGroup0 */ 286, -1,
   /* DiagSubGroup4 */ 17, 286, -1,
-  /* DiagSubGroup11 */ 647, 785, 812, -1,
-  /* DiagSubGroup17 */ 528, 634, 798, 799, 498, -1,
+  /* DiagSubGroup11 */ 648, 786, 813, -1,
+  /* DiagSubGroup17 */ 529, 635, 799, 800, 499, -1,
   /* DiagSubGroup27 */ 204, -1,
   /* DiagSubGroup29 */ 36, 35, 32, -1,
   /* DiagSubGroup34 */ 31, -1,
   /* DiagSubGroup41 */ 42, -1,
-  /* DiagSubGroup51 */ 373, 183, -1,
-  /* DiagSubGroup55 */ 860, 364, -1,
+  /* DiagSubGroup51 */ 374, 183, -1,
+  /* DiagSubGroup55 */ 861, 365, -1,
   /* DiagSubGroup65 */ 100, 127, 334, -1,
   /* DiagSubGroup66 */ 130, -1,
-  /* DiagSubGroup76 */ 647, 841, -1,
+  /* DiagSubGroup76 */ 648, 842, -1,
   /* DiagSubGroup77 */ 76, -1,
   /* DiagSubGroup78 */ 73, -1,
   /* DiagSubGroup87 */ 90, -1,
   /* DiagSubGroup88 */ 94, -1,
   /* DiagSubGroup89 */ 98, -1,
-  /* DiagSubGroup90 */ 98, 93, 91, 663, 665, 667, 669, -1,
-  /* DiagSubGroup92 */ 90, 664, 666, 668, 670, -1,
+  /* DiagSubGroup90 */ 98, 93, 91, 664, 666, 668, 670, -1,
+  /* DiagSubGroup92 */ 90, 665, 667, 669, 671, -1,
   /* DiagSubGroup94 */ 95, 96, 97, -1,
-  /* DiagSubGroup101 */ 665, 667, 669, -1,
-  /* DiagSubGroup102 */ 101, 666, 668, 670, -1,
+  /* DiagSubGroup101 */ 666, 668, 670, -1,
+  /* DiagSubGroup102 */ 101, 667, 669, 671, -1,
   /* DiagSubGroup103 */ 100, 99, -1,
-  /* DiagSubGroup105 */ 228, 222, 106, 667, 669, -1,
-  /* DiagSubGroup107 */ 105, 668, 670, -1,
+  /* DiagSubGroup105 */ 228, 222, 106, 668, 670, -1,
+  /* DiagSubGroup107 */ 105, 669, 671, -1,
   /* DiagSubGroup108 */ 104, -1,
   /* DiagSubGroup109 */ 103, -1,
   /* DiagSubGroup110 */ 105, -1,
   /* DiagSubGroup111 */ 106, -1,
   /* DiagSubGroup112 */ 108, -1,
-  /* DiagSubGroup114 */ 669, -1,
-  /* DiagSubGroup115 */ 114, 670, -1,
+  /* DiagSubGroup114 */ 670, -1,
+  /* DiagSubGroup115 */ 114, 671, -1,
   /* DiagSubGroup117 */ 116, 113, -1,
   /* DiagSubGroup118 */ 114, -1,
   /* DiagSubGroup119 */ 115, -1,
   /* DiagSubGroup120 */ 117, -1,
-  /* DiagSubGroup122 */ 667, -1,
-  /* DiagSubGroup123 */ 668, -1,
-  /* DiagSubGroup124 */ 665, -1,
-  /* DiagSubGroup125 */ 666, -1,
-  /* DiagSubGroup126 */ 663, -1,
-  /* DiagSubGroup128 */ 664, -1,
-  /* DiagSubGroup129 */ 132, 134, 663, 665, 667, 669, -1,
-  /* DiagSubGroup133 */ 129, 130, 131, 664, 666, 668, 670, -1,
+  /* DiagSubGroup122 */ 668, -1,
+  /* DiagSubGroup123 */ 669, -1,
+  /* DiagSubGroup124 */ 666, -1,
+  /* DiagSubGroup125 */ 667, -1,
+  /* DiagSubGroup126 */ 664, -1,
+  /* DiagSubGroup128 */ 665, -1,
+  /* DiagSubGroup129 */ 132, 134, 664, 666, 668, 670, -1,
+  /* DiagSubGroup133 */ 129, 130, 131, 665, 667, 669, 671, -1,
   /* DiagSubGroup138 */ 116, -1,
   /* DiagSubGroup139 */ 138, -1,
   /* DiagSubGroup141 */ 158, -1,
-  /* DiagSubGroup152 */ 546, -1,
+  /* DiagSubGroup152 */ 547, -1,
   /* DiagSubGroup156 */ 155, -1,
   /* DiagSubGroup160 */ 161, 162, -1,
-  /* DiagSubGroup167 */ 69, 571, -1,
-  /* DiagSubGroup172 */ 76, 167, 272, 70, 297, 745, 418, 383, 380, 447, 543, 559, 581, 747, 787, -1,
-  /* DiagSubGroup173 */ 559, -1,
+  /* DiagSubGroup167 */ 69, 572, -1,
+  /* DiagSubGroup172 */ 76, 167, 272, 70, 297, 746, 419, 384, 381, 448, 544, 560, 582, 748, 788, -1,
+  /* DiagSubGroup173 */ 560, -1,
   /* DiagSubGroup174 */ 175, 213, 20, -1,
   /* DiagSubGroup177 */ 2, -1,
-  /* DiagSubGroup185 */ 187, 189, 188, 712, -1,
+  /* DiagSubGroup185 */ 187, 189, 188, 713, -1,
   /* DiagSubGroup200 */ 199, 197, -1,
   /* DiagSubGroup202 */ 204, 205, 206, 207, 208, 210, 214, 215, 216, 217, 218, 219, 222, 227, 228, 229, 230, 231, 232, -1,
   /* DiagSubGroup208 */ 211, -1,
@@ -892,112 +894,112 @@ static const int16_t DiagSubGroups[] = {
   /* DiagSubGroup243 */ 245, 244, -1,
   /* DiagSubGroup246 */ 247, -1,
   /* DiagSubGroup258 */ 215, -1,
-  /* DiagSubGroup259 */ 548, -1,
+  /* DiagSubGroup259 */ 549, -1,
   /* DiagSubGroup268 */ 290, -1,
   /* DiagSubGroup269 */ 271, 216, -1,
   /* DiagSubGroup270 */ 217, -1,
   /* DiagSubGroup272 */ 273, 274, 270, -1,
   /* DiagSubGroup273 */ 218, -1,
   /* DiagSubGroup274 */ 219, -1,
-  /* DiagSubGroup286 */ 208, 507, 370, 411, 728, 510, 746, 905, 891, 561, 562, 265, 786, 323, -1,
+  /* DiagSubGroup286 */ 208, 508, 371, 412, 729, 511, 747, 907, 893, 562, 563, 265, 787, 323, -1,
   /* DiagSubGroup288 */ 131, 95, -1,
   /* DiagSubGroup289 */ 265, -1,
   /* DiagSubGroup297 */ 299, 300, -1,
-  /* DiagSubGroup302 */ 303, 312, 549, 309, 311, 305, 304, -1,
+  /* DiagSubGroup302 */ 303, 312, 550, 309, 311, 305, 304, -1,
   /* DiagSubGroup313 */ 307, 309, 311, -1,
   /* DiagSubGroup318 */ 317, -1,
-  /* DiagSubGroup322 */ 804, -1,
+  /* DiagSubGroup322 */ 805, -1,
   /* DiagSubGroup324 */ 99, 104, 113, -1,
-  /* DiagSubGroup329 */ 330, 331, 333, 334, 335, 336, 337, 338, 339, 340, 341, 924, 342, 343, 344, 345, 346, 348, 349, 350, 694, 351, 352, 353, 354, 355, 356, 936, 357, 358, -1,
-  /* DiagSubGroup369 */ 367, 368, -1,
-  /* DiagSubGroup370 */ 371, -1,
-  /* DiagSubGroup372 */ 381, 382, -1,
-  /* DiagSubGroup377 */ 378, -1,
-  /* DiagSubGroup380 */ 384, 604, -1,
-  /* DiagSubGroup383 */ 605, -1,
-  /* DiagSubGroup384 */ 374, -1,
-  /* DiagSubGroup396 */ 397, 393, -1,
-  /* DiagSubGroup402 */ 404, 545, -1,
-  /* DiagSubGroup408 */ 222, -1,
-  /* DiagSubGroup419 */ 418, -1,
-  /* DiagSubGroup421 */ 422, -1,
-  /* DiagSubGroup425 */ 366, -1,
-  /* DiagSubGroup449 */ 132, -1,
-  /* DiagSubGroup452 */ 97, -1,
-  /* DiagSubGroup453 */ 301, 688, -1,
-  /* DiagSubGroup464 */ 468, 473, 485, 471, 481, 489, 465, 494, 477, 495, 486, 487, 493, 479, 476, 472, 491, 488, 475, 483, 482, 480, 467, 470, 496, 466, 469, 474, 490, 405, -1,
-  /* DiagSubGroup491 */ 492, -1,
-  /* DiagSubGroup528 */ 78, 149, 155, 200, 302, 301, 316, 372, 409, 420, 502, 503, 529, 532, 690, 702, 714, 724, 727, 751, 752, 789, 806, 829, 856, 863, 889, 928, 586, 575, 577, 627, 675, 145, 284, 915, -1,
-  /* DiagSubGroup529 */ 645, 697, 713, 727, -1,
-  /* DiagSubGroup530 */ 485, -1,
-  /* DiagSubGroup534 */ 98, -1,
-  /* DiagSubGroup540 */ 106, -1,
-  /* DiagSubGroup542 */ 746, 172, 448, -1,
-  /* DiagSubGroup545 */ 544, -1,
-  /* DiagSubGroup561 */ 349, -1,
-  /* DiagSubGroup564 */ 565, -1,
-  /* DiagSubGroup574 */ 600, -1,
-  /* DiagSubGroup580 */ 606, -1,
-  /* DiagSubGroup600 */ 601, -1,
-  /* DiagSubGroup603 */ 605, 604, 571, 810, -1,
-  /* DiagSubGroup613 */ 760, 615, 616, 618, 617, 614, -1,
-  /* DiagSubGroup618 */ 617, -1,
-  /* DiagSubGroup628 */ 411, -1,
-  /* DiagSubGroup634 */ 451, 450, 72, 74, 742, 626, 635, 186, -1,
-  /* DiagSubGroup636 */ 850, -1,
-  /* DiagSubGroup642 */ 135, 95, 97, 99, 100, 104, 113, 116, 296, 324, 331, 333, 334, 335, 336, 337, 338, 340, 341, 342, 343, 345, 346, 348, 349, 350, 351, 352, 355, 357, 358, 441, 452, 468, 469, 471, 474, 476, 481, 482, 488, 625, 924, 936, 388, 262, 266, 567, 293, 68, 845, 711, 159, 535, 248, 443, 201, -1,
-  /* DiagSubGroup644 */ 227, 454, 83, 710, 292, -1,
-  /* DiagSubGroup646 */ 350, -1,
-  /* DiagSubGroup651 */ 925, -1,
-  /* DiagSubGroup652 */ 651, 926, -1,
-  /* DiagSubGroup659 */ 660, -1,
-  /* DiagSubGroup662 */ 863, 369, 657, 659, -1,
-  /* DiagSubGroup664 */ 663, 127, -1,
-  /* DiagSubGroup666 */ 665, -1,
-  /* DiagSubGroup668 */ 667, -1,
-  /* DiagSubGroup670 */ 669, -1,
-  /* DiagSubGroup672 */ 671, -1,
-  /* DiagSubGroup688 */ 690, 689, -1,
-  /* DiagSubGroup699 */ 228, -1,
-  /* DiagSubGroup702 */ 703, 704, -1,
-  /* DiagSubGroup706 */ 708, -1,
-  /* DiagSubGroup707 */ 708, -1,
-  /* DiagSubGroup709 */ 93, -1,
-  /* DiagSubGroup714 */ 715, -1,
-  /* DiagSubGroup722 */ 723, -1,
-  /* DiagSubGroup724 */ 726, 725, -1,
-  /* DiagSubGroup730 */ 876, -1,
-  /* DiagSubGroup732 */ 736, 737, -1,
-  /* DiagSubGroup733 */ 732, 735, 738, 734, -1,
-  /* DiagSubGroup735 */ 736, -1,
-  /* DiagSubGroup762 */ 761, -1,
-  /* DiagSubGroup765 */ 353, -1,
-  /* DiagSubGroup782 */ 655, -1,
-  /* DiagSubGroup783 */ 223, -1,
-  /* DiagSubGroup796 */ 755, 257, 554, 461, 795, -1,
-  /* DiagSubGroup806 */ 807, 812, 811, 805, 814, 810, -1,
-  /* DiagSubGroup807 */ 809, -1,
-  /* DiagSubGroup808 */ 830, 818, -1,
-  /* DiagSubGroup821 */ 823, 822, 826, 827, -1,
-  /* DiagSubGroup830 */ 813, 817, 815, 816, -1,
-  /* DiagSubGroup849 */ 656, -1,
-  /* DiagSubGroup850 */ 851, -1,
-  /* DiagSubGroup856 */ 758, 769, 857, -1,
-  /* DiagSubGroup866 */ 134, -1,
-  /* DiagSubGroup870 */ 874, 873, -1,
-  /* DiagSubGroup871 */ 870, 872, 875, -1,
-  /* DiagSubGroup889 */ 890, 897, 899, 906, 900, 901, 910, 911, 892, 907, -1,
-  /* DiagSubGroup897 */ 867, -1,
-  /* DiagSubGroup902 */ 901, -1,
-  /* DiagSubGroup904 */ 868, -1,
-  /* DiagSubGroup909 */ 867, -1,
-  /* DiagSubGroup910 */ 894, 908, 849, -1,
-  /* DiagSubGroup911 */ 895, -1,
-  /* DiagSubGroup920 */ 919, -1,
-  /* DiagSubGroup923 */ 924, -1,
-  /* DiagSubGroup926 */ 925, -1,
-  /* DiagSubGroup932 */ 232, -1,
-  /* DiagSubGroup933 */ 932, -1,
+  /* DiagSubGroup329 */ 330, 331, 333, 334, 335, 336, 337, 338, 339, 340, 341, 926, 342, 343, 344, 345, 346, 348, 349, 350, 695, 351, 352, 353, 354, 355, 356, 938, 357, 358, -1,
+  /* DiagSubGroup370 */ 368, 369, -1,
+  /* DiagSubGroup371 */ 372, -1,
+  /* DiagSubGroup373 */ 382, 383, -1,
+  /* DiagSubGroup378 */ 379, -1,
+  /* DiagSubGroup381 */ 385, 605, -1,
+  /* DiagSubGroup384 */ 606, -1,
+  /* DiagSubGroup385 */ 375, -1,
+  /* DiagSubGroup397 */ 398, 394, -1,
+  /* DiagSubGroup403 */ 405, 546, -1,
+  /* DiagSubGroup409 */ 222, -1,
+  /* DiagSubGroup420 */ 419, -1,
+  /* DiagSubGroup422 */ 423, -1,
+  /* DiagSubGroup426 */ 367, -1,
+  /* DiagSubGroup450 */ 132, -1,
+  /* DiagSubGroup453 */ 97, -1,
+  /* DiagSubGroup454 */ 301, 689, -1,
+  /* DiagSubGroup465 */ 469, 474, 486, 472, 482, 490, 466, 495, 478, 496, 487, 488, 494, 480, 477, 473, 492, 489, 476, 484, 483, 481, 468, 471, 497, 467, 470, 475, 491, 406, -1,
+  /* DiagSubGroup492 */ 493, -1,
+  /* DiagSubGroup529 */ 78, 149, 155, 200, 302, 301, 316, 373, 410, 421, 503, 504, 530, 533, 691, 703, 715, 725, 728, 752, 753, 790, 807, 830, 857, 864, 891, 930, 587, 576, 578, 628, 676, 145, 284, 917, -1,
+  /* DiagSubGroup530 */ 646, 698, 714, 728, -1,
+  /* DiagSubGroup531 */ 486, -1,
+  /* DiagSubGroup535 */ 98, -1,
+  /* DiagSubGroup541 */ 106, -1,
+  /* DiagSubGroup543 */ 747, 172, 449, -1,
+  /* DiagSubGroup546 */ 545, -1,
+  /* DiagSubGroup562 */ 349, -1,
+  /* DiagSubGroup565 */ 566, -1,
+  /* DiagSubGroup575 */ 601, -1,
+  /* DiagSubGroup581 */ 607, -1,
+  /* DiagSubGroup601 */ 602, -1,
+  /* DiagSubGroup604 */ 606, 605, 572, 811, -1,
+  /* DiagSubGroup614 */ 761, 616, 617, 619, 618, 615, -1,
+  /* DiagSubGroup619 */ 618, -1,
+  /* DiagSubGroup629 */ 412, -1,
+  /* DiagSubGroup635 */ 452, 451, 72, 74, 743, 627, 636, 186, -1,
+  /* DiagSubGroup637 */ 851, -1,
+  /* DiagSubGroup643 */ 135, 95, 97, 99, 100, 104, 113, 116, 296, 324, 331, 333, 334, 335, 336, 337, 338, 340, 341, 342, 343, 345, 346, 348, 349, 350, 351, 352, 355, 357, 358, 442, 453, 469, 470, 472, 475, 477, 482, 483, 489, 626, 926, 938, 389, 262, 266, 568, 293, 68, 846, 712, 159, 536, 248, 444, 201, -1,
+  /* DiagSubGroup645 */ 227, 455, 83, 711, 292, -1,
+  /* DiagSubGroup647 */ 350, -1,
+  /* DiagSubGroup652 */ 927, -1,
+  /* DiagSubGroup653 */ 652, 928, -1,
+  /* DiagSubGroup660 */ 661, -1,
+  /* DiagSubGroup663 */ 864, 370, 658, 660, -1,
+  /* DiagSubGroup665 */ 664, 127, -1,
+  /* DiagSubGroup667 */ 666, -1,
+  /* DiagSubGroup669 */ 668, -1,
+  /* DiagSubGroup671 */ 670, -1,
+  /* DiagSubGroup673 */ 672, -1,
+  /* DiagSubGroup689 */ 691, 690, -1,
+  /* DiagSubGroup700 */ 228, -1,
+  /* DiagSubGroup703 */ 704, 705, -1,
+  /* DiagSubGroup707 */ 709, -1,
+  /* DiagSubGroup708 */ 709, -1,
+  /* DiagSubGroup710 */ 93, -1,
+  /* DiagSubGroup715 */ 716, -1,
+  /* DiagSubGroup723 */ 724, -1,
+  /* DiagSubGroup725 */ 727, 726, -1,
+  /* DiagSubGroup731 */ 878, -1,
+  /* DiagSubGroup733 */ 737, 738, -1,
+  /* DiagSubGroup734 */ 733, 736, 739, 735, -1,
+  /* DiagSubGroup736 */ 737, -1,
+  /* DiagSubGroup763 */ 762, -1,
+  /* DiagSubGroup766 */ 353, -1,
+  /* DiagSubGroup783 */ 656, -1,
+  /* DiagSubGroup784 */ 223, -1,
+  /* DiagSubGroup797 */ 756, 257, 555, 462, 796, -1,
+  /* DiagSubGroup807 */ 808, 813, 812, 806, 815, 811, -1,
+  /* DiagSubGroup808 */ 810, -1,
+  /* DiagSubGroup809 */ 831, 819, -1,
+  /* DiagSubGroup822 */ 824, 823, 827, 828, -1,
+  /* DiagSubGroup831 */ 814, 818, 816, 817, -1,
+  /* DiagSubGroup850 */ 657, -1,
+  /* DiagSubGroup851 */ 852, -1,
+  /* DiagSubGroup857 */ 759, 770, 858, -1,
+  /* DiagSubGroup867 */ 134, -1,
+  /* DiagSubGroup871 */ 876, 874, 875, -1,
+  /* DiagSubGroup872 */ 871, 873, 877, -1,
+  /* DiagSubGroup891 */ 892, 899, 901, 908, 902, 903, 912, 913, 894, 909, -1,
+  /* DiagSubGroup899 */ 868, -1,
+  /* DiagSubGroup904 */ 903, -1,
+  /* DiagSubGroup906 */ 869, -1,
+  /* DiagSubGroup911 */ 868, -1,
+  /* DiagSubGroup912 */ 896, 910, 850, -1,
+  /* DiagSubGroup913 */ 897, -1,
+  /* DiagSubGroup922 */ 921, -1,
+  /* DiagSubGroup925 */ 926, -1,
+  /* DiagSubGroup928 */ 927, -1,
+  /* DiagSubGroup934 */ 232, -1,
+  /* DiagSubGroup935 */ 934, -1,
 };
 
 static const char DiagGroupNames[] = {
@@ -1119,202 +1121,202 @@ static const char DiagGroupNames[] = {
     "red-enum\030gnu-statement-expression\025gnu-static-float-init$gnu-strin"
     "g-literal-operator-template\016gnu-union-cast\"gnu-variable-sized-type-"
     "not-at-end\027gnu-zero-line-directive!gnu-zero-variadic-macro-arguments"
-    "\024gpu-maybe-wrong-side\014header-guard\016header-hygiene\010hip-only\025"
-    "idiomatic-parentheses\022ignored-attributes)ignored-availability-withou"
-    "t-sdk-settings\035ignored-optimization-argument\030ignored-pragma-intri"
-    "nsic\027ignored-pragma-optimize\017ignored-pragmas\022ignored-qualifier"
-    "s\034ignored-reference-qualifiers\010implicit\032implicit-atomic-proper"
-    "ties#implicit-const-int-float-conversion*implicit-conversion-floating-p"
-    "oint-to-bool implicit-exception-spec-mismatch\024implicit-fallthrough!i"
-    "mplicit-fallthrough-per-function\037implicit-fixed-point-conversion\031"
-    "implicit-float-conversion\035implicit-function-declaration\014implicit-"
-    "int\027implicit-int-conversion\035implicit-int-float-conversion\024impl"
-    "icit-retain-self\033implicitly-unsigned-literal\006import&import-prepro"
-    "cessor-directive-pedantic\021inaccessible-base\032include-next-absolute"
-    "-path\033include-next-outside-header\033incompatible-exception-spec#inc"
-    "ompatible-function-pointer-types\"incompatible-library-redeclaration\026"
-    "incompatible-ms-struct\032incompatible-pointer-types.incompatible-point"
-    "er-types-discards-qualifiers\032incompatible-property-type\024incompati"
-    "ble-sysroot'incomplete-framework-module-declaration\031incomplete-imple"
-    "mentation\021incomplete-module\035incomplete-setjmp-declaration\023inco"
-    "mplete-umbrella\026inconsistent-dllimport(inconsistent-missing-destruct"
-    "or-override\035inconsistent-missing-override\016increment-bool\022infin"
-    "ite-recursion\tinit-self\025initializer-overrides\023injected-class-nam"
-    "e\006inline\ninline-asm#inline-namespace-reopened-noninline\021inline-n"
-    "ew-delete\"instantiation-after-specialization\016int-conversion\017int-"
-    "conversions\023int-in-bool-context\023int-to-pointer-cast\030int-to-voi"
-    "d-pointer-cast\020integer-overflow\031interrupt-service-routine\035inva"
-    "lid-command-line-argument\021invalid-constexpr\020invalid-iboutlet&inva"
-    "lid-initializer-from-system-header\035invalid-ios-deployment-target\030"
-    "invalid-no-builtin-names\020invalid-noreturn\020invalid-offsetof invali"
-    "d-or-nonexistent-directory\036invalid-partial-specialization\013invalid"
-    "-pch\020invalid-pp-token\027invalid-source-encoding\023invalid-token-pa"
-    "ste\020jump-seh-finally\016keyword-compat\015keyword-macro\026knr-promo"
-    "ted-parameter\030language-extension-token\023large-by-value-copy\006lib"
-    "lto\017linker-warnings\022literal-conversion\015literal-range\030local-"
-    "type-template-args\027logical-not-parentheses\026logical-op-parentheses"
-    "\tlong-long\015loop-analysis\017macro-redefined\004main\020main-return-"
-    "type\027malformed-warning-check\036many-braces-around-scalar-init\nmax-"
-    "tokens\021max-unsigned-zero\026memset-transposed-args\022memsize-compar"
-    "ison\021method-signatures\tmicrosoft\022microsoft-abstract\022microsoft"
-    "-anon-tag\016microsoft-cast\021microsoft-charize\027microsoft-comment-p"
-    "aste\024microsoft-const-init\023microsoft-cpp-macro\"microsoft-default-"
-    "arg-redefinition\031microsoft-drectve-section\025microsoft-end-of-file "
-    "microsoft-enum-forward-reference\024microsoft-enum-value\030microsoft-e"
-    "xception-spec\020microsoft-exists#microsoft-explicit-constructor-call\035"
-    "microsoft-extra-qualification\024microsoft-fixed-enum\030microsoft-flex"
-    "ible-array\016microsoft-goto\033microsoft-inaccessible-base\021microsof"
-    "t-include\033microsoft-mutable-reference\031microsoft-pure-definition\032"
-    "microsoft-redeclare-static\020microsoft-sealed\027microsoft-static-asse"
-    "rt\022microsoft-template\031microsoft-template-shadow microsoft-union-m"
-    "ember-reference\034microsoft-unqualified-friend\024microsoft-using-decl"
-    "\032microsoft-void-pseudo-dtor\tmisexpect\026misleading-indentation\025"
-    "mismatched-new-delete\032mismatched-parameter-types\027mismatched-retur"
-    "n-types\017mismatched-tags\016missing-braces\021missing-constinit\024mi"
-    "ssing-declarations\026missing-exception-spec\032missing-field-initializ"
-    "ers\030missing-format-attribute\024missing-include-dirs\032missing-meth"
-    "od-return-type\020missing-noescape\020missing-noreturn\030missing-proto"
-    "type-for-cc\022missing-prototypes\025missing-selector-name\017missing-s"
-    "ysroot\035missing-variable-declarations\025misspelled-assumption\014mod"
-    "ule-build\017module-conflict\033module-file-config-mismatch\025module-f"
-    "ile-extension\015module-import\031module-import-in-extern-c\013module-l"
-    "ock\"modules-ambiguous-internal-linkage\037modules-import-nested-redund"
-    "ant\004most\004move\014msvc-include\016msvc-not-found\tmultichar\023mul"
-    "tiple-move-vbase\tnarrowing\021nested-anon-types\016nested-externs\020n"
-    "ew-returns-null\013newline-eof\007noderef\015noexcept-type\031non-c-typ"
-    "edef-for-linkage\007non-gcc\033non-literal-null-conversion'non-modular-"
-    "include-in-framework-module\035non-modular-include-in-module\017non-pod"
-    "-varargs\032non-power-of-two-alignment\020non-virtual-dtor\007nonnull\025"
-    "nonportable-cfstrings\030nonportable-include-path\037nonportable-system"
-    "-include-path!nonportable-vector-initialization\024nontrivial-memaccess"
-    "\023nsconsumed-mismatch\022nsreturns-mismatch\017null-arithmetic\016nul"
-    "l-character\017null-conversion\020null-dereference\027null-pointer-arit"
-    "hmetic\030null-pointer-subtraction\013nullability\030nullability-comple"
-    "teness\"nullability-completeness-on-arrays\024nullability-declspec\025n"
-    "ullability-extension#nullability-inferred-on-nested-type\036nullable-to"
-    "-nonnull-conversion+objc-autosynthesis-property-ivar-name-match\035objc"
-    "-bool-constant-conversion\013objc-boxing\027objc-circular-container\016"
-    "objc-cocoa-api\034objc-designated-initializers\036objc-dictionary-dupli"
-    "cate-keys\023objc-flexible-array\037objc-forward-class-redefinition\024"
-    "objc-interface-ivars\024objc-literal-compare\027objc-literal-conversion"
-    "\027objc-macro-redefinition\021objc-messaging-id\022objc-method-access\037"
-    "objc-missing-property-synthesis\030objc-missing-super-calls\032objc-mul"
-    "tiple-method-names\"objc-noncopy-retain-block-property\032objc-nonunifi"
-    "ed-exceptions#objc-property-assign-on-object-type\034objc-property-impl"
-    "ementation\037objc-property-implicit-mismatch*objc-property-matches-coc"
-    "oa-ownership-rule\032objc-property-no-attribute\027objc-property-synthe"
-    "sis#objc-protocol-method-implementation objc-protocol-property-synthesi"
-    "s\030objc-protocol-qualifiers\"objc-readonly-with-setter-property\026ob"
-    "jc-redundant-api-use\032objc-redundant-literal-use\017objc-root-class\025"
-    "objc-signed-char-bool/objc-signed-char-bool-implicit-float-conversion-o"
-    "bjc-signed-char-bool-implicit-int-conversion\023objc-string-compare\031"
-    "objc-string-concatenation\034objc-unsafe-perform-selector\003odr\016old"
-    "-style-cast\024old-style-definition\027opencl-unsupported-rgba\006openm"
-    "p\024openmp-51-extensions\016openmp-clauses\020openmp-loop-form\016open"
-    "mp-mapping\015openmp-target\016option-ignored!ordered-compare-function-"
-    "pointers\027out-of-line-declaration\025out-of-scope-function\014over-al"
-    "igned\010overflow\022overlength-strings\037overloaded-shift-op-parenthe"
-    "ses\022overloaded-virtual\015override-init\017override-module\032overri"
-    "ding-method-mismatch\023overriding-t-option\006packed\006padded\013pare"
-    "ntheses\024parentheses-equality\024partial-availability\004pass\015pass"
-    "-analysis\013pass-failed\013pass-missed\015pch-date-time\010pedantic\026"
-    "pedantic-core-features\017pedantic-macros\020pessimizing-move\015pointe"
-    "r-arith\027pointer-bool-conversion\017pointer-compare\027pointer-intege"
-    "r-compare\014pointer-sign\024pointer-to-enum-cast\023pointer-to-int-cas"
-    "t\025pointer-type-mismatch\031poison-system-directories\033potentially-"
-    "direct-selector potentially-evaluated-expression\026pragma-clang-attrib"
-    "ute\032pragma-once-outside-header\013pragma-pack\036pragma-pack-suspici"
-    "ous-include#pragma-system-header-outside-header\007pragmas\020pre-c++14"
-    "-compat\031pre-c++14-compat-pedantic\020pre-c++17-compat\031pre-c++17-c"
-    "ompat-pedantic\020pre-c++20-compat\031pre-c++20-compat-pedantic\020pre-"
-    "c++2b-compat\031pre-c++2b-compat-pedantic\016pre-c2x-compat\027pre-c2x-"
-    "compat-pedantic\024pre-openmp-51-compat&predefined-identifier-outside-f"
-    "unction\016private-extern\016private-header\016private-module\025profil"
-    "e-instr-missing\031profile-instr-out-of-date\030profile-instr-unprofile"
-    "d\032property-access-dot-syntax\033property-attribute-mismatch\010proto"
-    "col%protocol-property-synthesis-ambiguity\005psabi\032qualified-void-re"
-    "turn-type\"quoted-include-in-framework-header\023range-loop-analysis\031"
-    "range-loop-bind-reference\024range-loop-construct\032readonly-iboutlet-"
-    "property\015receiver-expr\026receiver-forward-class\027redeclared-class"
-    "-member\026redundant-consteval-if\017redundant-decls\016redundant-move\020"
-    "redundant-parens\010register\026reinterpret-base-class\025remark-backen"
-    "d-plugin\007reorder\014reorder-ctor\021reorder-init-list\030requires-su"
-    "per-attribute\021reserved-id-macro\023reserved-identifier\031reserved-m"
-    "acro-identifier\035reserved-user-defined-literal\022restrict-expansion\031"
-    "retained-language-linkage\024return-stack-address\017return-std-move\013"
-    "return-type\025return-type-c-linkage\020rewrite-not-bool\023round-trip-"
-    "cc1-args\004rtti\020sanitize-address\021search-path-usage\007section\010"
-    "selector\026selector-type-mismatch\013self-assign\021self-assign-field\026"
-    "self-assign-overloaded\tself-move\034semicolon-before-method-body\010se"
-    "ntinel\016sequence-point\026serialized-diagnostics\006shadow\nshadow-al"
-    "l\014shadow-field\033shadow-field-in-constructor$shadow-field-in-constr"
-    "uctor-modified\013shadow-ivar\027shadow-uncaptured-local\024shift-count"
-    "-negative\024shift-count-overflow\024shift-negative-value\024shift-op-p"
-    "arentheses\016shift-overflow\023shift-sign-overflow\020shorten-64-to-32"
-    "\014sign-compare\017sign-conversion\nsign-promo\024signed-enum-bitfield"
-    "\025signed-unsigned-wchar\025sizeof-array-argument\022sizeof-array-deca"
-    "y\020sizeof-array-div\022sizeof-pointer-div\030sizeof-pointer-memaccess"
-    "\020slash-u-filename\014slh-asm-goto\027sometimes-uninitialized\nsource"
-    "-mgr\022source-uses-openmp\013spir-compat\014spirv-compat\017stack-exha"
-    "usted\017stack-protector\021static-float-init\020static-in-inline$stati"
-    "c-inline-explicit-instantiation\026static-local-in-inline\020static-sel"
-    "f-init\023stdlibcxx-not-found\017strict-aliasing\021strict-aliasing=0\021"
-    "strict-aliasing=1\021strict-aliasing=2\017strict-overflow\021strict-ove"
-    "rflow=0\021strict-overflow=1\021strict-overflow=2\021strict-overflow=3\021"
-    "strict-overflow=4\021strict-overflow=5\"strict-potentially-direct-selec"
-    "tor\021strict-prototypes\025strict-selector-match\016string-compare\024"
-    "string-concatenation\021string-conversion\020string-plus-char\017string"
-    "-plus-int\024strlcpy-strlcat-size\014strncat-size\033suggest-destructor"
-    "-override\020suggest-override\033super-class-method-mismatch\020suspici"
-    "ous-bzero\024suspicious-memaccess\024swift-name-attribute\006switch\013"
-    "switch-bool\016switch-default\013switch-enum%sync-fetch-and-nand-semant"
-    "ics-changed\005synth\036target-clones-mixed-specifiers\034tautological-"
-    "bitwise-compare\024tautological-compare\035tautological-constant-compar"
-    "e&tautological-constant-in-range-compare*tautological-constant-out-of-r"
-    "ange-compare\036tautological-objc-bool-compare\034tautological-overlap-"
-    "compare\034tautological-pointer-compare\037tautological-type-limit-comp"
-    "are\036tautological-undefined-compare'tautological-unsigned-char-zero-c"
-    "ompare'tautological-unsigned-enum-zero-compare\"tautological-unsigned-z"
-    "ero-compare tautological-value-range-compare\017tcb-enforcement$tentati"
-    "ve-definition-incomplete-type\015thread-safety\026thread-safety-analysi"
-    "s\030thread-safety-attributes\022thread-safety-beta\026thread-safety-ne"
-    "gative\025thread-safety-precise\027thread-safety-reference\025thread-sa"
-    "fety-verbose\ttrigraphs\013type-limits\013type-safety\024typedef-redefi"
-    "nition\020typename-missing\031unable-to-open-stats-file\020unaligned-ac"
-    "cess!unaligned-qualifier-implicit-cast\030unavailable-declarations\023u"
-    "ndeclared-selector\005undef\014undef-prefix\031undefined-bool-conversio"
-    "n\027undefined-func-template\020undefined-inline\022undefined-internal\027"
-    "undefined-internal-type\032undefined-reinterpret-cast\026undefined-var-"
-    "template\035underaligned-exception-object\026unevaluated-expression\026"
-    "unguarded-availability\032unguarded-availability-new\007unicode\021unic"
-    "ode-homoglyph\022unicode-whitespace\022unicode-zero-width\015uninitiali"
-    "zed\035uninitialized-const-reference\020unknown-argument\022unknown-ass"
-    "umption\022unknown-attributes\024unknown-cuda-version\027unknown-escape"
-    "-sequence\017unknown-pragmas\022unknown-sanitizers\026unknown-warning-o"
-    "ption\032unnamed-type-template-args\035unneeded-internal-declaration\030"
-    "unneeded-member-function\031unqualified-std-cast-call\020unreachable-co"
-    "de\033unreachable-code-aggressive\026unreachable-code-break\034unreacha"
-    "ble-code-fallthrough\037unreachable-code-loop-increment\027unreachable-"
-    "code-return\013unsequenced\017unsupported-abi\017unsupported-abs\036uns"
-    "upported-availability-guard\016unsupported-cb#unsupported-dll-base-clas"
-    "s-template\036unsupported-floating-point-opt\022unsupported-friend\021u"
-    "nsupported-gpopt\017unsupported-nan\026unsupported-target-opt\026unsupp"
-    "orted-visibility\037unusable-partial-specialization\006unused\017unused"
-    "-argument\030unused-but-set-parameter\027unused-but-set-variable\034unu"
-    "sed-command-line-argument\021unused-comparison\025unused-const-variable"
-    "\032unused-exception-parameter\017unused-function\032unused-getter-retu"
-    "rn-value\014unused-label\025unused-lambda-capture\024unused-local-typed"
-    "ef\025unused-local-typedefs\015unused-macros\026unused-member-function\020"
-    "unused-parameter\024unused-private-field\024unused-property-ivar\015unu"
-    "sed-result\017unused-template\014unused-value\017unused-variable\026unu"
-    "sed-volatile-lvalue\026used-but-marked-unused\025user-defined-literals\025"
-    "user-defined-warnings\007varargs\017variadic-macros\015vec-elem-size\021"
-    "vector-conversion\022vector-conversions\014vexing-parse\nvisibility\003"
-    "vla\015vla-extension\031void-pointer-to-enum-cast\030void-pointer-to-in"
-    "t-cast\024void-ptr-dereference\025volatile-register-var\023wasm-excepti"
-    "on-spec\025weak-template-vtables\014weak-vtables\020writable-strings\015"
-    "write-strings\017xor-used-as-pow\035zero-as-null-pointer-constant\021ze"
-    "ro-length-array"};
+    "\024gpu-maybe-wrong-side\014header-guard\016header-hygiene\010hip-only\017"
+    "hlsl-extensions\025idiomatic-parentheses\022ignored-attributes)ignored-"
+    "availability-without-sdk-settings\035ignored-optimization-argument\030i"
+    "gnored-pragma-intrinsic\027ignored-pragma-optimize\017ignored-pragmas\022"
+    "ignored-qualifiers\034ignored-reference-qualifiers\010implicit\032impli"
+    "cit-atomic-properties#implicit-const-int-float-conversion*implicit-conv"
+    "ersion-floating-point-to-bool implicit-exception-spec-mismatch\024impli"
+    "cit-fallthrough!implicit-fallthrough-per-function\037implicit-fixed-poi"
+    "nt-conversion\031implicit-float-conversion\035implicit-function-declara"
+    "tion\014implicit-int\027implicit-int-conversion\035implicit-int-float-c"
+    "onversion\024implicit-retain-self\033implicitly-unsigned-literal\006imp"
+    "ort&import-preprocessor-directive-pedantic\021inaccessible-base\032incl"
+    "ude-next-absolute-path\033include-next-outside-header\033incompatible-e"
+    "xception-spec#incompatible-function-pointer-types\"incompatible-library"
+    "-redeclaration\026incompatible-ms-struct\032incompatible-pointer-types."
+    "incompatible-pointer-types-discards-qualifiers\032incompatible-property"
+    "-type\024incompatible-sysroot'incomplete-framework-module-declaration\031"
+    "incomplete-implementation\021incomplete-module\035incomplete-setjmp-dec"
+    "laration\023incomplete-umbrella\026inconsistent-dllimport(inconsistent-"
+    "missing-destructor-override\035inconsistent-missing-override\016increme"
+    "nt-bool\022infinite-recursion\tinit-self\025initializer-overrides\023in"
+    "jected-class-name\006inline\ninline-asm#inline-namespace-reopened-nonin"
+    "line\021inline-new-delete\"instantiation-after-specialization\016int-co"
+    "nversion\017int-conversions\023int-in-bool-context\023int-to-pointer-ca"
+    "st\030int-to-void-pointer-cast\020integer-overflow\031interrupt-service"
+    "-routine\035invalid-command-line-argument\021invalid-constexpr\020inval"
+    "id-iboutlet&invalid-initializer-from-system-header\035invalid-ios-deplo"
+    "yment-target\030invalid-no-builtin-names\020invalid-noreturn\020invalid"
+    "-offsetof invalid-or-nonexistent-directory\036invalid-partial-specializ"
+    "ation\013invalid-pch\020invalid-pp-token\027invalid-source-encoding\023"
+    "invalid-token-paste\020jump-seh-finally\016keyword-compat\015keyword-ma"
+    "cro\026knr-promoted-parameter\030language-extension-token\023large-by-v"
+    "alue-copy\006liblto\017linker-warnings\022literal-conversion\015literal"
+    "-range\030local-type-template-args\027logical-not-parentheses\026logica"
+    "l-op-parentheses\tlong-long\015loop-analysis\017macro-redefined\004main"
+    "\020main-return-type\027malformed-warning-check\036many-braces-around-s"
+    "calar-init\nmax-tokens\021max-unsigned-zero\026memset-transposed-args\022"
+    "memsize-comparison\021method-signatures\tmicrosoft\022microsoft-abstrac"
+    "t\022microsoft-anon-tag\016microsoft-cast\021microsoft-charize\027micro"
+    "soft-comment-paste\024microsoft-const-init\023microsoft-cpp-macro\"micr"
+    "osoft-default-arg-redefinition\031microsoft-drectve-section\025microsof"
+    "t-end-of-file microsoft-enum-forward-reference\024microsoft-enum-value\030"
+    "microsoft-exception-spec\020microsoft-exists#microsoft-explicit-constru"
+    "ctor-call\035microsoft-extra-qualification\024microsoft-fixed-enum\030m"
+    "icrosoft-flexible-array\016microsoft-goto\033microsoft-inaccessible-bas"
+    "e\021microsoft-include\033microsoft-mutable-reference\031microsoft-pure"
+    "-definition\032microsoft-redeclare-static\020microsoft-sealed\027micros"
+    "oft-static-assert\022microsoft-template\031microsoft-template-shadow mi"
+    "crosoft-union-member-reference\034microsoft-unqualified-friend\024micro"
+    "soft-using-decl\032microsoft-void-pseudo-dtor\tmisexpect\026misleading-"
+    "indentation\025mismatched-new-delete\032mismatched-parameter-types\027m"
+    "ismatched-return-types\017mismatched-tags\016missing-braces\021missing-"
+    "constinit\024missing-declarations\026missing-exception-spec\032missing-"
+    "field-initializers\030missing-format-attribute\024missing-include-dirs\032"
+    "missing-method-return-type\020missing-noescape\020missing-noreturn\030m"
+    "issing-prototype-for-cc\022missing-prototypes\025missing-selector-name\017"
+    "missing-sysroot\035missing-variable-declarations\025misspelled-assumpti"
+    "on\014module-build\017module-conflict\033module-file-config-mismatch\025"
+    "module-file-extension\015module-import\031module-import-in-extern-c\013"
+    "module-lock\"modules-ambiguous-internal-linkage\037modules-import-neste"
+    "d-redundant\004most\004move\014msvc-include\016msvc-not-found\tmulticha"
+    "r\023multiple-move-vbase\tnarrowing\021nested-anon-types\016nested-exte"
+    "rns\020new-returns-null\013newline-eof\007noderef\015noexcept-type\031n"
+    "on-c-typedef-for-linkage\007non-gcc\033non-literal-null-conversion'non-"
+    "modular-include-in-framework-module\035non-modular-include-in-module\017"
+    "non-pod-varargs\032non-power-of-two-alignment\020non-virtual-dtor\007no"
+    "nnull\025nonportable-cfstrings\030nonportable-include-path\037nonportab"
+    "le-system-include-path!nonportable-vector-initialization\024nontrivial-"
+    "memaccess\023nsconsumed-mismatch\022nsreturns-mismatch\017null-arithmet"
+    "ic\016null-character\017null-conversion\020null-dereference\027null-poi"
+    "nter-arithmetic\030null-pointer-subtraction\013nullability\030nullabili"
+    "ty-completeness\"nullability-completeness-on-arrays\024nullability-decl"
+    "spec\025nullability-extension#nullability-inferred-on-nested-type\036nu"
+    "llable-to-nonnull-conversion+objc-autosynthesis-property-ivar-name-matc"
+    "h\035objc-bool-constant-conversion\013objc-boxing\027objc-circular-cont"
+    "ainer\016objc-cocoa-api\034objc-designated-initializers\036objc-diction"
+    "ary-duplicate-keys\023objc-flexible-array\037objc-forward-class-redefin"
+    "ition\024objc-interface-ivars\024objc-literal-compare\027objc-literal-c"
+    "onversion\027objc-macro-redefinition\021objc-messaging-id\022objc-metho"
+    "d-access\037objc-missing-property-synthesis\030objc-missing-super-calls"
+    "\032objc-multiple-method-names\"objc-noncopy-retain-block-property\032o"
+    "bjc-nonunified-exceptions#objc-property-assign-on-object-type\034objc-p"
+    "roperty-implementation\037objc-property-implicit-mismatch*objc-property"
+    "-matches-cocoa-ownership-rule\032objc-property-no-attribute\027objc-pro"
+    "perty-synthesis#objc-protocol-method-implementation objc-protocol-prope"
+    "rty-synthesis\030objc-protocol-qualifiers\"objc-readonly-with-setter-pr"
+    "operty\026objc-redundant-api-use\032objc-redundant-literal-use\017objc-"
+    "root-class\025objc-signed-char-bool/objc-signed-char-bool-implicit-floa"
+    "t-conversion-objc-signed-char-bool-implicit-int-conversion\023objc-stri"
+    "ng-compare\031objc-string-concatenation\034objc-unsafe-perform-selector"
+    "\003odr\016old-style-cast\024old-style-definition\027opencl-unsupported"
+    "-rgba\006openmp\024openmp-51-extensions\016openmp-clauses\020openmp-loo"
+    "p-form\016openmp-mapping\015openmp-target\016option-ignored!ordered-com"
+    "pare-function-pointers\027out-of-line-declaration\025out-of-scope-funct"
+    "ion\014over-aligned\010overflow\022overlength-strings\037overloaded-shi"
+    "ft-op-parentheses\022overloaded-virtual\015override-init\017override-mo"
+    "dule\032overriding-method-mismatch\023overriding-t-option\006packed\006"
+    "padded\013parentheses\024parentheses-equality\024partial-availability\004"
+    "pass\015pass-analysis\013pass-failed\013pass-missed\015pch-date-time\010"
+    "pedantic\026pedantic-core-features\017pedantic-macros\020pessimizing-mo"
+    "ve\015pointer-arith\027pointer-bool-conversion\017pointer-compare\027po"
+    "inter-integer-compare\014pointer-sign\024pointer-to-enum-cast\023pointe"
+    "r-to-int-cast\025pointer-type-mismatch\031poison-system-directories\033"
+    "potentially-direct-selector potentially-evaluated-expression\026pragma-"
+    "clang-attribute\032pragma-once-outside-header\013pragma-pack\036pragma-"
+    "pack-suspicious-include#pragma-system-header-outside-header\007pragmas\020"
+    "pre-c++14-compat\031pre-c++14-compat-pedantic\020pre-c++17-compat\031pr"
+    "e-c++17-compat-pedantic\020pre-c++20-compat\031pre-c++20-compat-pedanti"
+    "c\020pre-c++2b-compat\031pre-c++2b-compat-pedantic\016pre-c2x-compat\027"
+    "pre-c2x-compat-pedantic\024pre-openmp-51-compat&predefined-identifier-o"
+    "utside-function\016private-extern\016private-header\016private-module\025"
+    "profile-instr-missing\031profile-instr-out-of-date\030profile-instr-unp"
+    "rofiled\032property-access-dot-syntax\033property-attribute-mismatch\010"
+    "protocol%protocol-property-synthesis-ambiguity\005psabi\032qualified-vo"
+    "id-return-type\"quoted-include-in-framework-header\023range-loop-analys"
+    "is\031range-loop-bind-reference\024range-loop-construct\032readonly-ibo"
+    "utlet-property\015receiver-expr\026receiver-forward-class\027redeclared"
+    "-class-member\026redundant-consteval-if\017redundant-decls\016redundant"
+    "-move\020redundant-parens\010register\026reinterpret-base-class\025rema"
+    "rk-backend-plugin\007reorder\014reorder-ctor\021reorder-init-list\030re"
+    "quires-super-attribute\021reserved-id-macro\023reserved-identifier\031r"
+    "eserved-macro-identifier\035reserved-user-defined-literal\022restrict-e"
+    "xpansion\031retained-language-linkage\024return-stack-address\017return"
+    "-std-move\013return-type\025return-type-c-linkage\020rewrite-not-bool\023"
+    "round-trip-cc1-args\004rtti\020sanitize-address\021search-path-usage\007"
+    "section\010selector\026selector-type-mismatch\013self-assign\021self-as"
+    "sign-field\026self-assign-overloaded\tself-move\034semicolon-before-met"
+    "hod-body\010sentinel\016sequence-point\026serialized-diagnostics\006sha"
+    "dow\nshadow-all\014shadow-field\033shadow-field-in-constructor$shadow-f"
+    "ield-in-constructor-modified\013shadow-ivar\027shadow-uncaptured-local\024"
+    "shift-count-negative\024shift-count-overflow\024shift-negative-value\024"
+    "shift-op-parentheses\016shift-overflow\023shift-sign-overflow\020shorte"
+    "n-64-to-32\014sign-compare\017sign-conversion\nsign-promo\024signed-enu"
+    "m-bitfield\025signed-unsigned-wchar\025sizeof-array-argument\022sizeof-"
+    "array-decay\020sizeof-array-div\022sizeof-pointer-div\030sizeof-pointer"
+    "-memaccess\020slash-u-filename\014slh-asm-goto\027sometimes-uninitializ"
+    "ed\nsource-mgr\022source-uses-openmp\013spir-compat\014spirv-compat\017"
+    "stack-exhausted\017stack-protector\021static-float-init\020static-in-in"
+    "line$static-inline-explicit-instantiation\026static-local-in-inline\020"
+    "static-self-init\023stdlibcxx-not-found\017strict-aliasing\021strict-al"
+    "iasing=0\021strict-aliasing=1\021strict-aliasing=2\017strict-overflow\021"
+    "strict-overflow=0\021strict-overflow=1\021strict-overflow=2\021strict-o"
+    "verflow=3\021strict-overflow=4\021strict-overflow=5\"strict-potentially"
+    "-direct-selector\021strict-prototypes\025strict-selector-match\016strin"
+    "g-compare\024string-concatenation\021string-conversion\020string-plus-c"
+    "har\017string-plus-int\024strlcpy-strlcat-size\014strncat-size\033sugge"
+    "st-destructor-override\020suggest-override\033super-class-method-mismat"
+    "ch\020suspicious-bzero\024suspicious-memaccess\024swift-name-attribute\006"
+    "switch\013switch-bool\016switch-default\013switch-enum%sync-fetch-and-n"
+    "and-semantics-changed\005synth\036target-clones-mixed-specifiers\034tau"
+    "tological-bitwise-compare\024tautological-compare\035tautological-const"
+    "ant-compare&tautological-constant-in-range-compare*tautological-constan"
+    "t-out-of-range-compare\036tautological-objc-bool-compare\034tautologica"
+    "l-overlap-compare\034tautological-pointer-compare\037tautological-type-"
+    "limit-compare\036tautological-undefined-compare'tautological-unsigned-c"
+    "har-zero-compare'tautological-unsigned-enum-zero-compare\"tautological-"
+    "unsigned-zero-compare tautological-value-range-compare\017tcb-enforceme"
+    "nt$tentative-definition-incomplete-type\015thread-safety\026thread-safe"
+    "ty-analysis\030thread-safety-attributes\022thread-safety-beta\026thread"
+    "-safety-negative\025thread-safety-precise\027thread-safety-reference\025"
+    "thread-safety-verbose\ttrigraphs\013type-limits\013type-safety\024typed"
+    "ef-redefinition\020typename-missing\031unable-to-open-stats-file\020una"
+    "ligned-access!unaligned-qualifier-implicit-cast\030unavailable-declarat"
+    "ions\023undeclared-selector\005undef\014undef-prefix\031undefined-bool-"
+    "conversion\027undefined-func-template\020undefined-inline\022undefined-"
+    "internal\027undefined-internal-type\032undefined-reinterpret-cast\026un"
+    "defined-var-template\035underaligned-exception-object\026unevaluated-ex"
+    "pression\026unguarded-availability\032unguarded-availability-new\007uni"
+    "code\021unicode-homoglyph\022unicode-whitespace\022unicode-zero-width\015"
+    "uninitialized\035uninitialized-const-reference\020unknown-argument\022u"
+    "nknown-assumption\022unknown-attributes\024unknown-cuda-version\027unkn"
+    "own-escape-sequence\017unknown-pragmas\022unknown-sanitizers\026unknown"
+    "-warning-option\032unnamed-type-template-args\035unneeded-internal-decl"
+    "aration\030unneeded-member-function\031unqualified-std-cast-call\020unr"
+    "eachable-code\033unreachable-code-aggressive\026unreachable-code-break\034"
+    "unreachable-code-fallthrough\036unreachable-code-generic-assoc\037unrea"
+    "chable-code-loop-increment\027unreachable-code-return\013unsequenced\017"
+    "unsupported-abi\017unsupported-abs\036unsupported-availability-guard\016"
+    "unsupported-cb#unsupported-dll-base-class-template\036unsupported-float"
+    "ing-point-opt\022unsupported-friend\021unsupported-gpopt\017unsupported"
+    "-nan\026unsupported-target-opt\026unsupported-visibility\037unusable-pa"
+    "rtial-specialization\006unused\017unused-argument\030unused-but-set-par"
+    "ameter\027unused-but-set-variable\034unused-command-line-argument\021un"
+    "used-comparison\025unused-const-variable\032unused-exception-parameter\017"
+    "unused-function\032unused-getter-return-value\014unused-label\025unused"
+    "-lambda-capture\024unused-local-typedef\025unused-local-typedefs\015unu"
+    "sed-macros\026unused-member-function\020unused-parameter\024unused-priv"
+    "ate-field\024unused-property-ivar\015unused-result\017unused-template\014"
+    "unused-value\017unused-variable\026unused-volatile-lvalue\026used-but-m"
+    "arked-unused\025user-defined-literals\025user-defined-warnings\007varar"
+    "gs\017variadic-macros\015vec-elem-size\021vector-conversion\022vector-c"
+    "onversions\014vexing-parse\nvisibility\003vla\015vla-extension\031void-"
+    "pointer-to-enum-cast\030void-pointer-to-int-cast\024void-ptr-dereferenc"
+    "e\025volatile-register-var\023wasm-exception-spec\025weak-template-vtab"
+    "les\014weak-vtables\020writable-strings\015write-strings\017xor-used-as"
+    "-pow\035zero-as-null-pointer-constant\021zero-length-array"};
 
 #endif // GET_DIAG_ARRAYS
 
@@ -1683,580 +1685,582 @@ DIAG_ENTRY(anonymous_239 /* gpu-maybe-wrong-side */, 7447, /* DiagArray359 */ 98
 DIAG_ENTRY(anonymous_114 /* header-guard */, 7468, /* DiagArray360 */ 983, 0)
 DIAG_ENTRY(HeaderHygiene /* header-hygiene */, 7481, /* DiagArray361 */ 985, 0)
 DIAG_ENTRY(HIPOnly /* hip-only */, 7496, /* DiagArray362 */ 987, 0)
-DIAG_ENTRY(anonymous_235 /* idiomatic-parentheses */, 7505, /* DiagArray363 */ 989, 0)
-DIAG_ENTRY(IgnoredAttributes /* ignored-attributes */, 7527, /* DiagArray364 */ 991, 0)
-DIAG_ENTRY(anonymous_183 /* ignored-availability-without-sdk-settings */, 7546, /* DiagArray365 */ 1073, 0)
-DIAG_ENTRY(IgnoredOptimizationArgument /* ignored-optimization-argument */, 7588, /* DiagArray366 */ 1075, 0)
-DIAG_ENTRY(IgnoredPragmaIntrinsic /* ignored-pragma-intrinsic */, 7618, /* DiagArray367 */ 1078, 0)
-DIAG_ENTRY(IgnoredPragmaOptimize /* ignored-pragma-optimize */, 7643, /* DiagArray368 */ 1080, 0)
-DIAG_ENTRY(IgnoredPragmas /* ignored-pragmas */, 7667, /* DiagArray369 */ 1082, /* DiagSubGroup369 */ 322)
-DIAG_ENTRY(IgnoredQualifiers /* ignored-qualifiers */, 7683, /* DiagArray370 */ 1128, /* DiagSubGroup370 */ 325)
-DIAG_ENTRY(IgnoredReferenceQualifiers /* ignored-reference-qualifiers */, 7702, /* DiagArray371 */ 1133, 0)
-DIAG_ENTRY(Implicit /* implicit */, 7731, 0, /* DiagSubGroup372 */ 327)
-DIAG_ENTRY(ImplicitAtomic /* implicit-atomic-properties */, 7740, /* DiagArray373 */ 1135, 0)
-DIAG_ENTRY(ImplicitConstIntFloatConversion /* implicit-const-int-float-conversion */, 7767, /* DiagArray374 */ 1138, 0)
-DIAG_ENTRY(ImplicitConversionFloatingPointToBool /* implicit-conversion-floating-point-to-bool */, 7803, /* DiagArray375 */ 1140, 0)
-DIAG_ENTRY(anonymous_250 /* implicit-exception-spec-mismatch */, 7846, /* DiagArray376 */ 1142, 0)
-DIAG_ENTRY(ImplicitFallthrough /* implicit-fallthrough */, 7879, /* DiagArray377 */ 1144, /* DiagSubGroup377 */ 330)
-DIAG_ENTRY(ImplicitFallthroughPerFunction /* implicit-fallthrough-per-function */, 7900, /* DiagArray378 */ 1146, 0)
-DIAG_ENTRY(ImplicitFixedPointConversion /* implicit-fixed-point-conversion */, 7934, /* DiagArray379 */ 1148, 0)
-DIAG_ENTRY(ImplicitFloatConversion /* implicit-float-conversion */, 7966, /* DiagArray380 */ 1150, /* DiagSubGroup380 */ 332)
-DIAG_ENTRY(ImplicitFunctionDeclare /* implicit-function-declaration */, 7992, /* DiagArray381 */ 1153, 0)
-DIAG_ENTRY(ImplicitInt /* implicit-int */, 8022, /* DiagArray382 */ 1159, 0)
-DIAG_ENTRY(ImplicitIntConversion /* implicit-int-conversion */, 8035, /* DiagArray383 */ 1161, /* DiagSubGroup383 */ 335)
-DIAG_ENTRY(ImplicitIntFloatConversion /* implicit-int-float-conversion */, 8059, /* DiagArray384 */ 1164, /* DiagSubGroup384 */ 337)
-DIAG_ENTRY(anonymous_156 /* implicit-retain-self */, 8089, /* DiagArray385 */ 1166, 0)
-DIAG_ENTRY(ImplicitlyUnsignedLiteral /* implicitly-unsigned-literal */, 8110, /* DiagArray386 */ 1168, 0)
-DIAG_ENTRY(anonymous_22 /* import */, 8138, 0, 0)
-DIAG_ENTRY(anonymous_109 /* import-preprocessor-directive-pedantic */, 8145, /* DiagArray388 */ 1170, 0)
-DIAG_ENTRY(anonymous_247 /* inaccessible-base */, 8184, /* DiagArray389 */ 1172, 0)
-DIAG_ENTRY(anonymous_99 /* include-next-absolute-path */, 8202, /* DiagArray390 */ 1174, 0)
-DIAG_ENTRY(anonymous_98 /* include-next-outside-header */, 8229, /* DiagArray391 */ 1176, 0)
-DIAG_ENTRY(IncompatibleExceptionSpec /* incompatible-exception-spec */, 8257, /* DiagArray392 */ 1178, 0)
-DIAG_ENTRY(IncompatibleFunctionPointerTypes /* incompatible-function-pointer-types */, 8285, /* DiagArray393 */ 1181, 0)
-DIAG_ENTRY(anonymous_139 /* incompatible-library-redeclaration */, 8321, /* DiagArray394 */ 1183, 0)
-DIAG_ENTRY(IncompatibleMSStruct /* incompatible-ms-struct */, 8356, /* DiagArray395 */ 1185, 0)
-DIAG_ENTRY(IncompatiblePointerTypes /* incompatible-pointer-types */, 8379, /* DiagArray396 */ 1188, /* DiagSubGroup396 */ 339)
-DIAG_ENTRY(IncompatiblePointerTypesDiscardsQualifiers /* incompatible-pointer-types-discards-qualifiers */, 8406, /* DiagArray397 */ 1190, 0)
-DIAG_ENTRY(anonymous_146 /* incompatible-property-type */, 8453, /* DiagArray398 */ 1194, 0)
-DIAG_ENTRY(anonymous_79 /* incompatible-sysroot */, 8480, /* DiagArray399 */ 1196, 0)
-DIAG_ENTRY(IncompleteFrameworkModuleDeclaration /* incomplete-framework-module-declaration */, 8501, /* DiagArray400 */ 1198, 0)
-DIAG_ENTRY(anonymous_148 /* incomplete-implementation */, 8541, /* DiagArray401 */ 1200, 0)
-DIAG_ENTRY(IncompleteModule /* incomplete-module */, 8567, 0, /* DiagSubGroup402 */ 342)
-DIAG_ENTRY(anonymous_138 /* incomplete-setjmp-declaration */, 8585, /* DiagArray403 */ 1202, 0)
-DIAG_ENTRY(IncompleteUmbrella /* incomplete-umbrella */, 8615, /* DiagArray404 */ 1204, 0)
-DIAG_ENTRY(MicrosoftInconsistentDllImport /* inconsistent-dllimport */, 8635, /* DiagArray405 */ 1208, 0)
-DIAG_ENTRY(CXX11WarnInconsistentOverrideDestructor /* inconsistent-missing-destructor-override */, 8658, /* DiagArray406 */ 1211, 0)
-DIAG_ENTRY(CXX11WarnInconsistentOverrideMethod /* inconsistent-missing-override */, 8699, /* DiagArray407 */ 1213, 0)
-DIAG_ENTRY(IncrementBool /* increment-bool */, 8729, /* DiagArray408 */ 1215, /* DiagSubGroup408 */ 345)
-DIAG_ENTRY(InfiniteRecursion /* infinite-recursion */, 8744, /* DiagArray409 */ 1217, 0)
-DIAG_ENTRY(anonymous_23 /* init-self */, 8763, 0, 0)
-DIAG_ENTRY(InitializerOverrides /* initializer-overrides */, 8773, /* DiagArray411 */ 1219, 0)
-DIAG_ENTRY(anonymous_163 /* injected-class-name */, 8795, /* DiagArray412 */ 1222, 0)
-DIAG_ENTRY(anonymous_24 /* inline */, 8815, 0, 0)
-DIAG_ENTRY(BackendInlineAsm /* inline-asm */, 8822, /* DiagArray414 */ 1224, 0)
-DIAG_ENTRY(InlineNamespaceReopenedNoninline /* inline-namespace-reopened-noninline */, 8833, /* DiagArray415 */ 1226, 0)
-DIAG_ENTRY(anonymous_248 /* inline-new-delete */, 8869, /* DiagArray416 */ 1228, 0)
-DIAG_ENTRY(anonymous_196 /* instantiation-after-specialization */, 8887, /* DiagArray417 */ 1230, 0)
-DIAG_ENTRY(IntConversion /* int-conversion */, 8922, /* DiagArray418 */ 1232, 0)
-DIAG_ENTRY(anonymous_59 /* int-conversions */, 8937, 0, /* DiagSubGroup419 */ 347)
-DIAG_ENTRY(IntInBoolContext /* int-in-bool-context */, 8953, /* DiagArray420 */ 1235, 0)
-DIAG_ENTRY(IntToPointerCast /* int-to-pointer-cast */, 8973, /* DiagArray421 */ 1238, /* DiagSubGroup421 */ 349)
-DIAG_ENTRY(IntToVoidPointerCast /* int-to-void-pointer-cast */, 8993, /* DiagArray422 */ 1240, 0)
-DIAG_ENTRY(anonymous_69 /* integer-overflow */, 9018, /* DiagArray423 */ 1242, 0)
-DIAG_ENTRY(anonymous_134 /* interrupt-service-routine */, 9035, /* DiagArray424 */ 1244, 0)
-DIAG_ENTRY(InvalidCommandLineArgument /* invalid-command-line-argument */, 9061, /* DiagArray425 */ 1246, /* DiagSubGroup425 */ 351)
-DIAG_ENTRY(anonymous_166 /* invalid-constexpr */, 9091, /* DiagArray426 */ 1255, 0)
-DIAG_ENTRY(ObjCInvalidIBOutletProperty /* invalid-iboutlet */, 9109, /* DiagArray427 */ 1257, 0)
-DIAG_ENTRY(anonymous_177 /* invalid-initializer-from-system-header */, 9126, /* DiagArray428 */ 1260, 0)
-DIAG_ENTRY(InvalidIOSDeploymentTarget /* invalid-ios-deployment-target */, 9165, /* DiagArray429 */ 1262, 0)
-DIAG_ENTRY(anonymous_189 /* invalid-no-builtin-names */, 9195, /* DiagArray430 */ 1264, 0)
-DIAG_ENTRY(InvalidNoreturn /* invalid-noreturn */, 9220, /* DiagArray431 */ 1266, 0)
-DIAG_ENTRY(InvalidOffsetof /* invalid-offsetof */, 9237, /* DiagArray432 */ 1269, 0)
-DIAG_ENTRY(InvalidOrNonExistentDirectory /* invalid-or-nonexistent-directory */, 9254, /* DiagArray433 */ 1272, 0)
-DIAG_ENTRY(anonymous_194 /* invalid-partial-specialization */, 9287, /* DiagArray434 */ 1275, 0)
-DIAG_ENTRY(anonymous_25 /* invalid-pch */, 9318, 0, 0)
-DIAG_ENTRY(InvalidPPToken /* invalid-pp-token */, 9330, /* DiagArray436 */ 1277, 0)
-DIAG_ENTRY(InvalidSourceEncoding /* invalid-source-encoding */, 9347, /* DiagArray437 */ 1280, 0)
-DIAG_ENTRY(anonymous_111 /* invalid-token-paste */, 9371, /* DiagArray438 */ 1283, 0)
-DIAG_ENTRY(anonymous_234 /* jump-seh-finally */, 9391, /* DiagArray439 */ 1285, 0)
-DIAG_ENTRY(KeywordCompat /* keyword-compat */, 9408, /* DiagArray440 */ 1287, 0)
-DIAG_ENTRY(KeywordAsMacro /* keyword-macro */, 9423, /* DiagArray441 */ 1289, 0)
-DIAG_ENTRY(KNRPromotedParameter /* knr-promoted-parameter */, 9437, /* DiagArray442 */ 1291, 0)
-DIAG_ENTRY(anonymous_92 /* language-extension-token */, 9460, /* DiagArray443 */ 1293, 0)
-DIAG_ENTRY(LargeByValueCopy /* large-by-value-copy */, 9485, /* DiagArray444 */ 1295, 0)
-DIAG_ENTRY(LibLTO /* liblto */, 9505, 0, 0)
-DIAG_ENTRY(LinkerWarnings /* linker-warnings */, 9512, /* DiagArray446 */ 1298, 0)
-DIAG_ENTRY(LiteralConversion /* literal-conversion */, 9528, /* DiagArray447 */ 1300, 0)
-DIAG_ENTRY(LiteralRange /* literal-range */, 9547, /* DiagArray448 */ 1303, 0)
-DIAG_ENTRY(LocalTypeTemplateArgs /* local-type-template-args */, 9561, /* DiagArray449 */ 1307, /* DiagSubGroup449 */ 353)
-DIAG_ENTRY(LogicalNotParentheses /* logical-not-parentheses */, 9586, /* DiagArray450 */ 1309, 0)
-DIAG_ENTRY(LogicalOpParentheses /* logical-op-parentheses */, 9610, /* DiagArray451 */ 1311, 0)
-DIAG_ENTRY(LongLong /* long-long */, 9633, /* DiagArray452 */ 1313, /* DiagSubGroup452 */ 355)
-DIAG_ENTRY(LoopAnalysis /* loop-analysis */, 9643, 0, /* DiagSubGroup453 */ 357)
-DIAG_ENTRY(MacroRedefined /* macro-redefined */, 9657, /* DiagArray454 */ 1315, 0)
-DIAG_ENTRY(Main /* main */, 9673, /* DiagArray455 */ 1317, 0)
-DIAG_ENTRY(MainReturnType /* main-return-type */, 9678, /* DiagArray456 */ 1325, 0)
-DIAG_ENTRY(MalformedWarningCheck /* malformed-warning-check */, 9695, /* DiagArray457 */ 1327, 0)
-DIAG_ENTRY(anonymous_209 /* many-braces-around-scalar-init */, 9719, /* DiagArray458 */ 1329, 0)
-DIAG_ENTRY(MaxTokens /* max-tokens */, 9750, /* DiagArray459 */ 1331, 0)
-DIAG_ENTRY(MaxUnsignedZero /* max-unsigned-zero */, 9761, /* DiagArray460 */ 1334, 0)
-DIAG_ENTRY(MemsetTransposedArgs /* memset-transposed-args */, 9779, /* DiagArray461 */ 1336, 0)
-DIAG_ENTRY(anonymous_141 /* memsize-comparison */, 9802, /* DiagArray462 */ 1338, 0)
-DIAG_ENTRY(MethodSignatures /* method-signatures */, 9821, /* DiagArray463 */ 1340, 0)
-DIAG_ENTRY(Microsoft /* microsoft */, 9839, 0, /* DiagSubGroup464 */ 360)
-DIAG_ENTRY(MicrosoftAbstract /* microsoft-abstract */, 9849, /* DiagArray465 */ 1343, 0)
-DIAG_ENTRY(MicrosoftAnonTag /* microsoft-anon-tag */, 9868, /* DiagArray466 */ 1345, 0)
-DIAG_ENTRY(MicrosoftCast /* microsoft-cast */, 9887, /* DiagArray467 */ 1348, 0)
-DIAG_ENTRY(MicrosoftCharize /* microsoft-charize */, 9902, /* DiagArray468 */ 1351, 0)
-DIAG_ENTRY(MicrosoftCommentPaste /* microsoft-comment-paste */, 9920, /* DiagArray469 */ 1353, 0)
-DIAG_ENTRY(MicrosoftConstInit /* microsoft-const-init */, 9944, /* DiagArray470 */ 1355, 0)
-DIAG_ENTRY(MicrosoftCppMacro /* microsoft-cpp-macro */, 9965, /* DiagArray471 */ 1357, 0)
-DIAG_ENTRY(MicrosoftDefaultArgRedefinition /* microsoft-default-arg-redefinition */, 9985, /* DiagArray472 */ 1359, 0)
-DIAG_ENTRY(MicrosoftDrectveSection /* microsoft-drectve-section */, 10020, /* DiagArray473 */ 1361, 0)
-DIAG_ENTRY(MicrosoftEndOfFile /* microsoft-end-of-file */, 10046, /* DiagArray474 */ 1363, 0)
-DIAG_ENTRY(MicrosoftEnumForwardReference /* microsoft-enum-forward-reference */, 10068, /* DiagArray475 */ 1365, 0)
-DIAG_ENTRY(MicrosoftEnumValue /* microsoft-enum-value */, 10101, /* DiagArray476 */ 1367, 0)
-DIAG_ENTRY(MicrosoftExceptionSpec /* microsoft-exception-spec */, 10122, /* DiagArray477 */ 1369, 0)
-DIAG_ENTRY(anonymous_120 /* microsoft-exists */, 10147, /* DiagArray478 */ 1375, 0)
-DIAG_ENTRY(MicrosoftExplicitConstructorCall /* microsoft-explicit-constructor-call */, 10164, /* DiagArray479 */ 1377, 0)
-DIAG_ENTRY(MicrosoftExtraQualification /* microsoft-extra-qualification */, 10200, /* DiagArray480 */ 1379, 0)
-DIAG_ENTRY(MicrosoftFixedEnum /* microsoft-fixed-enum */, 10230, /* DiagArray481 */ 1381, 0)
-DIAG_ENTRY(MicrosoftFlexibleArray /* microsoft-flexible-array */, 10251, /* DiagArray482 */ 1383, 0)
-DIAG_ENTRY(MicrosoftGoto /* microsoft-goto */, 10276, /* DiagArray483 */ 1386, 0)
-DIAG_ENTRY(MicrosoftInaccessibleBase /* microsoft-inaccessible-base */, 10291, /* DiagArray484 */ 1388, 0)
-DIAG_ENTRY(MicrosoftInclude /* microsoft-include */, 10319, /* DiagArray485 */ 1390, 0)
-DIAG_ENTRY(MicrosoftMutableReference /* microsoft-mutable-reference */, 10337, /* DiagArray486 */ 1392, 0)
-DIAG_ENTRY(MicrosoftPureDefinition /* microsoft-pure-definition */, 10365, /* DiagArray487 */ 1394, 0)
-DIAG_ENTRY(MicrosoftRedeclareStatic /* microsoft-redeclare-static */, 10391, /* DiagArray488 */ 1396, 0)
-DIAG_ENTRY(MicrosoftSealed /* microsoft-sealed */, 10418, /* DiagArray489 */ 1398, 0)
-DIAG_ENTRY(MicrosoftStaticAssert /* microsoft-static-assert */, 10435, /* DiagArray490 */ 1400, 0)
-DIAG_ENTRY(MicrosoftTemplate /* microsoft-template */, 10459, /* DiagArray491 */ 1402, /* DiagSubGroup491 */ 391)
-DIAG_ENTRY(MicrosoftTemplateShadow /* microsoft-template-shadow */, 10478, /* DiagArray492 */ 1412, 0)
-DIAG_ENTRY(MicrosoftUnionMemberReference /* microsoft-union-member-reference */, 10504, /* DiagArray493 */ 1414, 0)
-DIAG_ENTRY(MicrosoftUnqualifiedFriend /* microsoft-unqualified-friend */, 10537, /* DiagArray494 */ 1416, 0)
-DIAG_ENTRY(MicrosoftUsingDecl /* microsoft-using-decl */, 10566, /* DiagArray495 */ 1418, 0)
-DIAG_ENTRY(MicrosoftVoidPseudoDtor /* microsoft-void-pseudo-dtor */, 10587, /* DiagArray496 */ 1420, 0)
-DIAG_ENTRY(MisExpect /* misexpect */, 10614, /* DiagArray497 */ 1422, 0)
-DIAG_ENTRY(MisleadingIndentation /* misleading-indentation */, 10624, /* DiagArray498 */ 1424, 0)
-DIAG_ENTRY(anonymous_231 /* mismatched-new-delete */, 10647, /* DiagArray499 */ 1426, 0)
-DIAG_ENTRY(MismatchedParameterTypes /* mismatched-parameter-types */, 10669, /* DiagArray500 */ 1428, 0)
-DIAG_ENTRY(MismatchedReturnTypes /* mismatched-return-types */, 10696, /* DiagArray501 */ 1430, 0)
-DIAG_ENTRY(MismatchedTags /* mismatched-tags */, 10720, /* DiagArray502 */ 1432, 0)
-DIAG_ENTRY(MissingBraces /* missing-braces */, 10736, /* DiagArray503 */ 1435, 0)
-DIAG_ENTRY(anonymous_244 /* missing-constinit */, 10751, /* DiagArray504 */ 1437, 0)
-DIAG_ENTRY(MissingDeclarations /* missing-declarations */, 10769, /* DiagArray505 */ 1439, 0)
-DIAG_ENTRY(anonymous_162 /* missing-exception-spec */, 10790, /* DiagArray506 */ 1444, 0)
-DIAG_ENTRY(MissingFieldInitializers /* missing-field-initializers */, 10813, /* DiagArray507 */ 1446, 0)
-DIAG_ENTRY(anonymous_26 /* missing-format-attribute */, 10840, 0, 0)
-DIAG_ENTRY(anonymous_27 /* missing-include-dirs */, 10865, 0, 0)
-DIAG_ENTRY(MissingMethodReturnType /* missing-method-return-type */, 10886, /* DiagArray510 */ 1448, 0)
-DIAG_ENTRY(MissingNoEscape /* missing-noescape */, 10913, /* DiagArray511 */ 1450, 0)
-DIAG_ENTRY(MissingNoreturn /* missing-noreturn */, 10930, /* DiagArray512 */ 1452, 0)
-DIAG_ENTRY(anonymous_181 /* missing-prototype-for-cc */, 10947, /* DiagArray513 */ 1455, 0)
-DIAG_ENTRY(anonymous_198 /* missing-prototypes */, 10972, /* DiagArray514 */ 1457, 0)
-DIAG_ENTRY(anonymous_121 /* missing-selector-name */, 10991, /* DiagArray515 */ 1459, 0)
-DIAG_ENTRY(anonymous_78 /* missing-sysroot */, 11013, /* DiagArray516 */ 1461, 0)
-DIAG_ENTRY(anonymous_199 /* missing-variable-declarations */, 11029, /* DiagArray517 */ 1463, 0)
-DIAG_ENTRY(MisspelledAssumption /* misspelled-assumption */, 11059, /* DiagArray518 */ 1465, 0)
-DIAG_ENTRY(ModuleBuild /* module-build */, 11081, /* DiagArray519 */ 1467, 0)
-DIAG_ENTRY(ModuleConflict /* module-conflict */, 11094, /* DiagArray520 */ 1472, 0)
-DIAG_ENTRY(anonymous_88 /* module-file-config-mismatch */, 11110, /* DiagArray521 */ 1475, 0)
-DIAG_ENTRY(ModuleFileExtension /* module-file-extension */, 11138, /* DiagArray522 */ 1477, 0)
-DIAG_ENTRY(ModuleImport /* module-import */, 11160, /* DiagArray523 */ 1479, 0)
-DIAG_ENTRY(anonymous_260 /* module-import-in-extern-c */, 11174, /* DiagArray524 */ 1481, 0)
-DIAG_ENTRY(ModuleLock /* module-lock */, 11200, /* DiagArray525 */ 1483, 0)
-DIAG_ENTRY(anonymous_263 /* modules-ambiguous-internal-linkage */, 11212, /* DiagArray526 */ 1485, 0)
-DIAG_ENTRY(anonymous_261 /* modules-import-nested-redundant */, 11247, /* DiagArray527 */ 1487, 0)
-DIAG_ENTRY(Most /* most */, 11279, 0, /* DiagSubGroup528 */ 393)
-DIAG_ENTRY(Move /* move */, 11284, 0, /* DiagSubGroup529 */ 430)
-DIAG_ENTRY(anonymous_66 /* msvc-include */, 11289, 0, /* DiagSubGroup530 */ 435)
-DIAG_ENTRY(anonymous_82 /* msvc-not-found */, 11302, /* DiagArray531 */ 1489, 0)
-DIAG_ENTRY(MultiChar /* multichar */, 11317, /* DiagArray532 */ 1491, 0)
-DIAG_ENTRY(anonymous_249 /* multiple-move-vbase */, 11327, /* DiagArray533 */ 1493, 0)
-DIAG_ENTRY(anonymous_17 /* narrowing */, 11347, 0, /* DiagSubGroup534 */ 437)
-DIAG_ENTRY(anonymous_246 /* nested-anon-types */, 11357, /* DiagArray535 */ 1495, 0)
-DIAG_ENTRY(anonymous_28 /* nested-externs */, 11375, 0, 0)
-DIAG_ENTRY(OperatorNewReturnsNull /* new-returns-null */, 11390, /* DiagArray537 */ 1497, 0)
-DIAG_ENTRY(NewlineEOF /* newline-eof */, 11407, /* DiagArray538 */ 1499, 0)
-DIAG_ENTRY(NoDeref /* noderef */, 11419, /* DiagArray539 */ 1502, 0)
-DIAG_ENTRY(NoexceptType /* noexcept-type */, 11427, 0, /* DiagSubGroup540 */ 439)
-DIAG_ENTRY(anonymous_144 /* non-c-typedef-for-linkage */, 11441, /* DiagArray541 */ 1506, 0)
-DIAG_ENTRY(NonGCC /* non-gcc */, 11467, 0, /* DiagSubGroup542 */ 441)
-DIAG_ENTRY(NonLiteralNullConversion /* non-literal-null-conversion */, 11475, /* DiagArray543 */ 1508, 0)
-DIAG_ENTRY(NonModularIncludeInFrameworkModule /* non-modular-include-in-framework-module */, 11503, /* DiagArray544 */ 1510, 0)
-DIAG_ENTRY(NonModularIncludeInModule /* non-modular-include-in-module */, 11543, /* DiagArray545 */ 1512, /* DiagSubGroup545 */ 445)
-DIAG_ENTRY(NonPODVarargs /* non-pod-varargs */, 11573, /* DiagArray546 */ 1514, 0)
-DIAG_ENTRY(anonymous_172 /* non-power-of-two-alignment */, 11589, /* DiagArray547 */ 1519, 0)
-DIAG_ENTRY(NonVirtualDtor /* non-virtual-dtor */, 11616, /* DiagArray548 */ 1521, 0)
-DIAG_ENTRY(NonNull /* nonnull */, 11633, /* DiagArray549 */ 1523, 0)
-DIAG_ENTRY(anonymous_30 /* nonportable-cfstrings */, 11641, 0, 0)
-DIAG_ENTRY(anonymous_100 /* nonportable-include-path */, 11663, /* DiagArray551 */ 1526, 0)
-DIAG_ENTRY(anonymous_101 /* nonportable-system-include-path */, 11688, /* DiagArray552 */ 1528, 0)
-DIAG_ENTRY(anonymous_255 /* nonportable-vector-initialization */, 11720, /* DiagArray553 */ 1530, 0)
-DIAG_ENTRY(NonTrivialMemaccess /* nontrivial-memaccess */, 11754, /* DiagArray554 */ 1532, 0)
-DIAG_ENTRY(NSConsumedMismatch /* nsconsumed-mismatch */, 11775, /* DiagArray555 */ 1534, 0)
-DIAG_ENTRY(NSReturnsMismatch /* nsreturns-mismatch */, 11795, /* DiagArray556 */ 1536, 0)
-DIAG_ENTRY(NullArithmetic /* null-arithmetic */, 11814, /* DiagArray557 */ 1538, 0)
-DIAG_ENTRY(NullCharacter /* null-character */, 11830, /* DiagArray558 */ 1541, 0)
-DIAG_ENTRY(NullConversion /* null-conversion */, 11845, /* DiagArray559 */ 1544, 0)
-DIAG_ENTRY(NullDereference /* null-dereference */, 11861, /* DiagArray560 */ 1546, 0)
-DIAG_ENTRY(NullPointerArithmetic /* null-pointer-arithmetic */, 11878, /* DiagArray561 */ 1549, /* DiagSubGroup561 */ 447)
-DIAG_ENTRY(NullPointerSubtraction /* null-pointer-subtraction */, 11902, /* DiagArray562 */ 1551, 0)
-DIAG_ENTRY(Nullability /* nullability */, 11927, /* DiagArray563 */ 1553, 0)
-DIAG_ENTRY(NullabilityCompleteness /* nullability-completeness */, 11939, /* DiagArray564 */ 1559, /* DiagSubGroup564 */ 449)
-DIAG_ENTRY(NullabilityCompletenessOnArrays /* nullability-completeness-on-arrays */, 11964, /* DiagArray565 */ 1561, 0)
-DIAG_ENTRY(NullabilityDeclSpec /* nullability-declspec */, 11999, /* DiagArray566 */ 1563, 0)
-DIAG_ENTRY(anonymous_116 /* nullability-extension */, 12020, /* DiagArray567 */ 1565, 0)
-DIAG_ENTRY(NullabilityInferredOnNestedType /* nullability-inferred-on-nested-type */, 12042, /* DiagArray568 */ 1567, 0)
-DIAG_ENTRY(NullableToNonNullConversion /* nullable-to-nonnull-conversion */, 12078, /* DiagArray569 */ 1569, 0)
-DIAG_ENTRY(anonymous_153 /* objc-autosynthesis-property-ivar-name-match */, 12109, /* DiagArray570 */ 1571, 0)
-DIAG_ENTRY(ObjCBoolConstantConversion /* objc-bool-constant-conversion */, 12153, /* DiagArray571 */ 1573, 0)
-DIAG_ENTRY(ObjCBoxing /* objc-boxing */, 12183, /* DiagArray572 */ 1575, 0)
-DIAG_ENTRY(anonymous_228 /* objc-circular-container */, 12195, /* DiagArray573 */ 1577, 0)
-DIAG_ENTRY(ObjCCocoaAPI /* objc-cocoa-api */, 12219, 0, /* DiagSubGroup574 */ 451)
-DIAG_ENTRY(ObjCDesignatedInit /* objc-designated-initializers */, 12234, /* DiagArray575 */ 1579, 0)
-DIAG_ENTRY(anonymous_169 /* objc-dictionary-duplicate-keys */, 12263, /* DiagArray576 */ 1586, 0)
-DIAG_ENTRY(ObjCFlexibleArray /* objc-flexible-array */, 12294, /* DiagArray577 */ 1588, 0)
-DIAG_ENTRY(anonymous_205 /* objc-forward-class-redefinition */, 12314, /* DiagArray578 */ 1591, 0)
-DIAG_ENTRY(anonymous_206 /* objc-interface-ivars */, 12346, /* DiagArray579 */ 1593, 0)
-DIAG_ENTRY(ObjCLiteralComparison /* objc-literal-compare */, 12367, /* DiagArray580 */ 1595, /* DiagSubGroup580 */ 453)
-DIAG_ENTRY(ObjCLiteralConversion /* objc-literal-conversion */, 12388, /* DiagArray581 */ 1597, 0)
-DIAG_ENTRY(anonymous_108 /* objc-macro-redefinition */, 12412, /* DiagArray582 */ 1600, 0)
-DIAG_ENTRY(anonymous_158 /* objc-messaging-id */, 12436, /* DiagArray583 */ 1602, 0)
-DIAG_ENTRY(MethodAccess /* objc-method-access */, 12454, /* DiagArray584 */ 1604, 0)
-DIAG_ENTRY(anonymous_154 /* objc-missing-property-synthesis */, 12473, /* DiagArray585 */ 1611, 0)
-DIAG_ENTRY(ObjCMissingSuperCalls /* objc-missing-super-calls */, 12505, /* DiagArray586 */ 1613, 0)
-DIAG_ENTRY(ObjCMultipleMethodNames /* objc-multiple-method-names */, 12530, /* DiagArray587 */ 1615, 0)
-DIAG_ENTRY(ObjCRetainBlockProperty /* objc-noncopy-retain-block-property */, 12557, /* DiagArray588 */ 1617, 0)
-DIAG_ENTRY(ObjCNonUnifiedException /* objc-nonunified-exceptions */, 12592, /* DiagArray589 */ 1619, 0)
-DIAG_ENTRY(ObjCPropertyAssignOnObjectType /* objc-property-assign-on-object-type */, 12619, /* DiagArray590 */ 1621, 0)
-DIAG_ENTRY(ObjCPropertyImpl /* objc-property-implementation */, 12655, /* DiagArray591 */ 1623, 0)
-DIAG_ENTRY(anonymous_149 /* objc-property-implicit-mismatch */, 12684, /* DiagArray592 */ 1628, 0)
-DIAG_ENTRY(anonymous_151 /* objc-property-matches-cocoa-ownership-rule */, 12716, /* DiagArray593 */ 1630, 0)
-DIAG_ENTRY(ObjCPropertyNoAttribute /* objc-property-no-attribute */, 12759, /* DiagArray594 */ 1632, 0)
-DIAG_ENTRY(ObjCNoPropertyAutoSynthesis /* objc-property-synthesis */, 12786, /* DiagArray595 */ 1635, 0)
-DIAG_ENTRY(ObjCProtocolMethodImpl /* objc-protocol-method-implementation */, 12810, /* DiagArray596 */ 1639, 0)
-DIAG_ENTRY(anonymous_152 /* objc-protocol-property-synthesis */, 12846, /* DiagArray597 */ 1641, 0)
-DIAG_ENTRY(ObjCProtocolQualifiers /* objc-protocol-qualifiers */, 12879, /* DiagArray598 */ 1643, 0)
-DIAG_ENTRY(ObjCReadonlyPropertyHasSetter /* objc-readonly-with-setter-property */, 12904, /* DiagArray599 */ 1645, 0)
-DIAG_ENTRY(ObjCRedundantAPIUse /* objc-redundant-api-use */, 12939, 0, /* DiagSubGroup600 */ 455)
-DIAG_ENTRY(ObjCRedundantLiteralUse /* objc-redundant-literal-use */, 12962, /* DiagArray601 */ 1647, 0)
-DIAG_ENTRY(ObjCRootClass /* objc-root-class */, 12989, /* DiagArray602 */ 1649, 0)
-DIAG_ENTRY(ObjCSignedCharBool /* objc-signed-char-bool */, 13005, 0, /* DiagSubGroup603 */ 457)
-DIAG_ENTRY(ObjCSignedCharBoolImplicitFloatConversion /* objc-signed-char-bool-implicit-float-conversion */, 13027, /* DiagArray604 */ 1651, 0)
-DIAG_ENTRY(ObjCSignedCharBoolImplicitIntConversion /* objc-signed-char-bool-implicit-int-conversion */, 13075, /* DiagArray605 */ 1653, 0)
-DIAG_ENTRY(ObjCStringComparison /* objc-string-compare */, 13121, /* DiagArray606 */ 1655, 0)
-DIAG_ENTRY(ObjCStringConcatenation /* objc-string-concatenation */, 13141, /* DiagArray607 */ 1657, 0)
-DIAG_ENTRY(anonymous_229 /* objc-unsafe-perform-selector */, 13167, /* DiagArray608 */ 1659, 0)
-DIAG_ENTRY(ODR /* odr */, 13196, /* DiagArray609 */ 1661, 0)
-DIAG_ENTRY(OldStyleCast /* old-style-cast */, 13200, /* DiagArray610 */ 1680, 0)
-DIAG_ENTRY(anonymous_32 /* old-style-definition */, 13215, 0, 0)
-DIAG_ENTRY(OpenCLUnsupportedRGBA /* opencl-unsupported-rgba */, 13236, /* DiagArray612 */ 1682, 0)
-DIAG_ENTRY(OpenMP /* openmp */, 13260, 0, /* DiagSubGroup613 */ 462)
-DIAG_ENTRY(OpenMP51Ext /* openmp-51-extensions */, 13267, /* DiagArray614 */ 1684, 0)
-DIAG_ENTRY(OpenMPClauses /* openmp-clauses */, 13288, /* DiagArray615 */ 1686, 0)
-DIAG_ENTRY(OpenMPLoopForm /* openmp-loop-form */, 13303, /* DiagArray616 */ 1705, 0)
-DIAG_ENTRY(OpenMPMapping /* openmp-mapping */, 13320, /* DiagArray617 */ 1708, 0)
-DIAG_ENTRY(OpenMPTarget /* openmp-target */, 13335, /* DiagArray618 */ 1710, /* DiagSubGroup618 */ 469)
-DIAG_ENTRY(OptionIgnored /* option-ignored */, 13349, /* DiagArray619 */ 1714, 0)
-DIAG_ENTRY(OrderedCompareFunctionPointers /* ordered-compare-function-pointers */, 13364, /* DiagArray620 */ 1727, 0)
-DIAG_ENTRY(OutOfLineDeclaration /* out-of-line-declaration */, 13398, /* DiagArray621 */ 1730, 0)
-DIAG_ENTRY(anonymous_136 /* out-of-scope-function */, 13422, /* DiagArray622 */ 1732, 0)
-DIAG_ENTRY(OveralignedType /* over-aligned */, 13444, /* DiagArray623 */ 1734, 0)
-DIAG_ENTRY(anonymous_33 /* overflow */, 13457, 0, 0)
-DIAG_ENTRY(OverlengthStrings /* overlength-strings */, 13466, /* DiagArray625 */ 1736, 0)
-DIAG_ENTRY(OverloadedShiftOpParentheses /* overloaded-shift-op-parentheses */, 13485, /* DiagArray626 */ 1738, 0)
-DIAG_ENTRY(OverloadedVirtual /* overloaded-virtual */, 13517, /* DiagArray627 */ 1740, 0)
-DIAG_ENTRY(anonymous_29 /* override-init */, 13536, 0, /* DiagSubGroup628 */ 471)
-DIAG_ENTRY(anonymous_85 /* override-module */, 13550, /* DiagArray629 */ 1742, 0)
-DIAG_ENTRY(OverridingMethodMismatch /* overriding-method-mismatch */, 13566, /* DiagArray630 */ 1744, 0)
-DIAG_ENTRY(anonymous_77 /* overriding-t-option */, 13593, /* DiagArray631 */ 1752, 0)
-DIAG_ENTRY(Packed /* packed */, 13613, /* DiagArray632 */ 1754, 0)
-DIAG_ENTRY(Padded /* padded */, 13620, /* DiagArray633 */ 1756, 0)
-DIAG_ENTRY(Parentheses /* parentheses */, 13627, /* DiagArray634 */ 1760, /* DiagSubGroup634 */ 473)
-DIAG_ENTRY(ParenthesesOnEquality /* parentheses-equality */, 13639, /* DiagArray635 */ 1764, 0)
-DIAG_ENTRY(anonymous_5 /* partial-availability */, 13660, 0, /* DiagSubGroup636 */ 482)
-DIAG_ENTRY(BackendOptimizationRemark /* pass */, 13681, /* DiagArray637 */ 1766, 0)
-DIAG_ENTRY(BackendOptimizationRemarkAnalysis /* pass-analysis */, 13686, /* DiagArray638 */ 1768, 0)
-DIAG_ENTRY(BackendOptimizationFailure /* pass-failed */, 13700, /* DiagArray639 */ 1772, 0)
-DIAG_ENTRY(BackendOptimizationRemarkMissed /* pass-missed */, 13712, /* DiagArray640 */ 1774, 0)
-DIAG_ENTRY(anonymous_266 /* pch-date-time */, 13724, /* DiagArray641 */ 1776, 0)
-DIAG_ENTRY(Pedantic /* pedantic */, 13738, /* DiagArray642 */ 1778, /* DiagSubGroup642 */ 484)
-DIAG_ENTRY(OpenCLCoreFeaturesDiagGroup /* pedantic-core-features */, 13747, /* DiagArray643 */ 1852, 0)
-DIAG_ENTRY(PedanticMacros /* pedantic-macros */, 13770, 0, /* DiagSubGroup644 */ 542)
-DIAG_ENTRY(PessimizingMove /* pessimizing-move */, 13786, /* DiagArray645 */ 1855, 0)
-DIAG_ENTRY(PointerArith /* pointer-arith */, 13803, /* DiagArray646 */ 1858, /* DiagSubGroup646 */ 548)
-DIAG_ENTRY(PointerBoolConversion /* pointer-bool-conversion */, 13817, /* DiagArray647 */ 1862, 0)
-DIAG_ENTRY(anonymous_184 /* pointer-compare */, 13841, /* DiagArray648 */ 1865, 0)
-DIAG_ENTRY(anonymous_227 /* pointer-integer-compare */, 13857, /* DiagArray649 */ 1867, 0)
-DIAG_ENTRY(anonymous_236 /* pointer-sign */, 13881, /* DiagArray650 */ 1869, 0)
-DIAG_ENTRY(PointerToEnumCast /* pointer-to-enum-cast */, 13894, /* DiagArray651 */ 1871, /* DiagSubGroup651 */ 550)
-DIAG_ENTRY(PointerToIntCast /* pointer-to-int-cast */, 13915, /* DiagArray652 */ 1873, /* DiagSubGroup652 */ 552)
-DIAG_ENTRY(anonymous_241 /* pointer-type-mismatch */, 13935, /* DiagArray653 */ 1875, 0)
-DIAG_ENTRY(anonymous_75 /* poison-system-directories */, 13957, /* DiagArray654 */ 1877, 0)
-DIAG_ENTRY(ObjCPotentiallyDirectSelector /* potentially-direct-selector */, 13983, /* DiagArray655 */ 1879, 0)
-DIAG_ENTRY(PotentiallyEvaluatedExpression /* potentially-evaluated-expression */, 14011, /* DiagArray656 */ 1881, 0)
-DIAG_ENTRY(PragmaClangAttribute /* pragma-clang-attribute */, 14044, /* DiagArray657 */ 1883, 0)
-DIAG_ENTRY(anonymous_102 /* pragma-once-outside-header */, 14067, /* DiagArray658 */ 1885, 0)
-DIAG_ENTRY(PragmaPack /* pragma-pack */, 14094, /* DiagArray659 */ 1887, /* DiagSubGroup659 */ 555)
-DIAG_ENTRY(PragmaPackSuspiciousInclude /* pragma-pack-suspicious-include */, 14106, /* DiagArray660 */ 1890, 0)
-DIAG_ENTRY(anonymous_103 /* pragma-system-header-outside-header */, 14137, /* DiagArray661 */ 1892, 0)
-DIAG_ENTRY(Pragmas /* pragmas */, 14173, /* DiagArray662 */ 1894, /* DiagSubGroup662 */ 557)
-DIAG_ENTRY(CXXPre14Compat /* pre-c++14-compat */, 14181, /* DiagArray663 */ 1897, 0)
-DIAG_ENTRY(CXXPre14CompatPedantic /* pre-c++14-compat-pedantic */, 14198, 0, /* DiagSubGroup664 */ 562)
-DIAG_ENTRY(CXXPre17Compat /* pre-c++17-compat */, 14224, /* DiagArray665 */ 1909, 0)
-DIAG_ENTRY(CXXPre17CompatPedantic /* pre-c++17-compat-pedantic */, 14241, /* DiagArray666 */ 1927, /* DiagSubGroup666 */ 565)
-DIAG_ENTRY(CXXPre20Compat /* pre-c++20-compat */, 14267, /* DiagArray667 */ 1930, 0)
-DIAG_ENTRY(CXXPre20CompatPedantic /* pre-c++20-compat-pedantic */, 14284, /* DiagArray668 */ 1957, /* DiagSubGroup668 */ 567)
-DIAG_ENTRY(CXXPre2bCompat /* pre-c++2b-compat */, 14310, /* DiagArray669 */ 1960, 0)
-DIAG_ENTRY(CXXPre2bCompatPedantic /* pre-c++2b-compat-pedantic */, 14327, 0, /* DiagSubGroup670 */ 569)
-DIAG_ENTRY(CPre2xCompat /* pre-c2x-compat */, 14353, /* DiagArray671 */ 1969, 0)
-DIAG_ENTRY(CPre2xCompatPedantic /* pre-c2x-compat-pedantic */, 14368, 0, /* DiagSubGroup672 */ 571)
-DIAG_ENTRY(OpenMPPre51Compat /* pre-openmp-51-compat */, 14392, /* DiagArray673 */ 1974, 0)
-DIAG_ENTRY(anonymous_133 /* predefined-identifier-outside-function */, 14413, /* DiagArray674 */ 1976, 0)
-DIAG_ENTRY(PrivateExtern /* private-extern */, 14452, /* DiagArray675 */ 1978, 0)
-DIAG_ENTRY(anonymous_113 /* private-header */, 14467, /* DiagArray676 */ 1980, 0)
-DIAG_ENTRY(PrivateModule /* private-module */, 14482, /* DiagArray677 */ 1982, 0)
-DIAG_ENTRY(ProfileInstrMissing /* profile-instr-missing */, 14497, /* DiagArray678 */ 1987, 0)
-DIAG_ENTRY(ProfileInstrOutOfDate /* profile-instr-out-of-date */, 14519, /* DiagArray679 */ 1989, 0)
-DIAG_ENTRY(ProfileInstrUnprofiled /* profile-instr-unprofiled */, 14545, /* DiagArray680 */ 1991, 0)
-DIAG_ENTRY(PropertyAccessDotSyntax /* property-access-dot-syntax */, 14570, /* DiagArray681 */ 1993, 0)
-DIAG_ENTRY(PropertyAttr /* property-attribute-mismatch */, 14597, /* DiagArray682 */ 1995, 0)
-DIAG_ENTRY(Protocol /* protocol */, 14625, /* DiagArray683 */ 2000, 0)
-DIAG_ENTRY(anonymous_147 /* protocol-property-synthesis-ambiguity */, 14634, /* DiagArray684 */ 2002, 0)
-DIAG_ENTRY(anonymous_89 /* psabi */, 14672, /* DiagArray685 */ 2004, 0)
-DIAG_ENTRY(anonymous_211 /* qualified-void-return-type */, 14678, /* DiagArray686 */ 2006, 0)
-DIAG_ENTRY(FrameworkHdrQuotedInclude /* quoted-include-in-framework-header */, 14705, /* DiagArray687 */ 2008, 0)
-DIAG_ENTRY(RangeLoopAnalysis /* range-loop-analysis */, 14740, 0, /* DiagSubGroup688 */ 573)
-DIAG_ENTRY(RangeLoopBindReference /* range-loop-bind-reference */, 14760, /* DiagArray689 */ 2010, 0)
-DIAG_ENTRY(RangeLoopConstruct /* range-loop-construct */, 14786, /* DiagArray690 */ 2012, 0)
-DIAG_ENTRY(anonymous_157 /* readonly-iboutlet-property */, 14807, /* DiagArray691 */ 2015, 0)
-DIAG_ENTRY(ObjCReceiver /* receiver-expr */, 14834, /* DiagArray692 */ 2017, 0)
-DIAG_ENTRY(ForwardClassReceiver /* receiver-forward-class */, 14848, /* DiagArray693 */ 2019, 0)
-DIAG_ENTRY(RedeclaredClassMember /* redeclared-class-member */, 14871, /* DiagArray694 */ 2022, 0)
-DIAG_ENTRY(anonymous_159 /* redundant-consteval-if */, 14895, /* DiagArray695 */ 2024, 0)
-DIAG_ENTRY(anonymous_34 /* redundant-decls */, 14918, 0, 0)
-DIAG_ENTRY(RedundantMove /* redundant-move */, 14934, /* DiagArray697 */ 2026, 0)
-DIAG_ENTRY(anonymous_135 /* redundant-parens */, 14949, /* DiagArray698 */ 2028, 0)
-DIAG_ENTRY(Register /* register */, 14966, /* DiagArray699 */ 2030, /* DiagSubGroup699 */ 576)
-DIAG_ENTRY(ReinterpretBaseClass /* reinterpret-base-class */, 14975, /* DiagArray700 */ 2032, 0)
-DIAG_ENTRY(RemarkBackendPlugin /* remark-backend-plugin */, 14998, /* DiagArray701 */ 2034, 0)
-DIAG_ENTRY(Reorder /* reorder */, 15020, 0, /* DiagSubGroup702 */ 578)
-DIAG_ENTRY(ReorderCtor /* reorder-ctor */, 15028, /* DiagArray703 */ 2036, 0)
-DIAG_ENTRY(ReorderInitList /* reorder-init-list */, 15041, /* DiagArray704 */ 2039, 0)
-DIAG_ENTRY(anonymous_190 /* requires-super-attribute */, 15059, /* DiagArray705 */ 2041, 0)
-DIAG_ENTRY(ReservedIdAsMacroAlias /* reserved-id-macro */, 15084, 0, /* DiagSubGroup706 */ 581)
-DIAG_ENTRY(ReservedIdentifier /* reserved-identifier */, 15102, /* DiagArray707 */ 2043, /* DiagSubGroup707 */ 583)
-DIAG_ENTRY(ReservedIdAsMacro /* reserved-macro-identifier */, 15122, /* DiagArray708 */ 2045, 0)
-DIAG_ENTRY(ReservedUserDefinedLiteral /* reserved-user-defined-literal */, 15148, /* DiagArray709 */ 2047, /* DiagSubGroup709 */ 585)
-DIAG_ENTRY(RestrictExpansionMacro /* restrict-expansion */, 15178, /* DiagArray710 */ 2050, 0)
-DIAG_ENTRY(anonymous_204 /* retained-language-linkage */, 15197, /* DiagArray711 */ 2052, 0)
-DIAG_ENTRY(ReturnStackAddress /* return-stack-address */, 15223, /* DiagArray712 */ 2054, 0)
-DIAG_ENTRY(ReturnStdMove /* return-std-move */, 15244, 0, 0)
-DIAG_ENTRY(ReturnType /* return-type */, 15260, /* DiagArray714 */ 2058, /* DiagSubGroup714 */ 587)
-DIAG_ENTRY(ReturnTypeCLinkage /* return-type-c-linkage */, 15272, /* DiagArray715 */ 2068, 0)
-DIAG_ENTRY(anonymous_192 /* rewrite-not-bool */, 15294, /* DiagArray716 */ 2071, 0)
-DIAG_ENTRY(RoundTripCC1Args /* round-trip-cc1-args */, 15311, /* DiagArray717 */ 2073, 0)
-DIAG_ENTRY(RTTI /* rtti */, 15331, /* DiagArray718 */ 2075, 0)
-DIAG_ENTRY(SanitizeAddressRemarks /* sanitize-address */, 15336, /* DiagArray719 */ 2078, 0)
-DIAG_ENTRY(UsedSearchPath /* search-path-usage */, 15353, /* DiagArray720 */ 2081, 0)
-DIAG_ENTRY(Section /* section */, 15371, /* DiagArray721 */ 2083, 0)
-DIAG_ENTRY(Selector /* selector */, 15379, /* DiagArray722 */ 2087, /* DiagSubGroup722 */ 589)
-DIAG_ENTRY(SelectorTypeMismatch /* selector-type-mismatch */, 15388, /* DiagArray723 */ 2089, 0)
-DIAG_ENTRY(SelfAssignment /* self-assign */, 15411, /* DiagArray724 */ 2091, /* DiagSubGroup724 */ 591)
-DIAG_ENTRY(SelfAssignmentField /* self-assign-field */, 15423, /* DiagArray725 */ 2093, 0)
-DIAG_ENTRY(SelfAssignmentOverloaded /* self-assign-overloaded */, 15441, /* DiagArray726 */ 2095, 0)
-DIAG_ENTRY(SelfMove /* self-move */, 15464, /* DiagArray727 */ 2097, 0)
-DIAG_ENTRY(SemiBeforeMethodBody /* semicolon-before-method-body */, 15474, /* DiagArray728 */ 2099, 0)
-DIAG_ENTRY(Sentinel /* sentinel */, 15503, /* DiagArray729 */ 2101, 0)
-DIAG_ENTRY(anonymous_38 /* sequence-point */, 15512, 0, /* DiagSubGroup730 */ 594)
-DIAG_ENTRY(SerializedDiagnostics /* serialized-diagnostics */, 15527, /* DiagArray731 */ 2104, 0)
-DIAG_ENTRY(Shadow /* shadow */, 15550, /* DiagArray732 */ 2108, /* DiagSubGroup732 */ 596)
-DIAG_ENTRY(ShadowAll /* shadow-all */, 15557, 0, /* DiagSubGroup733 */ 599)
-DIAG_ENTRY(ShadowField /* shadow-field */, 15568, /* DiagArray734 */ 2110, 0)
-DIAG_ENTRY(ShadowFieldInConstructor /* shadow-field-in-constructor */, 15581, /* DiagArray735 */ 2112, /* DiagSubGroup735 */ 604)
-DIAG_ENTRY(ShadowFieldInConstructorModified /* shadow-field-in-constructor-modified */, 15609, /* DiagArray736 */ 2114, 0)
-DIAG_ENTRY(ShadowIvar /* shadow-ivar */, 15646, /* DiagArray737 */ 2116, 0)
-DIAG_ENTRY(ShadowUncapturedLocal /* shadow-uncaptured-local */, 15658, /* DiagArray738 */ 2118, 0)
-DIAG_ENTRY(anonymous_216 /* shift-count-negative */, 15682, /* DiagArray739 */ 2120, 0)
-DIAG_ENTRY(anonymous_217 /* shift-count-overflow */, 15703, /* DiagArray740 */ 2122, 0)
-DIAG_ENTRY(anonymous_215 /* shift-negative-value */, 15724, /* DiagArray741 */ 2124, 0)
-DIAG_ENTRY(ShiftOpParentheses /* shift-op-parentheses */, 15745, /* DiagArray742 */ 2126, 0)
-DIAG_ENTRY(anonymous_218 /* shift-overflow */, 15766, /* DiagArray743 */ 2128, 0)
-DIAG_ENTRY(anonymous_219 /* shift-sign-overflow */, 15781, /* DiagArray744 */ 2130, 0)
-DIAG_ENTRY(Shorten64To32 /* shorten-64-to-32 */, 15801, /* DiagArray745 */ 2132, 0)
-DIAG_ENTRY(SignCompare /* sign-compare */, 15818, /* DiagArray746 */ 2134, 0)
-DIAG_ENTRY(SignConversion /* sign-conversion */, 15831, /* DiagArray747 */ 2136, 0)
-DIAG_ENTRY(anonymous_35 /* sign-promo */, 15847, 0, 0)
-DIAG_ENTRY(SignedEnumBitfield /* signed-enum-bitfield */, 15858, /* DiagArray749 */ 2140, 0)
-DIAG_ENTRY(anonymous_257 /* signed-unsigned-wchar */, 15879, /* DiagArray750 */ 2142, 0)
-DIAG_ENTRY(SizeofArrayArgument /* sizeof-array-argument */, 15901, /* DiagArray751 */ 2144, 0)
-DIAG_ENTRY(SizeofArrayDecay /* sizeof-array-decay */, 15923, /* DiagArray752 */ 2146, 0)
-DIAG_ENTRY(anonymous_186 /* sizeof-array-div */, 15942, /* DiagArray753 */ 2148, 0)
-DIAG_ENTRY(anonymous_185 /* sizeof-pointer-div */, 15959, /* DiagArray754 */ 2150, 0)
-DIAG_ENTRY(SizeofPointerMemaccess /* sizeof-pointer-memaccess */, 15978, /* DiagArray755 */ 2152, 0)
-DIAG_ENTRY(anonymous_81 /* slash-u-filename */, 16003, /* DiagArray756 */ 2155, 0)
-DIAG_ENTRY(anonymous_74 /* slh-asm-goto */, 16020, /* DiagArray757 */ 2157, 0)
-DIAG_ENTRY(UninitializedSometimes /* sometimes-uninitialized */, 16033, /* DiagArray758 */ 2159, 0)
-DIAG_ENTRY(BackendSourceMgr /* source-mgr */, 16057, /* DiagArray759 */ 2161, 0)
-DIAG_ENTRY(SourceUsesOpenMP /* source-uses-openmp */, 16068, /* DiagArray760 */ 2163, 0)
-DIAG_ENTRY(SpirCompat /* spir-compat */, 16087, /* DiagArray761 */ 2171, 0)
-DIAG_ENTRY(anonymous_68 /* spirv-compat */, 16099, 0, /* DiagSubGroup762 */ 606)
-DIAG_ENTRY(anonymous_72 /* stack-exhausted */, 16112, /* DiagArray763 */ 2173, 0)
-DIAG_ENTRY(anonymous_73 /* stack-protector */, 16128, /* DiagArray764 */ 2175, 0)
-DIAG_ENTRY(StaticFloatInit /* static-float-init */, 16144, /* DiagArray765 */ 2177, /* DiagSubGroup765 */ 608)
-DIAG_ENTRY(StaticInInline /* static-in-inline */, 16162, /* DiagArray766 */ 2179, 0)
-DIAG_ENTRY(anonymous_128 /* static-inline-explicit-instantiation */, 16179, /* DiagArray767 */ 2182, 0)
-DIAG_ENTRY(StaticLocalInInline /* static-local-in-inline */, 16216, /* DiagArray768 */ 2184, 0)
-DIAG_ENTRY(UninitializedStaticSelfInit /* static-self-init */, 16239, /* DiagArray769 */ 2186, 0)
-DIAG_ENTRY(anonymous_84 /* stdlibcxx-not-found */, 16256, /* DiagArray770 */ 2188, 0)
-DIAG_ENTRY(anonymous_42 /* strict-aliasing */, 16276, 0, 0)
-DIAG_ENTRY(anonymous_39 /* strict-aliasing=0 */, 16292, 0, 0)
-DIAG_ENTRY(anonymous_40 /* strict-aliasing=1 */, 16310, 0, 0)
-DIAG_ENTRY(anonymous_41 /* strict-aliasing=2 */, 16328, 0, 0)
-DIAG_ENTRY(anonymous_49 /* strict-overflow */, 16346, 0, 0)
-DIAG_ENTRY(anonymous_43 /* strict-overflow=0 */, 16362, 0, 0)
-DIAG_ENTRY(anonymous_44 /* strict-overflow=1 */, 16380, 0, 0)
-DIAG_ENTRY(anonymous_45 /* strict-overflow=2 */, 16398, 0, 0)
-DIAG_ENTRY(anonymous_46 /* strict-overflow=3 */, 16416, 0, 0)
-DIAG_ENTRY(anonymous_47 /* strict-overflow=4 */, 16434, 0, 0)
-DIAG_ENTRY(anonymous_48 /* strict-overflow=5 */, 16452, 0, 0)
-DIAG_ENTRY(ObjCStrictPotentiallyDirectSelector /* strict-potentially-direct-selector */, 16470, /* DiagArray782 */ 2190, /* DiagSubGroup782 */ 610)
-DIAG_ENTRY(StrictPrototypes /* strict-prototypes */, 16505, /* DiagArray783 */ 2192, /* DiagSubGroup783 */ 612)
-DIAG_ENTRY(StrictSelector /* strict-selector-match */, 16523, /* DiagArray784 */ 2194, 0)
-DIAG_ENTRY(StringCompare /* string-compare */, 16545, /* DiagArray785 */ 2196, 0)
-DIAG_ENTRY(StringConcatation /* string-concatenation */, 16560, /* DiagArray786 */ 2198, 0)
-DIAG_ENTRY(StringConversion /* string-conversion */, 16581, /* DiagArray787 */ 2200, 0)
-DIAG_ENTRY(StringPlusChar /* string-plus-char */, 16599, /* DiagArray788 */ 2202, 0)
-DIAG_ENTRY(StringPlusInt /* string-plus-int */, 16616, /* DiagArray789 */ 2204, 0)
-DIAG_ENTRY(anonymous_140 /* strlcpy-strlcat-size */, 16632, /* DiagArray790 */ 2206, 0)
-DIAG_ENTRY(StrncatSize /* strncat-size */, 16653, /* DiagArray791 */ 2208, 0)
-DIAG_ENTRY(CXX11WarnSuggestOverrideDestructor /* suggest-destructor-override */, 16666, /* DiagArray792 */ 2212, 0)
-DIAG_ENTRY(CXX11WarnSuggestOverride /* suggest-override */, 16694, /* DiagArray793 */ 2214, 0)
-DIAG_ENTRY(SuperSubClassMismatch /* super-class-method-mismatch */, 16711, /* DiagArray794 */ 2216, 0)
-DIAG_ENTRY(SuspiciousBzero /* suspicious-bzero */, 16739, /* DiagArray795 */ 2218, 0)
-DIAG_ENTRY(SuspiciousMemaccess /* suspicious-memaccess */, 16756, 0, /* DiagSubGroup796 */ 614)
-DIAG_ENTRY(SwiftNameAttribute /* swift-name-attribute */, 16777, /* DiagArray797 */ 2220, 0)
-DIAG_ENTRY(Switch /* switch */, 16798, /* DiagArray798 */ 2234, 0)
-DIAG_ENTRY(SwitchBool /* switch-bool */, 16805, /* DiagArray799 */ 2238, 0)
-DIAG_ENTRY(anonymous_36 /* switch-default */, 16817, 0, 0)
-DIAG_ENTRY(SwitchEnum /* switch-enum */, 16832, /* DiagArray801 */ 2240, 0)
-DIAG_ENTRY(anonymous_256 /* sync-fetch-and-nand-semantics-changed */, 16844, /* DiagArray802 */ 2242, 0)
-DIAG_ENTRY(anonymous_37 /* synth */, 16882, 0, 0)
-DIAG_ENTRY(TargetClonesMixedSpecifiers /* target-clones-mixed-specifiers */, 16888, /* DiagArray804 */ 2244, 0)
-DIAG_ENTRY(TautologicalBitwiseCompare /* tautological-bitwise-compare */, 16919, /* DiagArray805 */ 2246, 0)
-DIAG_ENTRY(TautologicalCompare /* tautological-compare */, 16948, /* DiagArray806 */ 2249, /* DiagSubGroup806 */ 620)
-DIAG_ENTRY(TautologicalConstantCompare /* tautological-constant-compare */, 16969, /* DiagArray807 */ 2252, /* DiagSubGroup807 */ 627)
-DIAG_ENTRY(TautologicalInRangeCompare /* tautological-constant-in-range-compare */, 16999, 0, /* DiagSubGroup808 */ 629)
-DIAG_ENTRY(TautologicalOutOfRangeCompare /* tautological-constant-out-of-range-compare */, 17038, /* DiagArray809 */ 2256, 0)
-DIAG_ENTRY(TautologicalObjCBoolCompare /* tautological-objc-bool-compare */, 17081, /* DiagArray810 */ 2258, 0)
-DIAG_ENTRY(TautologicalOverlapCompare /* tautological-overlap-compare */, 17112, /* DiagArray811 */ 2260, 0)
-DIAG_ENTRY(TautologicalPointerCompare /* tautological-pointer-compare */, 17141, /* DiagArray812 */ 2262, 0)
-DIAG_ENTRY(TautologicalTypeLimitCompare /* tautological-type-limit-compare */, 17170, /* DiagArray813 */ 2265, 0)
-DIAG_ENTRY(TautologicalUndefinedCompare /* tautological-undefined-compare */, 17202, /* DiagArray814 */ 2267, 0)
-DIAG_ENTRY(TautologicalUnsignedCharZeroCompare /* tautological-unsigned-char-zero-compare */, 17233, /* DiagArray815 */ 2270, 0)
-DIAG_ENTRY(TautologicalUnsignedEnumZeroCompare /* tautological-unsigned-enum-zero-compare */, 17273, /* DiagArray816 */ 2272, 0)
-DIAG_ENTRY(TautologicalUnsignedZeroCompare /* tautological-unsigned-zero-compare */, 17313, /* DiagArray817 */ 2274, 0)
-DIAG_ENTRY(TautologicalValueRangeCompare /* tautological-value-range-compare */, 17348, /* DiagArray818 */ 2276, 0)
-DIAG_ENTRY(anonymous_265 /* tcb-enforcement */, 17381, /* DiagArray819 */ 2278, 0)
-DIAG_ENTRY(anonymous_222 /* tentative-definition-incomplete-type */, 17397, /* DiagArray820 */ 2280, 0)
-DIAG_ENTRY(ThreadSafety /* thread-safety */, 17434, 0, /* DiagSubGroup821 */ 632)
-DIAG_ENTRY(ThreadSafetyAnalysis /* thread-safety-analysis */, 17448, /* DiagArray822 */ 2282, 0)
-DIAG_ENTRY(ThreadSafetyAttributes /* thread-safety-attributes */, 17471, /* DiagArray823 */ 2301, 0)
-DIAG_ENTRY(ThreadSafetyBeta /* thread-safety-beta */, 17496, /* DiagArray824 */ 2308, 0)
-DIAG_ENTRY(ThreadSafetyNegative /* thread-safety-negative */, 17515, /* DiagArray825 */ 2310, 0)
-DIAG_ENTRY(ThreadSafetyPrecise /* thread-safety-precise */, 17538, /* DiagArray826 */ 2312, 0)
-DIAG_ENTRY(ThreadSafetyReference /* thread-safety-reference */, 17560, /* DiagArray827 */ 2316, 0)
-DIAG_ENTRY(ThreadSafetyVerbose /* thread-safety-verbose */, 17584, /* DiagArray828 */ 2319, 0)
-DIAG_ENTRY(Trigraphs /* trigraphs */, 17606, /* DiagArray829 */ 2321, 0)
-DIAG_ENTRY(TypeLimits /* type-limits */, 17616, 0, /* DiagSubGroup830 */ 637)
-DIAG_ENTRY(TypeSafety /* type-safety */, 17628, /* DiagArray831 */ 2326, 0)
-DIAG_ENTRY(anonymous_203 /* typedef-redefinition */, 17640, /* DiagArray832 */ 2330, 0)
-DIAG_ENTRY(anonymous_197 /* typename-missing */, 17661, /* DiagArray833 */ 2332, 0)
-DIAG_ENTRY(anonymous_86 /* unable-to-open-stats-file */, 17678, /* DiagArray834 */ 2334, 0)
-DIAG_ENTRY(UnalignedAccess /* unaligned-access */, 17704, /* DiagArray835 */ 2336, 0)
-DIAG_ENTRY(anonymous_259 /* unaligned-qualifier-implicit-cast */, 17721, /* DiagArray836 */ 2338, 0)
-DIAG_ENTRY(UnavailableDeclarations /* unavailable-declarations */, 17755, /* DiagArray837 */ 2340, 0)
-DIAG_ENTRY(UndeclaredSelector /* undeclared-selector */, 17780, /* DiagArray838 */ 2342, 0)
-DIAG_ENTRY(anonymous_106 /* undef */, 17800, /* DiagArray839 */ 2345, 0)
-DIAG_ENTRY(anonymous_107 /* undef-prefix */, 17806, /* DiagArray840 */ 2347, 0)
-DIAG_ENTRY(UndefinedBoolConversion /* undefined-bool-conversion */, 17819, /* DiagArray841 */ 2349, 0)
-DIAG_ENTRY(UndefinedFuncTemplate /* undefined-func-template */, 17845, /* DiagArray842 */ 2352, 0)
-DIAG_ENTRY(anonymous_202 /* undefined-inline */, 17869, /* DiagArray843 */ 2354, 0)
-DIAG_ENTRY(anonymous_200 /* undefined-internal */, 17886, /* DiagArray844 */ 2356, 0)
-DIAG_ENTRY(anonymous_201 /* undefined-internal-type */, 17905, /* DiagArray845 */ 2358, 0)
-DIAG_ENTRY(UndefinedReinterpretCast /* undefined-reinterpret-cast */, 17929, /* DiagArray846 */ 2360, 0)
-DIAG_ENTRY(UndefinedVarTemplate /* undefined-var-template */, 17956, /* DiagArray847 */ 2363, 0)
-DIAG_ENTRY(UnderalignedExceptionObject /* underaligned-exception-object */, 17979, /* DiagArray848 */ 2365, 0)
-DIAG_ENTRY(UnevaluatedExpression /* unevaluated-expression */, 18009, /* DiagArray849 */ 2367, /* DiagSubGroup849 */ 642)
-DIAG_ENTRY(UnguardedAvailability /* unguarded-availability */, 18032, /* DiagArray850 */ 2369, /* DiagSubGroup850 */ 644)
-DIAG_ENTRY(UnguardedAvailabilityNew /* unguarded-availability-new */, 18055, /* DiagArray851 */ 2371, 0)
-DIAG_ENTRY(Unicode /* unicode */, 18082, /* DiagArray852 */ 2373, 0)
-DIAG_ENTRY(anonymous_94 /* unicode-homoglyph */, 18090, /* DiagArray853 */ 2381, 0)
-DIAG_ENTRY(anonymous_93 /* unicode-whitespace */, 18108, /* DiagArray854 */ 2383, 0)
-DIAG_ENTRY(anonymous_95 /* unicode-zero-width */, 18127, /* DiagArray855 */ 2385, 0)
-DIAG_ENTRY(Uninitialized /* uninitialized */, 18146, /* DiagArray856 */ 2387, /* DiagSubGroup856 */ 646)
-DIAG_ENTRY(UninitializedConstReference /* uninitialized-const-reference */, 18160, /* DiagArray857 */ 2395, 0)
-DIAG_ENTRY(UnknownArgument /* unknown-argument */, 18190, /* DiagArray858 */ 2397, 0)
-DIAG_ENTRY(UnknownAssumption /* unknown-assumption */, 18207, /* DiagArray859 */ 2400, 0)
-DIAG_ENTRY(UnknownAttributes /* unknown-attributes */, 18226, /* DiagArray860 */ 2402, 0)
-DIAG_ENTRY(CudaUnknownVersion /* unknown-cuda-version */, 18245, /* DiagArray861 */ 2404, 0)
-DIAG_ENTRY(anonymous_97 /* unknown-escape-sequence */, 18266, /* DiagArray862 */ 2407, 0)
-DIAG_ENTRY(UnknownPragmas /* unknown-pragmas */, 18290, /* DiagArray863 */ 2409, 0)
-DIAG_ENTRY(UnknownSanitizers /* unknown-sanitizers */, 18306, /* DiagArray864 */ 2430, 0)
-DIAG_ENTRY(UnknownWarningOption /* unknown-warning-option */, 18325, /* DiagArray865 */ 2432, 0)
-DIAG_ENTRY(UnnamedTypeTemplateArgs /* unnamed-type-template-args */, 18348, /* DiagArray866 */ 2436, /* DiagSubGroup866 */ 650)
-DIAG_ENTRY(UnneededInternalDecl /* unneeded-internal-declaration */, 18375, /* DiagArray867 */ 2438, 0)
-DIAG_ENTRY(UnneededMemberFunction /* unneeded-member-function */, 18405, /* DiagArray868 */ 2441, 0)
-DIAG_ENTRY(anonymous_193 /* unqualified-std-cast-call */, 18430, /* DiagArray869 */ 2443, 0)
-DIAG_ENTRY(UnreachableCode /* unreachable-code */, 18456, /* DiagArray870 */ 2445, /* DiagSubGroup870 */ 652)
-DIAG_ENTRY(UnreachableCodeAggressive /* unreachable-code-aggressive */, 18473, 0, /* DiagSubGroup871 */ 655)
-DIAG_ENTRY(UnreachableCodeBreak /* unreachable-code-break */, 18501, /* DiagArray872 */ 2447, 0)
-DIAG_ENTRY(UnreachableCodeFallthrough /* unreachable-code-fallthrough */, 18524, /* DiagArray873 */ 2449, 0)
-DIAG_ENTRY(UnreachableCodeLoopIncrement /* unreachable-code-loop-increment */, 18553, /* DiagArray874 */ 2451, 0)
-DIAG_ENTRY(UnreachableCodeReturn /* unreachable-code-return */, 18585, /* DiagArray875 */ 2453, 0)
-DIAG_ENTRY(Unsequenced /* unsequenced */, 18609, /* DiagArray876 */ 2455, 0)
-DIAG_ENTRY(anonymous_76 /* unsupported-abi */, 18621, /* DiagArray877 */ 2458, 0)
-DIAG_ENTRY(UnsupportedAbs /* unsupported-abs */, 18637, /* DiagArray878 */ 2460, 0)
-DIAG_ENTRY(anonymous_182 /* unsupported-availability-guard */, 18653, /* DiagArray879 */ 2463, 0)
-DIAG_ENTRY(UnsupportedCB /* unsupported-cb */, 18684, /* DiagArray880 */ 2465, 0)
-DIAG_ENTRY(anonymous_178 /* unsupported-dll-base-class-template */, 18699, /* DiagArray881 */ 2467, 0)
-DIAG_ENTRY(UnsupportedFPOpt /* unsupported-floating-point-opt */, 18735, /* DiagArray882 */ 2469, 0)
-DIAG_ENTRY(UnsupportedFriend /* unsupported-friend */, 18766, /* DiagArray883 */ 2472, 0)
-DIAG_ENTRY(UnsupportedGPOpt /* unsupported-gpopt */, 18785, /* DiagArray884 */ 2475, 0)
-DIAG_ENTRY(UnsupportedNan /* unsupported-nan */, 18803, /* DiagArray885 */ 2477, 0)
-DIAG_ENTRY(UnsupportedTargetOpt /* unsupported-target-opt */, 18819, /* DiagArray886 */ 2480, 0)
-DIAG_ENTRY(anonymous_188 /* unsupported-visibility */, 18842, /* DiagArray887 */ 2483, 0)
-DIAG_ENTRY(anonymous_195 /* unusable-partial-specialization */, 18865, /* DiagArray888 */ 2485, 0)
-DIAG_ENTRY(Unused /* unused */, 18897, 0, /* DiagSubGroup889 */ 659)
-DIAG_ENTRY(UnusedArgument /* unused-argument */, 18904, 0, 0)
-DIAG_ENTRY(UnusedButSetParameter /* unused-but-set-parameter */, 18920, /* DiagArray891 */ 2487, 0)
-DIAG_ENTRY(UnusedButSetVariable /* unused-but-set-variable */, 18945, /* DiagArray892 */ 2489, 0)
-DIAG_ENTRY(UnusedCommandLineArgument /* unused-command-line-argument */, 18969, /* DiagArray893 */ 2491, 0)
-DIAG_ENTRY(UnusedComparison /* unused-comparison */, 18998, /* DiagArray894 */ 2504, 0)
-DIAG_ENTRY(UnusedConstVariable /* unused-const-variable */, 19016, /* DiagArray895 */ 2506, 0)
-DIAG_ENTRY(UnusedExceptionParameter /* unused-exception-parameter */, 19038, /* DiagArray896 */ 2508, 0)
-DIAG_ENTRY(UnusedFunction /* unused-function */, 19065, /* DiagArray897 */ 2510, /* DiagSubGroup897 */ 670)
-DIAG_ENTRY(UnusedGetterReturnValue /* unused-getter-return-value */, 19081, /* DiagArray898 */ 2512, 0)
-DIAG_ENTRY(UnusedLabel /* unused-label */, 19108, /* DiagArray899 */ 2514, 0)
-DIAG_ENTRY(UnusedLambdaCapture /* unused-lambda-capture */, 19121, /* DiagArray900 */ 2516, 0)
-DIAG_ENTRY(UnusedLocalTypedef /* unused-local-typedef */, 19143, /* DiagArray901 */ 2518, 0)
-DIAG_ENTRY(anonymous_61 /* unused-local-typedefs */, 19164, 0, /* DiagSubGroup902 */ 672)
-DIAG_ENTRY(anonymous_105 /* unused-macros */, 19186, /* DiagArray903 */ 2520, 0)
-DIAG_ENTRY(UnusedMemberFunction /* unused-member-function */, 19200, /* DiagArray904 */ 2522, /* DiagSubGroup904 */ 674)
-DIAG_ENTRY(UnusedParameter /* unused-parameter */, 19223, /* DiagArray905 */ 2524, 0)
-DIAG_ENTRY(UnusedPrivateField /* unused-private-field */, 19240, /* DiagArray906 */ 2526, 0)
-DIAG_ENTRY(UnusedPropertyIvar /* unused-property-ivar */, 19261, /* DiagArray907 */ 2528, 0)
-DIAG_ENTRY(UnusedResult /* unused-result */, 19282, /* DiagArray908 */ 2530, 0)
-DIAG_ENTRY(UnusedTemplate /* unused-template */, 19296, /* DiagArray909 */ 2533, /* DiagSubGroup909 */ 676)
-DIAG_ENTRY(UnusedValue /* unused-value */, 19312, /* DiagArray910 */ 2535, /* DiagSubGroup910 */ 678)
-DIAG_ENTRY(UnusedVariable /* unused-variable */, 19325, /* DiagArray911 */ 2543, /* DiagSubGroup911 */ 682)
-DIAG_ENTRY(anonymous_243 /* unused-volatile-lvalue */, 19341, /* DiagArray912 */ 2545, 0)
-DIAG_ENTRY(UsedButMarkedUnused /* used-but-marked-unused */, 19364, /* DiagArray913 */ 2547, 0)
-DIAG_ENTRY(UserDefinedLiterals /* user-defined-literals */, 19387, /* DiagArray914 */ 2549, 0)
-DIAG_ENTRY(UserDefinedWarnings /* user-defined-warnings */, 19409, /* DiagArray915 */ 2551, 0)
-DIAG_ENTRY(Varargs /* varargs */, 19431, /* DiagArray916 */ 2553, 0)
-DIAG_ENTRY(VariadicMacros /* variadic-macros */, 19439, /* DiagArray917 */ 2557, 0)
-DIAG_ENTRY(anonymous_168 /* vec-elem-size */, 19455, /* DiagArray918 */ 2561, 0)
-DIAG_ENTRY(VectorConversion /* vector-conversion */, 19469, /* DiagArray919 */ 2563, 0)
-DIAG_ENTRY(anonymous_60 /* vector-conversions */, 19487, 0, /* DiagSubGroup920 */ 684)
-DIAG_ENTRY(VexingParse /* vexing-parse */, 19506, /* DiagArray921 */ 2565, 0)
-DIAG_ENTRY(Visibility /* visibility */, 19519, /* DiagArray922 */ 2569, 0)
-DIAG_ENTRY(VLA /* vla */, 19530, /* DiagArray923 */ 2572, /* DiagSubGroup923 */ 686)
-DIAG_ENTRY(VLAExtension /* vla-extension */, 19534, /* DiagArray924 */ 2574, 0)
-DIAG_ENTRY(VoidPointerToEnumCast /* void-pointer-to-enum-cast */, 19548, /* DiagArray925 */ 2576, 0)
-DIAG_ENTRY(VoidPointerToIntCast /* void-pointer-to-int-cast */, 19574, /* DiagArray926 */ 2578, /* DiagSubGroup926 */ 688)
-DIAG_ENTRY(anonymous_224 /* void-ptr-dereference */, 19599, /* DiagArray927 */ 2580, 0)
-DIAG_ENTRY(VolatileRegisterVar /* volatile-register-var */, 19620, 0, 0)
-DIAG_ENTRY(WebAssemblyExceptionSpec /* wasm-exception-spec */, 19642, /* DiagArray929 */ 2582, 0)
-DIAG_ENTRY(anonymous_161 /* weak-template-vtables */, 19662, /* DiagArray930 */ 2584, 0)
-DIAG_ENTRY(anonymous_160 /* weak-vtables */, 19684, /* DiagArray931 */ 2586, 0)
-DIAG_ENTRY(WritableStrings /* writable-strings */, 19697, /* DiagArray932 */ 2588, /* DiagSubGroup932 */ 690)
-DIAG_ENTRY(GCCWriteStrings /* write-strings */, 19714, 0, /* DiagSubGroup933 */ 692)
-DIAG_ENTRY(XorUsedAsPow /* xor-used-as-pow */, 19728, /* DiagArray934 */ 2590, 0)
-DIAG_ENTRY(anonymous_264 /* zero-as-null-pointer-constant */, 19744, /* DiagArray935 */ 2594, 0)
-DIAG_ENTRY(ZeroLengthArray /* zero-length-array */, 19774, /* DiagArray936 */ 2596, 0)
+DIAG_ENTRY(HLSLExtension /* hlsl-extensions */, 7505, /* DiagArray363 */ 989, 0)
+DIAG_ENTRY(anonymous_235 /* idiomatic-parentheses */, 7521, /* DiagArray364 */ 991, 0)
+DIAG_ENTRY(IgnoredAttributes /* ignored-attributes */, 7543, /* DiagArray365 */ 993, 0)
+DIAG_ENTRY(anonymous_183 /* ignored-availability-without-sdk-settings */, 7562, /* DiagArray366 */ 1075, 0)
+DIAG_ENTRY(IgnoredOptimizationArgument /* ignored-optimization-argument */, 7604, /* DiagArray367 */ 1077, 0)
+DIAG_ENTRY(IgnoredPragmaIntrinsic /* ignored-pragma-intrinsic */, 7634, /* DiagArray368 */ 1080, 0)
+DIAG_ENTRY(IgnoredPragmaOptimize /* ignored-pragma-optimize */, 7659, /* DiagArray369 */ 1082, 0)
+DIAG_ENTRY(IgnoredPragmas /* ignored-pragmas */, 7683, /* DiagArray370 */ 1084, /* DiagSubGroup370 */ 322)
+DIAG_ENTRY(IgnoredQualifiers /* ignored-qualifiers */, 7699, /* DiagArray371 */ 1130, /* DiagSubGroup371 */ 325)
+DIAG_ENTRY(IgnoredReferenceQualifiers /* ignored-reference-qualifiers */, 7718, /* DiagArray372 */ 1135, 0)
+DIAG_ENTRY(Implicit /* implicit */, 7747, 0, /* DiagSubGroup373 */ 327)
+DIAG_ENTRY(ImplicitAtomic /* implicit-atomic-properties */, 7756, /* DiagArray374 */ 1137, 0)
+DIAG_ENTRY(ImplicitConstIntFloatConversion /* implicit-const-int-float-conversion */, 7783, /* DiagArray375 */ 1140, 0)
+DIAG_ENTRY(ImplicitConversionFloatingPointToBool /* implicit-conversion-floating-point-to-bool */, 7819, /* DiagArray376 */ 1142, 0)
+DIAG_ENTRY(anonymous_250 /* implicit-exception-spec-mismatch */, 7862, /* DiagArray377 */ 1144, 0)
+DIAG_ENTRY(ImplicitFallthrough /* implicit-fallthrough */, 7895, /* DiagArray378 */ 1146, /* DiagSubGroup378 */ 330)
+DIAG_ENTRY(ImplicitFallthroughPerFunction /* implicit-fallthrough-per-function */, 7916, /* DiagArray379 */ 1148, 0)
+DIAG_ENTRY(ImplicitFixedPointConversion /* implicit-fixed-point-conversion */, 7950, /* DiagArray380 */ 1150, 0)
+DIAG_ENTRY(ImplicitFloatConversion /* implicit-float-conversion */, 7982, /* DiagArray381 */ 1152, /* DiagSubGroup381 */ 332)
+DIAG_ENTRY(ImplicitFunctionDeclare /* implicit-function-declaration */, 8008, /* DiagArray382 */ 1155, 0)
+DIAG_ENTRY(ImplicitInt /* implicit-int */, 8038, /* DiagArray383 */ 1161, 0)
+DIAG_ENTRY(ImplicitIntConversion /* implicit-int-conversion */, 8051, /* DiagArray384 */ 1165, /* DiagSubGroup384 */ 335)
+DIAG_ENTRY(ImplicitIntFloatConversion /* implicit-int-float-conversion */, 8075, /* DiagArray385 */ 1168, /* DiagSubGroup385 */ 337)
+DIAG_ENTRY(anonymous_156 /* implicit-retain-self */, 8105, /* DiagArray386 */ 1170, 0)
+DIAG_ENTRY(ImplicitlyUnsignedLiteral /* implicitly-unsigned-literal */, 8126, /* DiagArray387 */ 1172, 0)
+DIAG_ENTRY(anonymous_22 /* import */, 8154, 0, 0)
+DIAG_ENTRY(anonymous_109 /* import-preprocessor-directive-pedantic */, 8161, /* DiagArray389 */ 1174, 0)
+DIAG_ENTRY(anonymous_247 /* inaccessible-base */, 8200, /* DiagArray390 */ 1176, 0)
+DIAG_ENTRY(anonymous_99 /* include-next-absolute-path */, 8218, /* DiagArray391 */ 1178, 0)
+DIAG_ENTRY(anonymous_98 /* include-next-outside-header */, 8245, /* DiagArray392 */ 1180, 0)
+DIAG_ENTRY(IncompatibleExceptionSpec /* incompatible-exception-spec */, 8273, /* DiagArray393 */ 1182, 0)
+DIAG_ENTRY(IncompatibleFunctionPointerTypes /* incompatible-function-pointer-types */, 8301, /* DiagArray394 */ 1185, 0)
+DIAG_ENTRY(anonymous_139 /* incompatible-library-redeclaration */, 8337, /* DiagArray395 */ 1187, 0)
+DIAG_ENTRY(IncompatibleMSStruct /* incompatible-ms-struct */, 8372, /* DiagArray396 */ 1189, 0)
+DIAG_ENTRY(IncompatiblePointerTypes /* incompatible-pointer-types */, 8395, /* DiagArray397 */ 1192, /* DiagSubGroup397 */ 339)
+DIAG_ENTRY(IncompatiblePointerTypesDiscardsQualifiers /* incompatible-pointer-types-discards-qualifiers */, 8422, /* DiagArray398 */ 1194, 0)
+DIAG_ENTRY(anonymous_146 /* incompatible-property-type */, 8469, /* DiagArray399 */ 1198, 0)
+DIAG_ENTRY(anonymous_79 /* incompatible-sysroot */, 8496, /* DiagArray400 */ 1200, 0)
+DIAG_ENTRY(IncompleteFrameworkModuleDeclaration /* incomplete-framework-module-declaration */, 8517, /* DiagArray401 */ 1202, 0)
+DIAG_ENTRY(anonymous_148 /* incomplete-implementation */, 8557, /* DiagArray402 */ 1204, 0)
+DIAG_ENTRY(IncompleteModule /* incomplete-module */, 8583, 0, /* DiagSubGroup403 */ 342)
+DIAG_ENTRY(anonymous_138 /* incomplete-setjmp-declaration */, 8601, /* DiagArray404 */ 1206, 0)
+DIAG_ENTRY(IncompleteUmbrella /* incomplete-umbrella */, 8631, /* DiagArray405 */ 1208, 0)
+DIAG_ENTRY(MicrosoftInconsistentDllImport /* inconsistent-dllimport */, 8651, /* DiagArray406 */ 1212, 0)
+DIAG_ENTRY(CXX11WarnInconsistentOverrideDestructor /* inconsistent-missing-destructor-override */, 8674, /* DiagArray407 */ 1215, 0)
+DIAG_ENTRY(CXX11WarnInconsistentOverrideMethod /* inconsistent-missing-override */, 8715, /* DiagArray408 */ 1217, 0)
+DIAG_ENTRY(IncrementBool /* increment-bool */, 8745, /* DiagArray409 */ 1219, /* DiagSubGroup409 */ 345)
+DIAG_ENTRY(InfiniteRecursion /* infinite-recursion */, 8760, /* DiagArray410 */ 1221, 0)
+DIAG_ENTRY(anonymous_23 /* init-self */, 8779, 0, 0)
+DIAG_ENTRY(InitializerOverrides /* initializer-overrides */, 8789, /* DiagArray412 */ 1223, 0)
+DIAG_ENTRY(anonymous_163 /* injected-class-name */, 8811, /* DiagArray413 */ 1226, 0)
+DIAG_ENTRY(anonymous_24 /* inline */, 8831, 0, 0)
+DIAG_ENTRY(BackendInlineAsm /* inline-asm */, 8838, /* DiagArray415 */ 1228, 0)
+DIAG_ENTRY(InlineNamespaceReopenedNoninline /* inline-namespace-reopened-noninline */, 8849, /* DiagArray416 */ 1230, 0)
+DIAG_ENTRY(anonymous_248 /* inline-new-delete */, 8885, /* DiagArray417 */ 1232, 0)
+DIAG_ENTRY(anonymous_196 /* instantiation-after-specialization */, 8903, /* DiagArray418 */ 1234, 0)
+DIAG_ENTRY(IntConversion /* int-conversion */, 8938, /* DiagArray419 */ 1236, 0)
+DIAG_ENTRY(anonymous_59 /* int-conversions */, 8953, 0, /* DiagSubGroup420 */ 347)
+DIAG_ENTRY(IntInBoolContext /* int-in-bool-context */, 8969, /* DiagArray421 */ 1239, 0)
+DIAG_ENTRY(IntToPointerCast /* int-to-pointer-cast */, 8989, /* DiagArray422 */ 1242, /* DiagSubGroup422 */ 349)
+DIAG_ENTRY(IntToVoidPointerCast /* int-to-void-pointer-cast */, 9009, /* DiagArray423 */ 1244, 0)
+DIAG_ENTRY(anonymous_69 /* integer-overflow */, 9034, /* DiagArray424 */ 1246, 0)
+DIAG_ENTRY(anonymous_134 /* interrupt-service-routine */, 9051, /* DiagArray425 */ 1248, 0)
+DIAG_ENTRY(InvalidCommandLineArgument /* invalid-command-line-argument */, 9077, /* DiagArray426 */ 1250, /* DiagSubGroup426 */ 351)
+DIAG_ENTRY(anonymous_166 /* invalid-constexpr */, 9107, /* DiagArray427 */ 1259, 0)
+DIAG_ENTRY(ObjCInvalidIBOutletProperty /* invalid-iboutlet */, 9125, /* DiagArray428 */ 1261, 0)
+DIAG_ENTRY(anonymous_177 /* invalid-initializer-from-system-header */, 9142, /* DiagArray429 */ 1264, 0)
+DIAG_ENTRY(InvalidIOSDeploymentTarget /* invalid-ios-deployment-target */, 9181, /* DiagArray430 */ 1266, 0)
+DIAG_ENTRY(anonymous_189 /* invalid-no-builtin-names */, 9211, /* DiagArray431 */ 1268, 0)
+DIAG_ENTRY(InvalidNoreturn /* invalid-noreturn */, 9236, /* DiagArray432 */ 1270, 0)
+DIAG_ENTRY(InvalidOffsetof /* invalid-offsetof */, 9253, /* DiagArray433 */ 1273, 0)
+DIAG_ENTRY(InvalidOrNonExistentDirectory /* invalid-or-nonexistent-directory */, 9270, /* DiagArray434 */ 1276, 0)
+DIAG_ENTRY(anonymous_194 /* invalid-partial-specialization */, 9303, /* DiagArray435 */ 1279, 0)
+DIAG_ENTRY(anonymous_25 /* invalid-pch */, 9334, 0, 0)
+DIAG_ENTRY(InvalidPPToken /* invalid-pp-token */, 9346, /* DiagArray437 */ 1281, 0)
+DIAG_ENTRY(InvalidSourceEncoding /* invalid-source-encoding */, 9363, /* DiagArray438 */ 1284, 0)
+DIAG_ENTRY(anonymous_111 /* invalid-token-paste */, 9387, /* DiagArray439 */ 1287, 0)
+DIAG_ENTRY(anonymous_234 /* jump-seh-finally */, 9407, /* DiagArray440 */ 1289, 0)
+DIAG_ENTRY(KeywordCompat /* keyword-compat */, 9424, /* DiagArray441 */ 1291, 0)
+DIAG_ENTRY(KeywordAsMacro /* keyword-macro */, 9439, /* DiagArray442 */ 1293, 0)
+DIAG_ENTRY(KNRPromotedParameter /* knr-promoted-parameter */, 9453, /* DiagArray443 */ 1295, 0)
+DIAG_ENTRY(anonymous_92 /* language-extension-token */, 9476, /* DiagArray444 */ 1297, 0)
+DIAG_ENTRY(LargeByValueCopy /* large-by-value-copy */, 9501, /* DiagArray445 */ 1299, 0)
+DIAG_ENTRY(LibLTO /* liblto */, 9521, 0, 0)
+DIAG_ENTRY(LinkerWarnings /* linker-warnings */, 9528, /* DiagArray447 */ 1302, 0)
+DIAG_ENTRY(LiteralConversion /* literal-conversion */, 9544, /* DiagArray448 */ 1304, 0)
+DIAG_ENTRY(LiteralRange /* literal-range */, 9563, /* DiagArray449 */ 1307, 0)
+DIAG_ENTRY(LocalTypeTemplateArgs /* local-type-template-args */, 9577, /* DiagArray450 */ 1311, /* DiagSubGroup450 */ 353)
+DIAG_ENTRY(LogicalNotParentheses /* logical-not-parentheses */, 9602, /* DiagArray451 */ 1313, 0)
+DIAG_ENTRY(LogicalOpParentheses /* logical-op-parentheses */, 9626, /* DiagArray452 */ 1315, 0)
+DIAG_ENTRY(LongLong /* long-long */, 9649, /* DiagArray453 */ 1317, /* DiagSubGroup453 */ 355)
+DIAG_ENTRY(LoopAnalysis /* loop-analysis */, 9659, 0, /* DiagSubGroup454 */ 357)
+DIAG_ENTRY(MacroRedefined /* macro-redefined */, 9673, /* DiagArray455 */ 1319, 0)
+DIAG_ENTRY(Main /* main */, 9689, /* DiagArray456 */ 1321, 0)
+DIAG_ENTRY(MainReturnType /* main-return-type */, 9694, /* DiagArray457 */ 1329, 0)
+DIAG_ENTRY(MalformedWarningCheck /* malformed-warning-check */, 9711, /* DiagArray458 */ 1331, 0)
+DIAG_ENTRY(anonymous_209 /* many-braces-around-scalar-init */, 9735, /* DiagArray459 */ 1333, 0)
+DIAG_ENTRY(MaxTokens /* max-tokens */, 9766, /* DiagArray460 */ 1335, 0)
+DIAG_ENTRY(MaxUnsignedZero /* max-unsigned-zero */, 9777, /* DiagArray461 */ 1338, 0)
+DIAG_ENTRY(MemsetTransposedArgs /* memset-transposed-args */, 9795, /* DiagArray462 */ 1340, 0)
+DIAG_ENTRY(anonymous_141 /* memsize-comparison */, 9818, /* DiagArray463 */ 1342, 0)
+DIAG_ENTRY(MethodSignatures /* method-signatures */, 9837, /* DiagArray464 */ 1344, 0)
+DIAG_ENTRY(Microsoft /* microsoft */, 9855, 0, /* DiagSubGroup465 */ 360)
+DIAG_ENTRY(MicrosoftAbstract /* microsoft-abstract */, 9865, /* DiagArray466 */ 1347, 0)
+DIAG_ENTRY(MicrosoftAnonTag /* microsoft-anon-tag */, 9884, /* DiagArray467 */ 1349, 0)
+DIAG_ENTRY(MicrosoftCast /* microsoft-cast */, 9903, /* DiagArray468 */ 1352, 0)
+DIAG_ENTRY(MicrosoftCharize /* microsoft-charize */, 9918, /* DiagArray469 */ 1355, 0)
+DIAG_ENTRY(MicrosoftCommentPaste /* microsoft-comment-paste */, 9936, /* DiagArray470 */ 1357, 0)
+DIAG_ENTRY(MicrosoftConstInit /* microsoft-const-init */, 9960, /* DiagArray471 */ 1359, 0)
+DIAG_ENTRY(MicrosoftCppMacro /* microsoft-cpp-macro */, 9981, /* DiagArray472 */ 1361, 0)
+DIAG_ENTRY(MicrosoftDefaultArgRedefinition /* microsoft-default-arg-redefinition */, 10001, /* DiagArray473 */ 1363, 0)
+DIAG_ENTRY(MicrosoftDrectveSection /* microsoft-drectve-section */, 10036, /* DiagArray474 */ 1365, 0)
+DIAG_ENTRY(MicrosoftEndOfFile /* microsoft-end-of-file */, 10062, /* DiagArray475 */ 1367, 0)
+DIAG_ENTRY(MicrosoftEnumForwardReference /* microsoft-enum-forward-reference */, 10084, /* DiagArray476 */ 1369, 0)
+DIAG_ENTRY(MicrosoftEnumValue /* microsoft-enum-value */, 10117, /* DiagArray477 */ 1371, 0)
+DIAG_ENTRY(MicrosoftExceptionSpec /* microsoft-exception-spec */, 10138, /* DiagArray478 */ 1373, 0)
+DIAG_ENTRY(anonymous_120 /* microsoft-exists */, 10163, /* DiagArray479 */ 1379, 0)
+DIAG_ENTRY(MicrosoftExplicitConstructorCall /* microsoft-explicit-constructor-call */, 10180, /* DiagArray480 */ 1381, 0)
+DIAG_ENTRY(MicrosoftExtraQualification /* microsoft-extra-qualification */, 10216, /* DiagArray481 */ 1383, 0)
+DIAG_ENTRY(MicrosoftFixedEnum /* microsoft-fixed-enum */, 10246, /* DiagArray482 */ 1385, 0)
+DIAG_ENTRY(MicrosoftFlexibleArray /* microsoft-flexible-array */, 10267, /* DiagArray483 */ 1387, 0)
+DIAG_ENTRY(MicrosoftGoto /* microsoft-goto */, 10292, /* DiagArray484 */ 1390, 0)
+DIAG_ENTRY(MicrosoftInaccessibleBase /* microsoft-inaccessible-base */, 10307, /* DiagArray485 */ 1392, 0)
+DIAG_ENTRY(MicrosoftInclude /* microsoft-include */, 10335, /* DiagArray486 */ 1394, 0)
+DIAG_ENTRY(MicrosoftMutableReference /* microsoft-mutable-reference */, 10353, /* DiagArray487 */ 1396, 0)
+DIAG_ENTRY(MicrosoftPureDefinition /* microsoft-pure-definition */, 10381, /* DiagArray488 */ 1398, 0)
+DIAG_ENTRY(MicrosoftRedeclareStatic /* microsoft-redeclare-static */, 10407, /* DiagArray489 */ 1400, 0)
+DIAG_ENTRY(MicrosoftSealed /* microsoft-sealed */, 10434, /* DiagArray490 */ 1402, 0)
+DIAG_ENTRY(MicrosoftStaticAssert /* microsoft-static-assert */, 10451, /* DiagArray491 */ 1404, 0)
+DIAG_ENTRY(MicrosoftTemplate /* microsoft-template */, 10475, /* DiagArray492 */ 1406, /* DiagSubGroup492 */ 391)
+DIAG_ENTRY(MicrosoftTemplateShadow /* microsoft-template-shadow */, 10494, /* DiagArray493 */ 1417, 0)
+DIAG_ENTRY(MicrosoftUnionMemberReference /* microsoft-union-member-reference */, 10520, /* DiagArray494 */ 1419, 0)
+DIAG_ENTRY(MicrosoftUnqualifiedFriend /* microsoft-unqualified-friend */, 10553, /* DiagArray495 */ 1421, 0)
+DIAG_ENTRY(MicrosoftUsingDecl /* microsoft-using-decl */, 10582, /* DiagArray496 */ 1423, 0)
+DIAG_ENTRY(MicrosoftVoidPseudoDtor /* microsoft-void-pseudo-dtor */, 10603, /* DiagArray497 */ 1425, 0)
+DIAG_ENTRY(MisExpect /* misexpect */, 10630, /* DiagArray498 */ 1427, 0)
+DIAG_ENTRY(MisleadingIndentation /* misleading-indentation */, 10640, /* DiagArray499 */ 1429, 0)
+DIAG_ENTRY(anonymous_231 /* mismatched-new-delete */, 10663, /* DiagArray500 */ 1431, 0)
+DIAG_ENTRY(MismatchedParameterTypes /* mismatched-parameter-types */, 10685, /* DiagArray501 */ 1433, 0)
+DIAG_ENTRY(MismatchedReturnTypes /* mismatched-return-types */, 10712, /* DiagArray502 */ 1435, 0)
+DIAG_ENTRY(MismatchedTags /* mismatched-tags */, 10736, /* DiagArray503 */ 1437, 0)
+DIAG_ENTRY(MissingBraces /* missing-braces */, 10752, /* DiagArray504 */ 1440, 0)
+DIAG_ENTRY(anonymous_244 /* missing-constinit */, 10767, /* DiagArray505 */ 1442, 0)
+DIAG_ENTRY(MissingDeclarations /* missing-declarations */, 10785, /* DiagArray506 */ 1444, 0)
+DIAG_ENTRY(anonymous_162 /* missing-exception-spec */, 10806, /* DiagArray507 */ 1449, 0)
+DIAG_ENTRY(MissingFieldInitializers /* missing-field-initializers */, 10829, /* DiagArray508 */ 1451, 0)
+DIAG_ENTRY(anonymous_26 /* missing-format-attribute */, 10856, 0, 0)
+DIAG_ENTRY(anonymous_27 /* missing-include-dirs */, 10881, 0, 0)
+DIAG_ENTRY(MissingMethodReturnType /* missing-method-return-type */, 10902, /* DiagArray511 */ 1453, 0)
+DIAG_ENTRY(MissingNoEscape /* missing-noescape */, 10929, /* DiagArray512 */ 1455, 0)
+DIAG_ENTRY(MissingNoreturn /* missing-noreturn */, 10946, /* DiagArray513 */ 1457, 0)
+DIAG_ENTRY(anonymous_181 /* missing-prototype-for-cc */, 10963, /* DiagArray514 */ 1460, 0)
+DIAG_ENTRY(anonymous_198 /* missing-prototypes */, 10988, /* DiagArray515 */ 1462, 0)
+DIAG_ENTRY(anonymous_121 /* missing-selector-name */, 11007, /* DiagArray516 */ 1464, 0)
+DIAG_ENTRY(anonymous_78 /* missing-sysroot */, 11029, /* DiagArray517 */ 1466, 0)
+DIAG_ENTRY(anonymous_199 /* missing-variable-declarations */, 11045, /* DiagArray518 */ 1468, 0)
+DIAG_ENTRY(MisspelledAssumption /* misspelled-assumption */, 11075, /* DiagArray519 */ 1470, 0)
+DIAG_ENTRY(ModuleBuild /* module-build */, 11097, /* DiagArray520 */ 1472, 0)
+DIAG_ENTRY(ModuleConflict /* module-conflict */, 11110, /* DiagArray521 */ 1477, 0)
+DIAG_ENTRY(anonymous_88 /* module-file-config-mismatch */, 11126, /* DiagArray522 */ 1480, 0)
+DIAG_ENTRY(ModuleFileExtension /* module-file-extension */, 11154, /* DiagArray523 */ 1482, 0)
+DIAG_ENTRY(ModuleImport /* module-import */, 11176, /* DiagArray524 */ 1484, 0)
+DIAG_ENTRY(anonymous_260 /* module-import-in-extern-c */, 11190, /* DiagArray525 */ 1486, 0)
+DIAG_ENTRY(ModuleLock /* module-lock */, 11216, /* DiagArray526 */ 1488, 0)
+DIAG_ENTRY(anonymous_263 /* modules-ambiguous-internal-linkage */, 11228, /* DiagArray527 */ 1490, 0)
+DIAG_ENTRY(anonymous_261 /* modules-import-nested-redundant */, 11263, /* DiagArray528 */ 1492, 0)
+DIAG_ENTRY(Most /* most */, 11295, 0, /* DiagSubGroup529 */ 393)
+DIAG_ENTRY(Move /* move */, 11300, 0, /* DiagSubGroup530 */ 430)
+DIAG_ENTRY(anonymous_66 /* msvc-include */, 11305, 0, /* DiagSubGroup531 */ 435)
+DIAG_ENTRY(anonymous_82 /* msvc-not-found */, 11318, /* DiagArray532 */ 1494, 0)
+DIAG_ENTRY(MultiChar /* multichar */, 11333, /* DiagArray533 */ 1496, 0)
+DIAG_ENTRY(anonymous_249 /* multiple-move-vbase */, 11343, /* DiagArray534 */ 1498, 0)
+DIAG_ENTRY(anonymous_17 /* narrowing */, 11363, 0, /* DiagSubGroup535 */ 437)
+DIAG_ENTRY(anonymous_246 /* nested-anon-types */, 11373, /* DiagArray536 */ 1500, 0)
+DIAG_ENTRY(anonymous_28 /* nested-externs */, 11391, 0, 0)
+DIAG_ENTRY(OperatorNewReturnsNull /* new-returns-null */, 11406, /* DiagArray538 */ 1502, 0)
+DIAG_ENTRY(NewlineEOF /* newline-eof */, 11423, /* DiagArray539 */ 1504, 0)
+DIAG_ENTRY(NoDeref /* noderef */, 11435, /* DiagArray540 */ 1507, 0)
+DIAG_ENTRY(NoexceptType /* noexcept-type */, 11443, 0, /* DiagSubGroup541 */ 439)
+DIAG_ENTRY(anonymous_144 /* non-c-typedef-for-linkage */, 11457, /* DiagArray542 */ 1511, 0)
+DIAG_ENTRY(NonGCC /* non-gcc */, 11483, 0, /* DiagSubGroup543 */ 441)
+DIAG_ENTRY(NonLiteralNullConversion /* non-literal-null-conversion */, 11491, /* DiagArray544 */ 1513, 0)
+DIAG_ENTRY(NonModularIncludeInFrameworkModule /* non-modular-include-in-framework-module */, 11519, /* DiagArray545 */ 1515, 0)
+DIAG_ENTRY(NonModularIncludeInModule /* non-modular-include-in-module */, 11559, /* DiagArray546 */ 1517, /* DiagSubGroup546 */ 445)
+DIAG_ENTRY(NonPODVarargs /* non-pod-varargs */, 11589, /* DiagArray547 */ 1519, 0)
+DIAG_ENTRY(anonymous_172 /* non-power-of-two-alignment */, 11605, /* DiagArray548 */ 1524, 0)
+DIAG_ENTRY(NonVirtualDtor /* non-virtual-dtor */, 11632, /* DiagArray549 */ 1526, 0)
+DIAG_ENTRY(NonNull /* nonnull */, 11649, /* DiagArray550 */ 1528, 0)
+DIAG_ENTRY(anonymous_30 /* nonportable-cfstrings */, 11657, 0, 0)
+DIAG_ENTRY(anonymous_100 /* nonportable-include-path */, 11679, /* DiagArray552 */ 1531, 0)
+DIAG_ENTRY(anonymous_101 /* nonportable-system-include-path */, 11704, /* DiagArray553 */ 1533, 0)
+DIAG_ENTRY(anonymous_255 /* nonportable-vector-initialization */, 11736, /* DiagArray554 */ 1535, 0)
+DIAG_ENTRY(NonTrivialMemaccess /* nontrivial-memaccess */, 11770, /* DiagArray555 */ 1537, 0)
+DIAG_ENTRY(NSConsumedMismatch /* nsconsumed-mismatch */, 11791, /* DiagArray556 */ 1539, 0)
+DIAG_ENTRY(NSReturnsMismatch /* nsreturns-mismatch */, 11811, /* DiagArray557 */ 1541, 0)
+DIAG_ENTRY(NullArithmetic /* null-arithmetic */, 11830, /* DiagArray558 */ 1543, 0)
+DIAG_ENTRY(NullCharacter /* null-character */, 11846, /* DiagArray559 */ 1546, 0)
+DIAG_ENTRY(NullConversion /* null-conversion */, 11861, /* DiagArray560 */ 1549, 0)
+DIAG_ENTRY(NullDereference /* null-dereference */, 11877, /* DiagArray561 */ 1551, 0)
+DIAG_ENTRY(NullPointerArithmetic /* null-pointer-arithmetic */, 11894, /* DiagArray562 */ 1554, /* DiagSubGroup562 */ 447)
+DIAG_ENTRY(NullPointerSubtraction /* null-pointer-subtraction */, 11918, /* DiagArray563 */ 1556, 0)
+DIAG_ENTRY(Nullability /* nullability */, 11943, /* DiagArray564 */ 1558, 0)
+DIAG_ENTRY(NullabilityCompleteness /* nullability-completeness */, 11955, /* DiagArray565 */ 1564, /* DiagSubGroup565 */ 449)
+DIAG_ENTRY(NullabilityCompletenessOnArrays /* nullability-completeness-on-arrays */, 11980, /* DiagArray566 */ 1566, 0)
+DIAG_ENTRY(NullabilityDeclSpec /* nullability-declspec */, 12015, /* DiagArray567 */ 1568, 0)
+DIAG_ENTRY(anonymous_116 /* nullability-extension */, 12036, /* DiagArray568 */ 1570, 0)
+DIAG_ENTRY(NullabilityInferredOnNestedType /* nullability-inferred-on-nested-type */, 12058, /* DiagArray569 */ 1572, 0)
+DIAG_ENTRY(NullableToNonNullConversion /* nullable-to-nonnull-conversion */, 12094, /* DiagArray570 */ 1574, 0)
+DIAG_ENTRY(anonymous_153 /* objc-autosynthesis-property-ivar-name-match */, 12125, /* DiagArray571 */ 1576, 0)
+DIAG_ENTRY(ObjCBoolConstantConversion /* objc-bool-constant-conversion */, 12169, /* DiagArray572 */ 1578, 0)
+DIAG_ENTRY(ObjCBoxing /* objc-boxing */, 12199, /* DiagArray573 */ 1580, 0)
+DIAG_ENTRY(anonymous_228 /* objc-circular-container */, 12211, /* DiagArray574 */ 1582, 0)
+DIAG_ENTRY(ObjCCocoaAPI /* objc-cocoa-api */, 12235, 0, /* DiagSubGroup575 */ 451)
+DIAG_ENTRY(ObjCDesignatedInit /* objc-designated-initializers */, 12250, /* DiagArray576 */ 1584, 0)
+DIAG_ENTRY(anonymous_169 /* objc-dictionary-duplicate-keys */, 12279, /* DiagArray577 */ 1591, 0)
+DIAG_ENTRY(ObjCFlexibleArray /* objc-flexible-array */, 12310, /* DiagArray578 */ 1593, 0)
+DIAG_ENTRY(anonymous_205 /* objc-forward-class-redefinition */, 12330, /* DiagArray579 */ 1596, 0)
+DIAG_ENTRY(anonymous_206 /* objc-interface-ivars */, 12362, /* DiagArray580 */ 1598, 0)
+DIAG_ENTRY(ObjCLiteralComparison /* objc-literal-compare */, 12383, /* DiagArray581 */ 1600, /* DiagSubGroup581 */ 453)
+DIAG_ENTRY(ObjCLiteralConversion /* objc-literal-conversion */, 12404, /* DiagArray582 */ 1602, 0)
+DIAG_ENTRY(anonymous_108 /* objc-macro-redefinition */, 12428, /* DiagArray583 */ 1605, 0)
+DIAG_ENTRY(anonymous_158 /* objc-messaging-id */, 12452, /* DiagArray584 */ 1607, 0)
+DIAG_ENTRY(MethodAccess /* objc-method-access */, 12470, /* DiagArray585 */ 1609, 0)
+DIAG_ENTRY(anonymous_154 /* objc-missing-property-synthesis */, 12489, /* DiagArray586 */ 1616, 0)
+DIAG_ENTRY(ObjCMissingSuperCalls /* objc-missing-super-calls */, 12521, /* DiagArray587 */ 1618, 0)
+DIAG_ENTRY(ObjCMultipleMethodNames /* objc-multiple-method-names */, 12546, /* DiagArray588 */ 1620, 0)
+DIAG_ENTRY(ObjCRetainBlockProperty /* objc-noncopy-retain-block-property */, 12573, /* DiagArray589 */ 1622, 0)
+DIAG_ENTRY(ObjCNonUnifiedException /* objc-nonunified-exceptions */, 12608, /* DiagArray590 */ 1624, 0)
+DIAG_ENTRY(ObjCPropertyAssignOnObjectType /* objc-property-assign-on-object-type */, 12635, /* DiagArray591 */ 1626, 0)
+DIAG_ENTRY(ObjCPropertyImpl /* objc-property-implementation */, 12671, /* DiagArray592 */ 1628, 0)
+DIAG_ENTRY(anonymous_149 /* objc-property-implicit-mismatch */, 12700, /* DiagArray593 */ 1633, 0)
+DIAG_ENTRY(anonymous_151 /* objc-property-matches-cocoa-ownership-rule */, 12732, /* DiagArray594 */ 1635, 0)
+DIAG_ENTRY(ObjCPropertyNoAttribute /* objc-property-no-attribute */, 12775, /* DiagArray595 */ 1637, 0)
+DIAG_ENTRY(ObjCNoPropertyAutoSynthesis /* objc-property-synthesis */, 12802, /* DiagArray596 */ 1640, 0)
+DIAG_ENTRY(ObjCProtocolMethodImpl /* objc-protocol-method-implementation */, 12826, /* DiagArray597 */ 1644, 0)
+DIAG_ENTRY(anonymous_152 /* objc-protocol-property-synthesis */, 12862, /* DiagArray598 */ 1646, 0)
+DIAG_ENTRY(ObjCProtocolQualifiers /* objc-protocol-qualifiers */, 12895, /* DiagArray599 */ 1648, 0)
+DIAG_ENTRY(ObjCReadonlyPropertyHasSetter /* objc-readonly-with-setter-property */, 12920, /* DiagArray600 */ 1650, 0)
+DIAG_ENTRY(ObjCRedundantAPIUse /* objc-redundant-api-use */, 12955, 0, /* DiagSubGroup601 */ 455)
+DIAG_ENTRY(ObjCRedundantLiteralUse /* objc-redundant-literal-use */, 12978, /* DiagArray602 */ 1652, 0)
+DIAG_ENTRY(ObjCRootClass /* objc-root-class */, 13005, /* DiagArray603 */ 1654, 0)
+DIAG_ENTRY(ObjCSignedCharBool /* objc-signed-char-bool */, 13021, 0, /* DiagSubGroup604 */ 457)
+DIAG_ENTRY(ObjCSignedCharBoolImplicitFloatConversion /* objc-signed-char-bool-implicit-float-conversion */, 13043, /* DiagArray605 */ 1656, 0)
+DIAG_ENTRY(ObjCSignedCharBoolImplicitIntConversion /* objc-signed-char-bool-implicit-int-conversion */, 13091, /* DiagArray606 */ 1658, 0)
+DIAG_ENTRY(ObjCStringComparison /* objc-string-compare */, 13137, /* DiagArray607 */ 1660, 0)
+DIAG_ENTRY(ObjCStringConcatenation /* objc-string-concatenation */, 13157, /* DiagArray608 */ 1662, 0)
+DIAG_ENTRY(anonymous_229 /* objc-unsafe-perform-selector */, 13183, /* DiagArray609 */ 1664, 0)
+DIAG_ENTRY(ODR /* odr */, 13212, /* DiagArray610 */ 1666, 0)
+DIAG_ENTRY(OldStyleCast /* old-style-cast */, 13216, /* DiagArray611 */ 1685, 0)
+DIAG_ENTRY(anonymous_32 /* old-style-definition */, 13231, 0, 0)
+DIAG_ENTRY(OpenCLUnsupportedRGBA /* opencl-unsupported-rgba */, 13252, /* DiagArray613 */ 1687, 0)
+DIAG_ENTRY(OpenMP /* openmp */, 13276, 0, /* DiagSubGroup614 */ 462)
+DIAG_ENTRY(OpenMP51Ext /* openmp-51-extensions */, 13283, /* DiagArray615 */ 1689, 0)
+DIAG_ENTRY(OpenMPClauses /* openmp-clauses */, 13304, /* DiagArray616 */ 1691, 0)
+DIAG_ENTRY(OpenMPLoopForm /* openmp-loop-form */, 13319, /* DiagArray617 */ 1710, 0)
+DIAG_ENTRY(OpenMPMapping /* openmp-mapping */, 13336, /* DiagArray618 */ 1713, 0)
+DIAG_ENTRY(OpenMPTarget /* openmp-target */, 13351, /* DiagArray619 */ 1715, /* DiagSubGroup619 */ 469)
+DIAG_ENTRY(OptionIgnored /* option-ignored */, 13365, /* DiagArray620 */ 1719, 0)
+DIAG_ENTRY(OrderedCompareFunctionPointers /* ordered-compare-function-pointers */, 13380, /* DiagArray621 */ 1732, 0)
+DIAG_ENTRY(OutOfLineDeclaration /* out-of-line-declaration */, 13414, /* DiagArray622 */ 1735, 0)
+DIAG_ENTRY(anonymous_136 /* out-of-scope-function */, 13438, /* DiagArray623 */ 1737, 0)
+DIAG_ENTRY(OveralignedType /* over-aligned */, 13460, /* DiagArray624 */ 1739, 0)
+DIAG_ENTRY(anonymous_33 /* overflow */, 13473, 0, 0)
+DIAG_ENTRY(OverlengthStrings /* overlength-strings */, 13482, /* DiagArray626 */ 1741, 0)
+DIAG_ENTRY(OverloadedShiftOpParentheses /* overloaded-shift-op-parentheses */, 13501, /* DiagArray627 */ 1743, 0)
+DIAG_ENTRY(OverloadedVirtual /* overloaded-virtual */, 13533, /* DiagArray628 */ 1745, 0)
+DIAG_ENTRY(anonymous_29 /* override-init */, 13552, 0, /* DiagSubGroup629 */ 471)
+DIAG_ENTRY(anonymous_85 /* override-module */, 13566, /* DiagArray630 */ 1747, 0)
+DIAG_ENTRY(OverridingMethodMismatch /* overriding-method-mismatch */, 13582, /* DiagArray631 */ 1749, 0)
+DIAG_ENTRY(anonymous_77 /* overriding-t-option */, 13609, /* DiagArray632 */ 1757, 0)
+DIAG_ENTRY(Packed /* packed */, 13629, /* DiagArray633 */ 1759, 0)
+DIAG_ENTRY(Padded /* padded */, 13636, /* DiagArray634 */ 1761, 0)
+DIAG_ENTRY(Parentheses /* parentheses */, 13643, /* DiagArray635 */ 1765, /* DiagSubGroup635 */ 473)
+DIAG_ENTRY(ParenthesesOnEquality /* parentheses-equality */, 13655, /* DiagArray636 */ 1769, 0)
+DIAG_ENTRY(anonymous_5 /* partial-availability */, 13676, 0, /* DiagSubGroup637 */ 482)
+DIAG_ENTRY(BackendOptimizationRemark /* pass */, 13697, /* DiagArray638 */ 1771, 0)
+DIAG_ENTRY(BackendOptimizationRemarkAnalysis /* pass-analysis */, 13702, /* DiagArray639 */ 1773, 0)
+DIAG_ENTRY(BackendOptimizationFailure /* pass-failed */, 13716, /* DiagArray640 */ 1777, 0)
+DIAG_ENTRY(BackendOptimizationRemarkMissed /* pass-missed */, 13728, /* DiagArray641 */ 1779, 0)
+DIAG_ENTRY(anonymous_266 /* pch-date-time */, 13740, /* DiagArray642 */ 1781, 0)
+DIAG_ENTRY(Pedantic /* pedantic */, 13754, /* DiagArray643 */ 1783, /* DiagSubGroup643 */ 484)
+DIAG_ENTRY(OpenCLCoreFeaturesDiagGroup /* pedantic-core-features */, 13763, /* DiagArray644 */ 1856, 0)
+DIAG_ENTRY(PedanticMacros /* pedantic-macros */, 13786, 0, /* DiagSubGroup645 */ 542)
+DIAG_ENTRY(PessimizingMove /* pessimizing-move */, 13802, /* DiagArray646 */ 1859, 0)
+DIAG_ENTRY(PointerArith /* pointer-arith */, 13819, /* DiagArray647 */ 1862, /* DiagSubGroup647 */ 548)
+DIAG_ENTRY(PointerBoolConversion /* pointer-bool-conversion */, 13833, /* DiagArray648 */ 1866, 0)
+DIAG_ENTRY(anonymous_184 /* pointer-compare */, 13857, /* DiagArray649 */ 1869, 0)
+DIAG_ENTRY(anonymous_227 /* pointer-integer-compare */, 13873, /* DiagArray650 */ 1871, 0)
+DIAG_ENTRY(anonymous_236 /* pointer-sign */, 13897, /* DiagArray651 */ 1873, 0)
+DIAG_ENTRY(PointerToEnumCast /* pointer-to-enum-cast */, 13910, /* DiagArray652 */ 1875, /* DiagSubGroup652 */ 550)
+DIAG_ENTRY(PointerToIntCast /* pointer-to-int-cast */, 13931, /* DiagArray653 */ 1877, /* DiagSubGroup653 */ 552)
+DIAG_ENTRY(anonymous_241 /* pointer-type-mismatch */, 13951, /* DiagArray654 */ 1879, 0)
+DIAG_ENTRY(anonymous_75 /* poison-system-directories */, 13973, /* DiagArray655 */ 1881, 0)
+DIAG_ENTRY(ObjCPotentiallyDirectSelector /* potentially-direct-selector */, 13999, /* DiagArray656 */ 1883, 0)
+DIAG_ENTRY(PotentiallyEvaluatedExpression /* potentially-evaluated-expression */, 14027, /* DiagArray657 */ 1885, 0)
+DIAG_ENTRY(PragmaClangAttribute /* pragma-clang-attribute */, 14060, /* DiagArray658 */ 1887, 0)
+DIAG_ENTRY(anonymous_102 /* pragma-once-outside-header */, 14083, /* DiagArray659 */ 1889, 0)
+DIAG_ENTRY(PragmaPack /* pragma-pack */, 14110, /* DiagArray660 */ 1891, /* DiagSubGroup660 */ 555)
+DIAG_ENTRY(PragmaPackSuspiciousInclude /* pragma-pack-suspicious-include */, 14122, /* DiagArray661 */ 1894, 0)
+DIAG_ENTRY(anonymous_103 /* pragma-system-header-outside-header */, 14153, /* DiagArray662 */ 1896, 0)
+DIAG_ENTRY(Pragmas /* pragmas */, 14189, /* DiagArray663 */ 1898, /* DiagSubGroup663 */ 557)
+DIAG_ENTRY(CXXPre14Compat /* pre-c++14-compat */, 14197, /* DiagArray664 */ 1901, 0)
+DIAG_ENTRY(CXXPre14CompatPedantic /* pre-c++14-compat-pedantic */, 14214, 0, /* DiagSubGroup665 */ 562)
+DIAG_ENTRY(CXXPre17Compat /* pre-c++17-compat */, 14240, /* DiagArray666 */ 1913, 0)
+DIAG_ENTRY(CXXPre17CompatPedantic /* pre-c++17-compat-pedantic */, 14257, /* DiagArray667 */ 1931, /* DiagSubGroup667 */ 565)
+DIAG_ENTRY(CXXPre20Compat /* pre-c++20-compat */, 14283, /* DiagArray668 */ 1934, 0)
+DIAG_ENTRY(CXXPre20CompatPedantic /* pre-c++20-compat-pedantic */, 14300, /* DiagArray669 */ 1961, /* DiagSubGroup669 */ 567)
+DIAG_ENTRY(CXXPre2bCompat /* pre-c++2b-compat */, 14326, /* DiagArray670 */ 1964, 0)
+DIAG_ENTRY(CXXPre2bCompatPedantic /* pre-c++2b-compat-pedantic */, 14343, 0, /* DiagSubGroup671 */ 569)
+DIAG_ENTRY(CPre2xCompat /* pre-c2x-compat */, 14369, /* DiagArray672 */ 1973, 0)
+DIAG_ENTRY(CPre2xCompatPedantic /* pre-c2x-compat-pedantic */, 14384, 0, /* DiagSubGroup673 */ 571)
+DIAG_ENTRY(OpenMPPre51Compat /* pre-openmp-51-compat */, 14408, /* DiagArray674 */ 1978, 0)
+DIAG_ENTRY(anonymous_133 /* predefined-identifier-outside-function */, 14429, /* DiagArray675 */ 1980, 0)
+DIAG_ENTRY(PrivateExtern /* private-extern */, 14468, /* DiagArray676 */ 1982, 0)
+DIAG_ENTRY(anonymous_113 /* private-header */, 14483, /* DiagArray677 */ 1984, 0)
+DIAG_ENTRY(PrivateModule /* private-module */, 14498, /* DiagArray678 */ 1986, 0)
+DIAG_ENTRY(ProfileInstrMissing /* profile-instr-missing */, 14513, /* DiagArray679 */ 1991, 0)
+DIAG_ENTRY(ProfileInstrOutOfDate /* profile-instr-out-of-date */, 14535, /* DiagArray680 */ 1993, 0)
+DIAG_ENTRY(ProfileInstrUnprofiled /* profile-instr-unprofiled */, 14561, /* DiagArray681 */ 1995, 0)
+DIAG_ENTRY(PropertyAccessDotSyntax /* property-access-dot-syntax */, 14586, /* DiagArray682 */ 1997, 0)
+DIAG_ENTRY(PropertyAttr /* property-attribute-mismatch */, 14613, /* DiagArray683 */ 1999, 0)
+DIAG_ENTRY(Protocol /* protocol */, 14641, /* DiagArray684 */ 2004, 0)
+DIAG_ENTRY(anonymous_147 /* protocol-property-synthesis-ambiguity */, 14650, /* DiagArray685 */ 2006, 0)
+DIAG_ENTRY(anonymous_89 /* psabi */, 14688, /* DiagArray686 */ 2008, 0)
+DIAG_ENTRY(anonymous_211 /* qualified-void-return-type */, 14694, /* DiagArray687 */ 2010, 0)
+DIAG_ENTRY(FrameworkHdrQuotedInclude /* quoted-include-in-framework-header */, 14721, /* DiagArray688 */ 2012, 0)
+DIAG_ENTRY(RangeLoopAnalysis /* range-loop-analysis */, 14756, 0, /* DiagSubGroup689 */ 573)
+DIAG_ENTRY(RangeLoopBindReference /* range-loop-bind-reference */, 14776, /* DiagArray690 */ 2014, 0)
+DIAG_ENTRY(RangeLoopConstruct /* range-loop-construct */, 14802, /* DiagArray691 */ 2016, 0)
+DIAG_ENTRY(anonymous_157 /* readonly-iboutlet-property */, 14823, /* DiagArray692 */ 2019, 0)
+DIAG_ENTRY(ObjCReceiver /* receiver-expr */, 14850, /* DiagArray693 */ 2021, 0)
+DIAG_ENTRY(ForwardClassReceiver /* receiver-forward-class */, 14864, /* DiagArray694 */ 2023, 0)
+DIAG_ENTRY(RedeclaredClassMember /* redeclared-class-member */, 14887, /* DiagArray695 */ 2026, 0)
+DIAG_ENTRY(anonymous_159 /* redundant-consteval-if */, 14911, /* DiagArray696 */ 2028, 0)
+DIAG_ENTRY(anonymous_34 /* redundant-decls */, 14934, 0, 0)
+DIAG_ENTRY(RedundantMove /* redundant-move */, 14950, /* DiagArray698 */ 2030, 0)
+DIAG_ENTRY(anonymous_135 /* redundant-parens */, 14965, /* DiagArray699 */ 2032, 0)
+DIAG_ENTRY(Register /* register */, 14982, /* DiagArray700 */ 2034, /* DiagSubGroup700 */ 576)
+DIAG_ENTRY(ReinterpretBaseClass /* reinterpret-base-class */, 14991, /* DiagArray701 */ 2036, 0)
+DIAG_ENTRY(RemarkBackendPlugin /* remark-backend-plugin */, 15014, /* DiagArray702 */ 2038, 0)
+DIAG_ENTRY(Reorder /* reorder */, 15036, 0, /* DiagSubGroup703 */ 578)
+DIAG_ENTRY(ReorderCtor /* reorder-ctor */, 15044, /* DiagArray704 */ 2040, 0)
+DIAG_ENTRY(ReorderInitList /* reorder-init-list */, 15057, /* DiagArray705 */ 2043, 0)
+DIAG_ENTRY(anonymous_190 /* requires-super-attribute */, 15075, /* DiagArray706 */ 2045, 0)
+DIAG_ENTRY(ReservedIdAsMacroAlias /* reserved-id-macro */, 15100, 0, /* DiagSubGroup707 */ 581)
+DIAG_ENTRY(ReservedIdentifier /* reserved-identifier */, 15118, /* DiagArray708 */ 2047, /* DiagSubGroup708 */ 583)
+DIAG_ENTRY(ReservedIdAsMacro /* reserved-macro-identifier */, 15138, /* DiagArray709 */ 2049, 0)
+DIAG_ENTRY(ReservedUserDefinedLiteral /* reserved-user-defined-literal */, 15164, /* DiagArray710 */ 2051, /* DiagSubGroup710 */ 585)
+DIAG_ENTRY(RestrictExpansionMacro /* restrict-expansion */, 15194, /* DiagArray711 */ 2054, 0)
+DIAG_ENTRY(anonymous_204 /* retained-language-linkage */, 15213, /* DiagArray712 */ 2056, 0)
+DIAG_ENTRY(ReturnStackAddress /* return-stack-address */, 15239, /* DiagArray713 */ 2058, 0)
+DIAG_ENTRY(ReturnStdMove /* return-std-move */, 15260, 0, 0)
+DIAG_ENTRY(ReturnType /* return-type */, 15276, /* DiagArray715 */ 2062, /* DiagSubGroup715 */ 587)
+DIAG_ENTRY(ReturnTypeCLinkage /* return-type-c-linkage */, 15288, /* DiagArray716 */ 2072, 0)
+DIAG_ENTRY(anonymous_192 /* rewrite-not-bool */, 15310, /* DiagArray717 */ 2075, 0)
+DIAG_ENTRY(RoundTripCC1Args /* round-trip-cc1-args */, 15327, /* DiagArray718 */ 2077, 0)
+DIAG_ENTRY(RTTI /* rtti */, 15347, /* DiagArray719 */ 2079, 0)
+DIAG_ENTRY(SanitizeAddressRemarks /* sanitize-address */, 15352, /* DiagArray720 */ 2082, 0)
+DIAG_ENTRY(UsedSearchPath /* search-path-usage */, 15369, /* DiagArray721 */ 2085, 0)
+DIAG_ENTRY(Section /* section */, 15387, /* DiagArray722 */ 2087, 0)
+DIAG_ENTRY(Selector /* selector */, 15395, /* DiagArray723 */ 2091, /* DiagSubGroup723 */ 589)
+DIAG_ENTRY(SelectorTypeMismatch /* selector-type-mismatch */, 15404, /* DiagArray724 */ 2093, 0)
+DIAG_ENTRY(SelfAssignment /* self-assign */, 15427, /* DiagArray725 */ 2095, /* DiagSubGroup725 */ 591)
+DIAG_ENTRY(SelfAssignmentField /* self-assign-field */, 15439, /* DiagArray726 */ 2097, 0)
+DIAG_ENTRY(SelfAssignmentOverloaded /* self-assign-overloaded */, 15457, /* DiagArray727 */ 2099, 0)
+DIAG_ENTRY(SelfMove /* self-move */, 15480, /* DiagArray728 */ 2101, 0)
+DIAG_ENTRY(SemiBeforeMethodBody /* semicolon-before-method-body */, 15490, /* DiagArray729 */ 2103, 0)
+DIAG_ENTRY(Sentinel /* sentinel */, 15519, /* DiagArray730 */ 2105, 0)
+DIAG_ENTRY(anonymous_38 /* sequence-point */, 15528, 0, /* DiagSubGroup731 */ 594)
+DIAG_ENTRY(SerializedDiagnostics /* serialized-diagnostics */, 15543, /* DiagArray732 */ 2108, 0)
+DIAG_ENTRY(Shadow /* shadow */, 15566, /* DiagArray733 */ 2112, /* DiagSubGroup733 */ 596)
+DIAG_ENTRY(ShadowAll /* shadow-all */, 15573, 0, /* DiagSubGroup734 */ 599)
+DIAG_ENTRY(ShadowField /* shadow-field */, 15584, /* DiagArray735 */ 2114, 0)
+DIAG_ENTRY(ShadowFieldInConstructor /* shadow-field-in-constructor */, 15597, /* DiagArray736 */ 2116, /* DiagSubGroup736 */ 604)
+DIAG_ENTRY(ShadowFieldInConstructorModified /* shadow-field-in-constructor-modified */, 15625, /* DiagArray737 */ 2118, 0)
+DIAG_ENTRY(ShadowIvar /* shadow-ivar */, 15662, /* DiagArray738 */ 2120, 0)
+DIAG_ENTRY(ShadowUncapturedLocal /* shadow-uncaptured-local */, 15674, /* DiagArray739 */ 2122, 0)
+DIAG_ENTRY(anonymous_216 /* shift-count-negative */, 15698, /* DiagArray740 */ 2124, 0)
+DIAG_ENTRY(anonymous_217 /* shift-count-overflow */, 15719, /* DiagArray741 */ 2126, 0)
+DIAG_ENTRY(anonymous_215 /* shift-negative-value */, 15740, /* DiagArray742 */ 2128, 0)
+DIAG_ENTRY(ShiftOpParentheses /* shift-op-parentheses */, 15761, /* DiagArray743 */ 2130, 0)
+DIAG_ENTRY(anonymous_218 /* shift-overflow */, 15782, /* DiagArray744 */ 2132, 0)
+DIAG_ENTRY(anonymous_219 /* shift-sign-overflow */, 15797, /* DiagArray745 */ 2134, 0)
+DIAG_ENTRY(Shorten64To32 /* shorten-64-to-32 */, 15817, /* DiagArray746 */ 2136, 0)
+DIAG_ENTRY(SignCompare /* sign-compare */, 15834, /* DiagArray747 */ 2138, 0)
+DIAG_ENTRY(SignConversion /* sign-conversion */, 15847, /* DiagArray748 */ 2140, 0)
+DIAG_ENTRY(anonymous_35 /* sign-promo */, 15863, 0, 0)
+DIAG_ENTRY(SignedEnumBitfield /* signed-enum-bitfield */, 15874, /* DiagArray750 */ 2144, 0)
+DIAG_ENTRY(anonymous_257 /* signed-unsigned-wchar */, 15895, /* DiagArray751 */ 2146, 0)
+DIAG_ENTRY(SizeofArrayArgument /* sizeof-array-argument */, 15917, /* DiagArray752 */ 2148, 0)
+DIAG_ENTRY(SizeofArrayDecay /* sizeof-array-decay */, 15939, /* DiagArray753 */ 2150, 0)
+DIAG_ENTRY(anonymous_186 /* sizeof-array-div */, 15958, /* DiagArray754 */ 2152, 0)
+DIAG_ENTRY(anonymous_185 /* sizeof-pointer-div */, 15975, /* DiagArray755 */ 2154, 0)
+DIAG_ENTRY(SizeofPointerMemaccess /* sizeof-pointer-memaccess */, 15994, /* DiagArray756 */ 2156, 0)
+DIAG_ENTRY(anonymous_81 /* slash-u-filename */, 16019, /* DiagArray757 */ 2159, 0)
+DIAG_ENTRY(anonymous_74 /* slh-asm-goto */, 16036, /* DiagArray758 */ 2161, 0)
+DIAG_ENTRY(UninitializedSometimes /* sometimes-uninitialized */, 16049, /* DiagArray759 */ 2163, 0)
+DIAG_ENTRY(BackendSourceMgr /* source-mgr */, 16073, /* DiagArray760 */ 2165, 0)
+DIAG_ENTRY(SourceUsesOpenMP /* source-uses-openmp */, 16084, /* DiagArray761 */ 2167, 0)
+DIAG_ENTRY(SpirCompat /* spir-compat */, 16103, /* DiagArray762 */ 2175, 0)
+DIAG_ENTRY(anonymous_68 /* spirv-compat */, 16115, 0, /* DiagSubGroup763 */ 606)
+DIAG_ENTRY(anonymous_72 /* stack-exhausted */, 16128, /* DiagArray764 */ 2177, 0)
+DIAG_ENTRY(anonymous_73 /* stack-protector */, 16144, /* DiagArray765 */ 2179, 0)
+DIAG_ENTRY(StaticFloatInit /* static-float-init */, 16160, /* DiagArray766 */ 2181, /* DiagSubGroup766 */ 608)
+DIAG_ENTRY(StaticInInline /* static-in-inline */, 16178, /* DiagArray767 */ 2183, 0)
+DIAG_ENTRY(anonymous_128 /* static-inline-explicit-instantiation */, 16195, /* DiagArray768 */ 2186, 0)
+DIAG_ENTRY(StaticLocalInInline /* static-local-in-inline */, 16232, /* DiagArray769 */ 2188, 0)
+DIAG_ENTRY(UninitializedStaticSelfInit /* static-self-init */, 16255, /* DiagArray770 */ 2190, 0)
+DIAG_ENTRY(anonymous_84 /* stdlibcxx-not-found */, 16272, /* DiagArray771 */ 2192, 0)
+DIAG_ENTRY(anonymous_42 /* strict-aliasing */, 16292, 0, 0)
+DIAG_ENTRY(anonymous_39 /* strict-aliasing=0 */, 16308, 0, 0)
+DIAG_ENTRY(anonymous_40 /* strict-aliasing=1 */, 16326, 0, 0)
+DIAG_ENTRY(anonymous_41 /* strict-aliasing=2 */, 16344, 0, 0)
+DIAG_ENTRY(anonymous_49 /* strict-overflow */, 16362, 0, 0)
+DIAG_ENTRY(anonymous_43 /* strict-overflow=0 */, 16378, 0, 0)
+DIAG_ENTRY(anonymous_44 /* strict-overflow=1 */, 16396, 0, 0)
+DIAG_ENTRY(anonymous_45 /* strict-overflow=2 */, 16414, 0, 0)
+DIAG_ENTRY(anonymous_46 /* strict-overflow=3 */, 16432, 0, 0)
+DIAG_ENTRY(anonymous_47 /* strict-overflow=4 */, 16450, 0, 0)
+DIAG_ENTRY(anonymous_48 /* strict-overflow=5 */, 16468, 0, 0)
+DIAG_ENTRY(ObjCStrictPotentiallyDirectSelector /* strict-potentially-direct-selector */, 16486, /* DiagArray783 */ 2194, /* DiagSubGroup783 */ 610)
+DIAG_ENTRY(StrictPrototypes /* strict-prototypes */, 16521, /* DiagArray784 */ 2196, /* DiagSubGroup784 */ 612)
+DIAG_ENTRY(StrictSelector /* strict-selector-match */, 16539, /* DiagArray785 */ 2198, 0)
+DIAG_ENTRY(StringCompare /* string-compare */, 16561, /* DiagArray786 */ 2200, 0)
+DIAG_ENTRY(StringConcatation /* string-concatenation */, 16576, /* DiagArray787 */ 2202, 0)
+DIAG_ENTRY(StringConversion /* string-conversion */, 16597, /* DiagArray788 */ 2204, 0)
+DIAG_ENTRY(StringPlusChar /* string-plus-char */, 16615, /* DiagArray789 */ 2206, 0)
+DIAG_ENTRY(StringPlusInt /* string-plus-int */, 16632, /* DiagArray790 */ 2208, 0)
+DIAG_ENTRY(anonymous_140 /* strlcpy-strlcat-size */, 16648, /* DiagArray791 */ 2210, 0)
+DIAG_ENTRY(StrncatSize /* strncat-size */, 16669, /* DiagArray792 */ 2212, 0)
+DIAG_ENTRY(CXX11WarnSuggestOverrideDestructor /* suggest-destructor-override */, 16682, /* DiagArray793 */ 2216, 0)
+DIAG_ENTRY(CXX11WarnSuggestOverride /* suggest-override */, 16710, /* DiagArray794 */ 2218, 0)
+DIAG_ENTRY(SuperSubClassMismatch /* super-class-method-mismatch */, 16727, /* DiagArray795 */ 2220, 0)
+DIAG_ENTRY(SuspiciousBzero /* suspicious-bzero */, 16755, /* DiagArray796 */ 2222, 0)
+DIAG_ENTRY(SuspiciousMemaccess /* suspicious-memaccess */, 16772, 0, /* DiagSubGroup797 */ 614)
+DIAG_ENTRY(SwiftNameAttribute /* swift-name-attribute */, 16793, /* DiagArray798 */ 2224, 0)
+DIAG_ENTRY(Switch /* switch */, 16814, /* DiagArray799 */ 2238, 0)
+DIAG_ENTRY(SwitchBool /* switch-bool */, 16821, /* DiagArray800 */ 2242, 0)
+DIAG_ENTRY(anonymous_36 /* switch-default */, 16833, 0, 0)
+DIAG_ENTRY(SwitchEnum /* switch-enum */, 16848, /* DiagArray802 */ 2244, 0)
+DIAG_ENTRY(anonymous_256 /* sync-fetch-and-nand-semantics-changed */, 16860, /* DiagArray803 */ 2246, 0)
+DIAG_ENTRY(anonymous_37 /* synth */, 16898, 0, 0)
+DIAG_ENTRY(TargetClonesMixedSpecifiers /* target-clones-mixed-specifiers */, 16904, /* DiagArray805 */ 2248, 0)
+DIAG_ENTRY(TautologicalBitwiseCompare /* tautological-bitwise-compare */, 16935, /* DiagArray806 */ 2250, 0)
+DIAG_ENTRY(TautologicalCompare /* tautological-compare */, 16964, /* DiagArray807 */ 2253, /* DiagSubGroup807 */ 620)
+DIAG_ENTRY(TautologicalConstantCompare /* tautological-constant-compare */, 16985, /* DiagArray808 */ 2256, /* DiagSubGroup808 */ 627)
+DIAG_ENTRY(TautologicalInRangeCompare /* tautological-constant-in-range-compare */, 17015, 0, /* DiagSubGroup809 */ 629)
+DIAG_ENTRY(TautologicalOutOfRangeCompare /* tautological-constant-out-of-range-compare */, 17054, /* DiagArray810 */ 2260, 0)
+DIAG_ENTRY(TautologicalObjCBoolCompare /* tautological-objc-bool-compare */, 17097, /* DiagArray811 */ 2262, 0)
+DIAG_ENTRY(TautologicalOverlapCompare /* tautological-overlap-compare */, 17128, /* DiagArray812 */ 2264, 0)
+DIAG_ENTRY(TautologicalPointerCompare /* tautological-pointer-compare */, 17157, /* DiagArray813 */ 2266, 0)
+DIAG_ENTRY(TautologicalTypeLimitCompare /* tautological-type-limit-compare */, 17186, /* DiagArray814 */ 2269, 0)
+DIAG_ENTRY(TautologicalUndefinedCompare /* tautological-undefined-compare */, 17218, /* DiagArray815 */ 2271, 0)
+DIAG_ENTRY(TautologicalUnsignedCharZeroCompare /* tautological-unsigned-char-zero-compare */, 17249, /* DiagArray816 */ 2274, 0)
+DIAG_ENTRY(TautologicalUnsignedEnumZeroCompare /* tautological-unsigned-enum-zero-compare */, 17289, /* DiagArray817 */ 2276, 0)
+DIAG_ENTRY(TautologicalUnsignedZeroCompare /* tautological-unsigned-zero-compare */, 17329, /* DiagArray818 */ 2278, 0)
+DIAG_ENTRY(TautologicalValueRangeCompare /* tautological-value-range-compare */, 17364, /* DiagArray819 */ 2280, 0)
+DIAG_ENTRY(anonymous_265 /* tcb-enforcement */, 17397, /* DiagArray820 */ 2282, 0)
+DIAG_ENTRY(anonymous_222 /* tentative-definition-incomplete-type */, 17413, /* DiagArray821 */ 2284, 0)
+DIAG_ENTRY(ThreadSafety /* thread-safety */, 17450, 0, /* DiagSubGroup822 */ 632)
+DIAG_ENTRY(ThreadSafetyAnalysis /* thread-safety-analysis */, 17464, /* DiagArray823 */ 2286, 0)
+DIAG_ENTRY(ThreadSafetyAttributes /* thread-safety-attributes */, 17487, /* DiagArray824 */ 2305, 0)
+DIAG_ENTRY(ThreadSafetyBeta /* thread-safety-beta */, 17512, /* DiagArray825 */ 2312, 0)
+DIAG_ENTRY(ThreadSafetyNegative /* thread-safety-negative */, 17531, /* DiagArray826 */ 2314, 0)
+DIAG_ENTRY(ThreadSafetyPrecise /* thread-safety-precise */, 17554, /* DiagArray827 */ 2316, 0)
+DIAG_ENTRY(ThreadSafetyReference /* thread-safety-reference */, 17576, /* DiagArray828 */ 2320, 0)
+DIAG_ENTRY(ThreadSafetyVerbose /* thread-safety-verbose */, 17600, /* DiagArray829 */ 2323, 0)
+DIAG_ENTRY(Trigraphs /* trigraphs */, 17622, /* DiagArray830 */ 2325, 0)
+DIAG_ENTRY(TypeLimits /* type-limits */, 17632, 0, /* DiagSubGroup831 */ 637)
+DIAG_ENTRY(TypeSafety /* type-safety */, 17644, /* DiagArray832 */ 2330, 0)
+DIAG_ENTRY(anonymous_203 /* typedef-redefinition */, 17656, /* DiagArray833 */ 2334, 0)
+DIAG_ENTRY(anonymous_197 /* typename-missing */, 17677, /* DiagArray834 */ 2336, 0)
+DIAG_ENTRY(anonymous_86 /* unable-to-open-stats-file */, 17694, /* DiagArray835 */ 2338, 0)
+DIAG_ENTRY(UnalignedAccess /* unaligned-access */, 17720, /* DiagArray836 */ 2340, 0)
+DIAG_ENTRY(anonymous_259 /* unaligned-qualifier-implicit-cast */, 17737, /* DiagArray837 */ 2342, 0)
+DIAG_ENTRY(UnavailableDeclarations /* unavailable-declarations */, 17771, /* DiagArray838 */ 2344, 0)
+DIAG_ENTRY(UndeclaredSelector /* undeclared-selector */, 17796, /* DiagArray839 */ 2346, 0)
+DIAG_ENTRY(anonymous_106 /* undef */, 17816, /* DiagArray840 */ 2349, 0)
+DIAG_ENTRY(anonymous_107 /* undef-prefix */, 17822, /* DiagArray841 */ 2351, 0)
+DIAG_ENTRY(UndefinedBoolConversion /* undefined-bool-conversion */, 17835, /* DiagArray842 */ 2353, 0)
+DIAG_ENTRY(UndefinedFuncTemplate /* undefined-func-template */, 17861, /* DiagArray843 */ 2356, 0)
+DIAG_ENTRY(anonymous_202 /* undefined-inline */, 17885, /* DiagArray844 */ 2358, 0)
+DIAG_ENTRY(anonymous_200 /* undefined-internal */, 17902, /* DiagArray845 */ 2360, 0)
+DIAG_ENTRY(anonymous_201 /* undefined-internal-type */, 17921, /* DiagArray846 */ 2362, 0)
+DIAG_ENTRY(UndefinedReinterpretCast /* undefined-reinterpret-cast */, 17945, /* DiagArray847 */ 2364, 0)
+DIAG_ENTRY(UndefinedVarTemplate /* undefined-var-template */, 17972, /* DiagArray848 */ 2367, 0)
+DIAG_ENTRY(UnderalignedExceptionObject /* underaligned-exception-object */, 17995, /* DiagArray849 */ 2369, 0)
+DIAG_ENTRY(UnevaluatedExpression /* unevaluated-expression */, 18025, /* DiagArray850 */ 2371, /* DiagSubGroup850 */ 642)
+DIAG_ENTRY(UnguardedAvailability /* unguarded-availability */, 18048, /* DiagArray851 */ 2373, /* DiagSubGroup851 */ 644)
+DIAG_ENTRY(UnguardedAvailabilityNew /* unguarded-availability-new */, 18071, /* DiagArray852 */ 2375, 0)
+DIAG_ENTRY(Unicode /* unicode */, 18098, /* DiagArray853 */ 2377, 0)
+DIAG_ENTRY(anonymous_94 /* unicode-homoglyph */, 18106, /* DiagArray854 */ 2385, 0)
+DIAG_ENTRY(anonymous_93 /* unicode-whitespace */, 18124, /* DiagArray855 */ 2387, 0)
+DIAG_ENTRY(anonymous_95 /* unicode-zero-width */, 18143, /* DiagArray856 */ 2389, 0)
+DIAG_ENTRY(Uninitialized /* uninitialized */, 18162, /* DiagArray857 */ 2391, /* DiagSubGroup857 */ 646)
+DIAG_ENTRY(UninitializedConstReference /* uninitialized-const-reference */, 18176, /* DiagArray858 */ 2399, 0)
+DIAG_ENTRY(UnknownArgument /* unknown-argument */, 18206, /* DiagArray859 */ 2401, 0)
+DIAG_ENTRY(UnknownAssumption /* unknown-assumption */, 18223, /* DiagArray860 */ 2404, 0)
+DIAG_ENTRY(UnknownAttributes /* unknown-attributes */, 18242, /* DiagArray861 */ 2406, 0)
+DIAG_ENTRY(CudaUnknownVersion /* unknown-cuda-version */, 18261, /* DiagArray862 */ 2408, 0)
+DIAG_ENTRY(anonymous_97 /* unknown-escape-sequence */, 18282, /* DiagArray863 */ 2411, 0)
+DIAG_ENTRY(UnknownPragmas /* unknown-pragmas */, 18306, /* DiagArray864 */ 2413, 0)
+DIAG_ENTRY(UnknownSanitizers /* unknown-sanitizers */, 18322, /* DiagArray865 */ 2434, 0)
+DIAG_ENTRY(UnknownWarningOption /* unknown-warning-option */, 18341, /* DiagArray866 */ 2436, 0)
+DIAG_ENTRY(UnnamedTypeTemplateArgs /* unnamed-type-template-args */, 18364, /* DiagArray867 */ 2440, /* DiagSubGroup867 */ 650)
+DIAG_ENTRY(UnneededInternalDecl /* unneeded-internal-declaration */, 18391, /* DiagArray868 */ 2442, 0)
+DIAG_ENTRY(UnneededMemberFunction /* unneeded-member-function */, 18421, /* DiagArray869 */ 2445, 0)
+DIAG_ENTRY(anonymous_193 /* unqualified-std-cast-call */, 18446, /* DiagArray870 */ 2447, 0)
+DIAG_ENTRY(UnreachableCode /* unreachable-code */, 18472, /* DiagArray871 */ 2449, /* DiagSubGroup871 */ 652)
+DIAG_ENTRY(UnreachableCodeAggressive /* unreachable-code-aggressive */, 18489, 0, /* DiagSubGroup872 */ 656)
+DIAG_ENTRY(UnreachableCodeBreak /* unreachable-code-break */, 18517, /* DiagArray873 */ 2451, 0)
+DIAG_ENTRY(UnreachableCodeFallthrough /* unreachable-code-fallthrough */, 18540, /* DiagArray874 */ 2453, 0)
+DIAG_ENTRY(UnreachableCodeGenericAssoc /* unreachable-code-generic-assoc */, 18569, /* DiagArray875 */ 2455, 0)
+DIAG_ENTRY(UnreachableCodeLoopIncrement /* unreachable-code-loop-increment */, 18600, /* DiagArray876 */ 2457, 0)
+DIAG_ENTRY(UnreachableCodeReturn /* unreachable-code-return */, 18632, /* DiagArray877 */ 2459, 0)
+DIAG_ENTRY(Unsequenced /* unsequenced */, 18656, /* DiagArray878 */ 2461, 0)
+DIAG_ENTRY(anonymous_76 /* unsupported-abi */, 18668, /* DiagArray879 */ 2464, 0)
+DIAG_ENTRY(UnsupportedAbs /* unsupported-abs */, 18684, /* DiagArray880 */ 2466, 0)
+DIAG_ENTRY(anonymous_182 /* unsupported-availability-guard */, 18700, /* DiagArray881 */ 2469, 0)
+DIAG_ENTRY(UnsupportedCB /* unsupported-cb */, 18731, /* DiagArray882 */ 2471, 0)
+DIAG_ENTRY(anonymous_178 /* unsupported-dll-base-class-template */, 18746, /* DiagArray883 */ 2473, 0)
+DIAG_ENTRY(UnsupportedFPOpt /* unsupported-floating-point-opt */, 18782, /* DiagArray884 */ 2475, 0)
+DIAG_ENTRY(UnsupportedFriend /* unsupported-friend */, 18813, /* DiagArray885 */ 2478, 0)
+DIAG_ENTRY(UnsupportedGPOpt /* unsupported-gpopt */, 18832, /* DiagArray886 */ 2481, 0)
+DIAG_ENTRY(UnsupportedNan /* unsupported-nan */, 18850, /* DiagArray887 */ 2483, 0)
+DIAG_ENTRY(UnsupportedTargetOpt /* unsupported-target-opt */, 18866, /* DiagArray888 */ 2486, 0)
+DIAG_ENTRY(anonymous_188 /* unsupported-visibility */, 18889, /* DiagArray889 */ 2489, 0)
+DIAG_ENTRY(anonymous_195 /* unusable-partial-specialization */, 18912, /* DiagArray890 */ 2491, 0)
+DIAG_ENTRY(Unused /* unused */, 18944, 0, /* DiagSubGroup891 */ 660)
+DIAG_ENTRY(UnusedArgument /* unused-argument */, 18951, 0, 0)
+DIAG_ENTRY(UnusedButSetParameter /* unused-but-set-parameter */, 18967, /* DiagArray893 */ 2493, 0)
+DIAG_ENTRY(UnusedButSetVariable /* unused-but-set-variable */, 18992, /* DiagArray894 */ 2495, 0)
+DIAG_ENTRY(UnusedCommandLineArgument /* unused-command-line-argument */, 19016, /* DiagArray895 */ 2497, 0)
+DIAG_ENTRY(UnusedComparison /* unused-comparison */, 19045, /* DiagArray896 */ 2510, 0)
+DIAG_ENTRY(UnusedConstVariable /* unused-const-variable */, 19063, /* DiagArray897 */ 2512, 0)
+DIAG_ENTRY(UnusedExceptionParameter /* unused-exception-parameter */, 19085, /* DiagArray898 */ 2514, 0)
+DIAG_ENTRY(UnusedFunction /* unused-function */, 19112, /* DiagArray899 */ 2516, /* DiagSubGroup899 */ 671)
+DIAG_ENTRY(UnusedGetterReturnValue /* unused-getter-return-value */, 19128, /* DiagArray900 */ 2518, 0)
+DIAG_ENTRY(UnusedLabel /* unused-label */, 19155, /* DiagArray901 */ 2520, 0)
+DIAG_ENTRY(UnusedLambdaCapture /* unused-lambda-capture */, 19168, /* DiagArray902 */ 2522, 0)
+DIAG_ENTRY(UnusedLocalTypedef /* unused-local-typedef */, 19190, /* DiagArray903 */ 2524, 0)
+DIAG_ENTRY(anonymous_61 /* unused-local-typedefs */, 19211, 0, /* DiagSubGroup904 */ 673)
+DIAG_ENTRY(anonymous_105 /* unused-macros */, 19233, /* DiagArray905 */ 2526, 0)
+DIAG_ENTRY(UnusedMemberFunction /* unused-member-function */, 19247, /* DiagArray906 */ 2528, /* DiagSubGroup906 */ 675)
+DIAG_ENTRY(UnusedParameter /* unused-parameter */, 19270, /* DiagArray907 */ 2530, 0)
+DIAG_ENTRY(UnusedPrivateField /* unused-private-field */, 19287, /* DiagArray908 */ 2532, 0)
+DIAG_ENTRY(UnusedPropertyIvar /* unused-property-ivar */, 19308, /* DiagArray909 */ 2534, 0)
+DIAG_ENTRY(UnusedResult /* unused-result */, 19329, /* DiagArray910 */ 2536, 0)
+DIAG_ENTRY(UnusedTemplate /* unused-template */, 19343, /* DiagArray911 */ 2539, /* DiagSubGroup911 */ 677)
+DIAG_ENTRY(UnusedValue /* unused-value */, 19359, /* DiagArray912 */ 2541, /* DiagSubGroup912 */ 679)
+DIAG_ENTRY(UnusedVariable /* unused-variable */, 19372, /* DiagArray913 */ 2549, /* DiagSubGroup913 */ 683)
+DIAG_ENTRY(anonymous_243 /* unused-volatile-lvalue */, 19388, /* DiagArray914 */ 2551, 0)
+DIAG_ENTRY(UsedButMarkedUnused /* used-but-marked-unused */, 19411, /* DiagArray915 */ 2553, 0)
+DIAG_ENTRY(UserDefinedLiterals /* user-defined-literals */, 19434, /* DiagArray916 */ 2555, 0)
+DIAG_ENTRY(UserDefinedWarnings /* user-defined-warnings */, 19456, /* DiagArray917 */ 2557, 0)
+DIAG_ENTRY(Varargs /* varargs */, 19478, /* DiagArray918 */ 2559, 0)
+DIAG_ENTRY(VariadicMacros /* variadic-macros */, 19486, /* DiagArray919 */ 2563, 0)
+DIAG_ENTRY(anonymous_168 /* vec-elem-size */, 19502, /* DiagArray920 */ 2567, 0)
+DIAG_ENTRY(VectorConversion /* vector-conversion */, 19516, /* DiagArray921 */ 2569, 0)
+DIAG_ENTRY(anonymous_60 /* vector-conversions */, 19534, 0, /* DiagSubGroup922 */ 685)
+DIAG_ENTRY(VexingParse /* vexing-parse */, 19553, /* DiagArray923 */ 2571, 0)
+DIAG_ENTRY(Visibility /* visibility */, 19566, /* DiagArray924 */ 2575, 0)
+DIAG_ENTRY(VLA /* vla */, 19577, /* DiagArray925 */ 2578, /* DiagSubGroup925 */ 687)
+DIAG_ENTRY(VLAExtension /* vla-extension */, 19581, /* DiagArray926 */ 2580, 0)
+DIAG_ENTRY(VoidPointerToEnumCast /* void-pointer-to-enum-cast */, 19595, /* DiagArray927 */ 2582, 0)
+DIAG_ENTRY(VoidPointerToIntCast /* void-pointer-to-int-cast */, 19621, /* DiagArray928 */ 2584, /* DiagSubGroup928 */ 689)
+DIAG_ENTRY(anonymous_224 /* void-ptr-dereference */, 19646, /* DiagArray929 */ 2586, 0)
+DIAG_ENTRY(VolatileRegisterVar /* volatile-register-var */, 19667, 0, 0)
+DIAG_ENTRY(WebAssemblyExceptionSpec /* wasm-exception-spec */, 19689, /* DiagArray931 */ 2588, 0)
+DIAG_ENTRY(anonymous_161 /* weak-template-vtables */, 19709, /* DiagArray932 */ 2590, 0)
+DIAG_ENTRY(anonymous_160 /* weak-vtables */, 19731, /* DiagArray933 */ 2592, 0)
+DIAG_ENTRY(WritableStrings /* writable-strings */, 19744, /* DiagArray934 */ 2594, /* DiagSubGroup934 */ 691)
+DIAG_ENTRY(GCCWriteStrings /* write-strings */, 19761, 0, /* DiagSubGroup935 */ 693)
+DIAG_ENTRY(XorUsedAsPow /* xor-used-as-pow */, 19775, /* DiagArray936 */ 2596, 0)
+DIAG_ENTRY(anonymous_264 /* zero-as-null-pointer-constant */, 19791, /* DiagArray937 */ 2600, 0)
+DIAG_ENTRY(ZeroLengthArray /* zero-length-array */, 19821, /* DiagArray938 */ 2602, 0)
 #endif // DIAG_ENTRY
 
 

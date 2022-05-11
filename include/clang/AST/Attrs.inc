@@ -6196,12 +6196,13 @@ public:
 class NoInlineAttr : public DeclOrStmtAttr {
 public:
   enum Spelling {
-    GNU_noinline = 0,
-    CXX11_gnu_noinline = 1,
-    C2x_gnu_noinline = 2,
-    CXX11_clang_noinline = 3,
-    C2x_clang_noinline = 4,
-    Declspec_noinline = 5,
+    Keyword_noinline = 0,
+    GNU_noinline = 1,
+    CXX11_gnu_noinline = 2,
+    C2x_gnu_noinline = 3,
+    CXX11_clang_noinline = 4,
+    C2x_clang_noinline = 5,
+    Declspec_noinline = 6,
   SpellingNotCalculated = 15
 
   };
@@ -6220,8 +6221,8 @@ public:
   void printPretty(raw_ostream &OS,
                    const PrintingPolicy &Policy) const;
   const char *getSpelling() const;
-  bool isClangNoInline() const { return getAttributeSpellingListIndex() == 3 ||
-    getAttributeSpellingListIndex() == 4; }
+  bool isClangNoInline() const { return getAttributeSpellingListIndex() == 4 ||
+    getAttributeSpellingListIndex() == 5; }
 
 
   static bool classof(const Attr *A) { return A->getKind() == attr::NoInline; }

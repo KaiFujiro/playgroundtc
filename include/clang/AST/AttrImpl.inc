@@ -15828,13 +15828,13 @@ void NoInlineAttr::printPretty(raw_ostream &OS, const PrintingPolicy &Policy) co
     llvm_unreachable("Unknown attribute spelling!");
     break;
   case 0 : {
-    OS << " __attribute__((noinline";
-    OS << "))";
+    OS << " __noinline__";
+    OS << "";
     break;
   }
   case 1 : {
-    OS << " [[gnu::noinline";
-    OS << "]]";
+    OS << " __attribute__((noinline";
+    OS << "))";
     break;
   }
   case 2 : {
@@ -15843,7 +15843,7 @@ void NoInlineAttr::printPretty(raw_ostream &OS, const PrintingPolicy &Policy) co
     break;
   }
   case 3 : {
-    OS << " [[clang::noinline";
+    OS << " [[gnu::noinline";
     OS << "]]";
     break;
   }
@@ -15853,6 +15853,11 @@ void NoInlineAttr::printPretty(raw_ostream &OS, const PrintingPolicy &Policy) co
     break;
   }
   case 5 : {
+    OS << " [[clang::noinline";
+    OS << "]]";
+    break;
+  }
+  case 6 : {
     OS << " __declspec(noinline";
     OS << ")";
     break;
@@ -15866,7 +15871,7 @@ const char *NoInlineAttr::getSpelling() const {
     llvm_unreachable("Unknown attribute spelling!");
     return "(No spelling)";
   case 0:
-    return "noinline";
+    return "__noinline__";
   case 1:
     return "noinline";
   case 2:
@@ -15876,6 +15881,8 @@ const char *NoInlineAttr::getSpelling() const {
   case 4:
     return "noinline";
   case 5:
+    return "noinline";
+  case 6:
     return "noinline";
   }
 }

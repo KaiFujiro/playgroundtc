@@ -3264,6 +3264,7 @@ WRAPPER_CLASS(Allocator, ScalarIntExpr);
 EMPTY_CLASS(AppendArgs);
 EMPTY_CLASS(AtomicDefaultMemOrder);
 EMPTY_CLASS(Bind);
+EMPTY_CLASS(CancellationConstructType);
 EMPTY_CLASS(Capture);
 WRAPPER_CLASS(Collapse, ScalarIntConstantExpr);
 EMPTY_CLASS(Compare);
@@ -3364,6 +3365,7 @@ AcqRel
 , AppendArgs
 , AtomicDefaultMemOrder
 , Bind
+, CancellationConstructType
 , Capture
 , Collapse
 , Compare
@@ -3464,6 +3466,7 @@ NODE(OmpClause, Allocator)
 NODE(OmpClause, AppendArgs)
 NODE(OmpClause, AtomicDefaultMemOrder)
 NODE(OmpClause, Bind)
+NODE(OmpClause, CancellationConstructType)
 NODE(OmpClause, Capture)
 NODE(OmpClause, Collapse)
 NODE(OmpClause, Compare)
@@ -3579,6 +3582,7 @@ void Unparse(const OmpClause::Allocator &x) {
 void Before(const OmpClause::AppendArgs &) { Word("APPEND_ARGS"); }
 void Before(const OmpClause::AtomicDefaultMemOrder &) { Word("ATOMIC_DEFAULT_MEM_ORDER"); }
 void Before(const OmpClause::Bind &) { Word("BIND"); }
+void Before(const OmpClause::CancellationConstructType &) { Word("CANCELLATION_CONSTRUCT_TYPE"); }
 void Before(const OmpClause::Capture &) { Word("CAPTURE"); }
 void Unparse(const OmpClause::Collapse &x) {
   Word("COLLAPSE");
@@ -3880,6 +3884,7 @@ void Enter(const parser::OmpClause::Allocator &);
 void Enter(const parser::OmpClause::AppendArgs &);
 void Enter(const parser::OmpClause::AtomicDefaultMemOrder &);
 void Enter(const parser::OmpClause::Bind &);
+void Enter(const parser::OmpClause::CancellationConstructType &);
 void Enter(const parser::OmpClause::Capture &);
 void Enter(const parser::OmpClause::Collapse &);
 void Enter(const parser::OmpClause::Compare &);
@@ -3991,6 +3996,8 @@ if constexpr (std::is_same_v<A, parser::OmpClause::AtomicDefaultMemOrder>)
   return llvm::omp::Clause::OMPC_atomic_default_mem_order;
 if constexpr (std::is_same_v<A, parser::OmpClause::Bind>)
   return llvm::omp::Clause::OMPC_bind;
+if constexpr (std::is_same_v<A, parser::OmpClause::CancellationConstructType>)
+  return llvm::omp::Clause::OMPC_cancellation_construct_type;
 if constexpr (std::is_same_v<A, parser::OmpClause::Capture>)
   return llvm::omp::Clause::OMPC_capture;
 if constexpr (std::is_same_v<A, parser::OmpClause::Collapse>)
@@ -4198,6 +4205,7 @@ __CLAUSE(allocator, OMPAllocatorClause)
 __CLAUSE_NO_CLASS(append_args)
 __CLAUSE(atomic_default_mem_order, OMPAtomicDefaultMemOrderClause)
 __CLAUSE(bind, OMPBindClause)
+__CLAUSE_NO_CLASS(cancellation_construct_type)
 __CLAUSE(capture, OMPCaptureClause)
 __CLAUSE(collapse, OMPCollapseClause)
 __CLAUSE(compare, OMPCompareClause)
@@ -4618,6 +4626,7 @@ Clause llvm::omp::getOpenMPClauseKind(llvm::StringRef Str) {
     .Case("append_args",OMPC_append_args)
     .Case("atomic_default_mem_order",OMPC_atomic_default_mem_order)
     .Case("bind",OMPC_bind)
+    .Case("cancellation_construct_type",OMPC_cancellation_construct_type)
     .Case("capture",OMPC_capture)
     .Case("collapse",OMPC_collapse)
     .Case("compare",OMPC_compare)
@@ -4728,6 +4737,8 @@ llvm::StringRef llvm::omp::getOpenMPClauseName(Clause Kind) {
       return "atomic_default_mem_order";
     case OMPC_bind:
       return "bind";
+    case OMPC_cancellation_construct_type:
+      return "cancellation_construct_type";
     case OMPC_capture:
       return "capture";
     case OMPC_collapse:
@@ -4896,6 +4907,32 @@ llvm::StringRef llvm::omp::getOpenMPClauseName(Clause Kind) {
       return "write";
   }
   llvm_unreachable("Invalid OpenMP Clause kind");
+}
+
+CancellationConstructType llvm::omp::getCancellationConstructType(llvm::StringRef Str) {
+  return llvm::StringSwitch<CancellationConstructType>(Str)
+    .Case("parallel",OMP_CANCELLATION_CONSTRUCT_Parallel)
+    .Case("loop",OMP_CANCELLATION_CONSTRUCT_Loop)
+    .Case("sections",OMP_CANCELLATION_CONSTRUCT_Sections)
+    .Case("taskgroup",OMP_CANCELLATION_CONSTRUCT_Taskgroup)
+    .Case("none",OMP_CANCELLATION_CONSTRUCT_None)
+    .Default(OMP_CANCELLATION_CONSTRUCT_None);
+}
+
+llvm::StringRef llvm::omp::getOpenMPCancellationConstructTypeName(llvm::omp::CancellationConstructType x) {
+  switch (x) {
+    case OMP_CANCELLATION_CONSTRUCT_Parallel:
+      return "parallel";
+    case OMP_CANCELLATION_CONSTRUCT_Loop:
+      return "loop";
+    case OMP_CANCELLATION_CONSTRUCT_Sections:
+      return "sections";
+    case OMP_CANCELLATION_CONSTRUCT_Taskgroup:
+      return "taskgroup";
+    case OMP_CANCELLATION_CONSTRUCT_None:
+      return "none";
+  }
+  llvm_unreachable("Invalid OpenMP CancellationConstructType kind");
 }
 
 MemoryOrderKind llvm::omp::getMemoryOrderKind(llvm::StringRef Str) {
