@@ -8,12 +8,20 @@
 
 #ifdef ATTR_VISITOR_DECLS_ONLY
 
+  bool TraverseAArch64SVEPcsAttr(AArch64SVEPcsAttr *A);
+  bool VisitAArch64SVEPcsAttr(AArch64SVEPcsAttr *A) {
+    return true; 
+  }
   bool TraverseAArch64VectorPcsAttr(AArch64VectorPcsAttr *A);
   bool VisitAArch64VectorPcsAttr(AArch64VectorPcsAttr *A) {
     return true; 
   }
   bool TraverseAMDGPUFlatWorkGroupSizeAttr(AMDGPUFlatWorkGroupSizeAttr *A);
   bool VisitAMDGPUFlatWorkGroupSizeAttr(AMDGPUFlatWorkGroupSizeAttr *A) {
+    return true; 
+  }
+  bool TraverseAMDGPUKernelCallAttr(AMDGPUKernelCallAttr *A);
+  bool VisitAMDGPUKernelCallAttr(AMDGPUKernelCallAttr *A) {
     return true; 
   }
   bool TraverseAMDGPUNumSGPRAttr(AMDGPUNumSGPRAttr *A);
@@ -1428,6 +1436,15 @@
 #else // ATTR_VISITOR_DECLS_ONLY
 
 template <typename Derived>
+bool VISITORCLASS<Derived>::TraverseAArch64SVEPcsAttr(AArch64SVEPcsAttr *A) {
+  if (!getDerived().VisitAttr(A))
+    return false;
+  if (!getDerived().VisitAArch64SVEPcsAttr(A))
+    return false;
+  return true;
+}
+
+template <typename Derived>
 bool VISITORCLASS<Derived>::TraverseAArch64VectorPcsAttr(AArch64VectorPcsAttr *A) {
   if (!getDerived().VisitAttr(A))
     return false;
@@ -1445,6 +1462,15 @@ bool VISITORCLASS<Derived>::TraverseAMDGPUFlatWorkGroupSizeAttr(AMDGPUFlatWorkGr
   if (!getDerived().TraverseStmt(A->getMin()))
     return false;
   if (!getDerived().TraverseStmt(A->getMax()))
+    return false;
+  return true;
+}
+
+template <typename Derived>
+bool VISITORCLASS<Derived>::TraverseAMDGPUKernelCallAttr(AMDGPUKernelCallAttr *A) {
+  if (!getDerived().VisitAttr(A))
+    return false;
+  if (!getDerived().VisitAMDGPUKernelCallAttr(A))
     return false;
   return true;
 }
@@ -4860,10 +4886,14 @@ bool VISITORCLASS<Derived>::TraverseAttr(Attr *A) {
     return true;
 
   switch (A->getKind()) {
+    case attr::AArch64SVEPcs:
+      return getDerived().TraverseAArch64SVEPcsAttr(cast<AArch64SVEPcsAttr>(A));
     case attr::AArch64VectorPcs:
       return getDerived().TraverseAArch64VectorPcsAttr(cast<AArch64VectorPcsAttr>(A));
     case attr::AMDGPUFlatWorkGroupSize:
       return getDerived().TraverseAMDGPUFlatWorkGroupSizeAttr(cast<AMDGPUFlatWorkGroupSizeAttr>(A));
+    case attr::AMDGPUKernelCall:
+      return getDerived().TraverseAMDGPUKernelCallAttr(cast<AMDGPUKernelCallAttr>(A));
     case attr::AMDGPUNumSGPR:
       return getDerived().TraverseAMDGPUNumSGPRAttr(cast<AMDGPUNumSGPRAttr>(A));
     case attr::AMDGPUNumVGPR:

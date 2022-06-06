@@ -782,6 +782,20 @@ namespace omp {
   static OmpClauseSet requiredClauses_OMPD_metadirective {
   };
 
+  // Sets for nothing
+
+  static OmpClauseSet allowedClauses_OMPD_nothing {
+  };
+
+  static OmpClauseSet allowedOnceClauses_OMPD_nothing {
+  };
+
+  static OmpClauseSet allowedExclusiveClauses_OMPD_nothing {
+  };
+
+  static OmpClauseSet requiredClauses_OMPD_nothing {
+  };
+
   // Sets for ordered
 
   static OmpClauseSet allowedClauses_OMPD_ordered {
@@ -2758,6 +2772,14 @@ namespace omp {
       llvm::omp::requiredClauses_OMPD_metadirective,
     }
   },
+  {llvm::omp::Directive::OMPD_nothing,
+    {
+      llvm::omp::allowedClauses_OMPD_nothing,
+      llvm::omp::allowedOnceClauses_OMPD_nothing,
+      llvm::omp::allowedExclusiveClauses_OMPD_nothing,
+      llvm::omp::requiredClauses_OMPD_nothing,
+    }
+  },
   {llvm::omp::Directive::OMPD_ordered,
     {
       llvm::omp::allowedClauses_OMPD_ordered,
@@ -3291,7 +3313,7 @@ WRAPPER_CLASS(Grainsize, ScalarIntExpr);
 WRAPPER_CLASS(HasDeviceAddr, std::list<Name>);
 WRAPPER_CLASS(Hint, ConstantExpr);
 WRAPPER_CLASS(If, OmpIfClause);
-EMPTY_CLASS(InReduction);
+WRAPPER_CLASS(InReduction, OmpInReductionClause);
 EMPTY_CLASS(Inbranch);
 EMPTY_CLASS(Inclusive);
 EMPTY_CLASS(Indirect);
@@ -3687,7 +3709,12 @@ void Unparse(const OmpClause::If &x) {
   Walk(x.v);
   Put(")");
 }
-void Before(const OmpClause::InReduction &) { Word("IN_REDUCTION"); }
+void Unparse(const OmpClause::InReduction &x) {
+  Word("IN_REDUCTION");
+  Put("(");
+  Walk(x.v);
+  Put(")");
+}
 void Before(const OmpClause::Inbranch &) { Word("INBRANCH"); }
 void Before(const OmpClause::Inclusive &) { Word("INCLUSIVE"); }
 void Before(const OmpClause::Indirect &) { Word("INDIRECT"); }
@@ -4343,6 +4370,7 @@ Directive llvm::omp::getOpenMPDirectiveKind(llvm::StringRef Str) {
     .Case("master taskloop",OMPD_master_taskloop)
     .Case("master taskloop simd",OMPD_master_taskloop_simd)
     .Case("metadirective",OMPD_metadirective)
+    .Case("nothing",OMPD_nothing)
     .Case("ordered",OMPD_ordered)
     .Case("parallel",OMPD_parallel)
     .Case("parallel do",OMPD_parallel_do)
@@ -4487,6 +4515,8 @@ llvm::StringRef llvm::omp::getOpenMPDirectiveName(Directive Kind) {
       return "master taskloop simd";
     case OMPD_metadirective:
       return "metadirective";
+    case OMPD_nothing:
+      return "nothing";
     case OMPD_ordered:
       return "ordered";
     case OMPD_parallel:
@@ -5704,6 +5734,9 @@ bool llvm::omp::isAllowedClauseForDirective(Directive D, Clause C, unsigned Vers
         default:
           return false;
       }
+      break;
+    case OMPD_nothing:
+      return false;
       break;
     case OMPD_ordered:
       switch (C) {

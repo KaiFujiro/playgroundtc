@@ -8,24 +8,24 @@
 
 namespace {
 const CommandInfo Commands[] = {
-  { "a", "", 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+  { "a", "", 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
   { "abstract", "", 1, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
   { "addindex", "", 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
   { "addtogroup", "", 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
-  { "anchor", "", 4, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+  { "anchor", "", 4, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
   { "arg", "", 5, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
   { "attention", "", 6, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
   { "author", "", 7, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
   { "authors", "", 8, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
-  { "b", "", 9, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+  { "b", "", 9, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
   { "brief", "", 10, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
   { "bug", "", 11, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
-  { "c", "", 12, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
-  { "callgraph", "", 13, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
+  { "c", "", 12, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+  { "callgraph", "", 13, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
   { "callback", "", 14, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0 },
-  { "callergraph", "", 15, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
+  { "callergraph", "", 15, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
   { "category", "", 16, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0 },
-  { "cite", "", 17, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+  { "cite", "", 17, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
   { "class", "", 18, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 1, 0 },
   { "classdesign", "", 19, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0 },
   { "coclass", "", 20, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0 },
@@ -35,9 +35,9 @@ const CommandInfo Commands[] = {
   { "cond", "", 24, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
   { "const", "", 25, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0 },
   { "constant", "", 26, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0 },
-  { "copybrief", "", 27, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
-  { "copydetails", "", 28, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
-  { "copydoc", "", 29, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+  { "copybrief", "", 27, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+  { "copydetails", "", 28, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+  { "copydoc", "", 29, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
   { "copyright", "", 30, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
   { "date", "", 31, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
   { "def", "", 32, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0 },
@@ -55,17 +55,17 @@ const CommandInfo Commands[] = {
   { "dot", "enddot", 44, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0 },
   { "enddot", "", 45, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0 },
   { "dotfile", "", 46, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
-  { "e", "", 47, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+  { "e", "", 47, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
   { "else", "", 48, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
   { "elseif", "", 49, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
-  { "em", "", 50, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
-  { "emoji", "", 51, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+  { "em", "", 50, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+  { "emoji", "", 51, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
   { "endcond", "", 52, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
   { "endif", "", 53, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
   { "enum", "", 54, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0 },
   { "example", "", 55, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
   { "exception", "", 56, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
-  { "extends", "", 57, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+  { "extends", "", 57, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
   { "f{", "f}", 58, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0 },
   { "f}", "", 59, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0 },
   { "f[", "f]", 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0 },
@@ -81,11 +81,11 @@ const CommandInfo Commands[] = {
   { "helper", "", 70, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0 },
   { "helperclass", "", 71, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0 },
   { "helps", "", 72, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0 },
-  { "hidecallgraph", "", 73, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
-  { "hidecallergraph", "", 74, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
-  { "hideinitializer", "", 75, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
-  { "hiderefby", "", 76, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
-  { "hiderefs", "", 77, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
+  { "hidecallgraph", "", 73, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+  { "hidecallergraph", "", 74, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+  { "hideinitializer", "", 75, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+  { "hiderefby", "", 76, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+  { "hiderefs", "", 77, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
   { "htmlinclude", "", 78, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
   { "htmlonly", "endhtmlonly", 79, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0 },
   { "endhtmlonly", "", 80, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0 },
@@ -93,7 +93,7 @@ const CommandInfo Commands[] = {
   { "if", "", 82, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
   { "ifnot", "", 83, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
   { "image", "", 84, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
-  { "implements", "", 85, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+  { "implements", "", 85, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
   { "include", "", 86, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
   { "ingroup", "", 87, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
   { "instancesize", "", 88, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0 },
@@ -112,100 +112,101 @@ const CommandInfo Commands[] = {
   { "maninclude", "", 101, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
   { "manonly", "endmanonly", 102, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0 },
   { "endmanonly", "", 103, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0 },
-  { "memberof", "", 104, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+  { "memberof", "", 104, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
   { "method", "", 105, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0 },
   { "methodgroup", "", 106, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0 },
   { "msc", "endmsc", 107, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0 },
   { "endmsc", "", 108, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0 },
   { "mscfile", "", 109, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
-  { "name", "", 110, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
-  { "namespace", "", 111, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0 },
-  { "noop", "", 112, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
-  { "nosubgrouping", "", 113, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
-  { "note", "", 114, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
-  { "overload", "", 115, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0 },
-  { "ownership", "", 116, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0 },
-  { "p", "", 117, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
-  { "page", "", 118, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
-  { "par", "", 119, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
-  { "parblock", "endparblock", 120, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0 },
-  { "endparblock", "", 121, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0 },
-  { "paragraph", "", 122, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
-  { "param", "", 123, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
-  { "performance", "", 124, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0 },
-  { "post", "", 125, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
-  { "pre", "", 126, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
-  { "private", "", 127, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
-  { "privatesection", "", 128, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
-  { "property", "", 129, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0 },
-  { "protected", "", 130, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
-  { "protectedsection", "", 131, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
-  { "protocol", "", 132, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 1, 0 },
-  { "public", "", 133, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
-  { "publicsection", "", 134, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
-  { "pure", "", 135, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
-  { "ref", "", 136, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
-  { "refitem", "", 137, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
-  { "related", "", 138, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
-  { "relatedalso", "", 139, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
-  { "relates", "", 140, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
-  { "relatesalso", "", 141, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
-  { "remark", "", 142, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
-  { "remarks", "", 143, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
-  { "result", "", 144, 0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
-  { "return", "", 145, 0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
-  { "returns", "", 146, 0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
-  { "retval", "", 147, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
-  { "rtfinclude", "", 148, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
-  { "rtfonly", "endrtfonly", 149, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0 },
-  { "endrtfonly", "", 150, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0 },
-  { "sa", "", 151, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
-  { "secreflist", "endsecreflist", 152, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0 },
-  { "endsecreflist", "", 153, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0 },
-  { "section", "", 154, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
-  { "security", "", 155, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0 },
-  { "see", "", 156, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
-  { "seealso", "", 157, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
-  { "short", "", 158, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
-  { "showinitializer", "", 159, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
-  { "showrefby", "", 160, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
-  { "showrefs", "", 161, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
-  { "since", "", 162, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
-  { "skip", "", 163, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
-  { "skipline", "", 164, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
-  { "snippet", "", 165, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
-  { "static", "", 166, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
-  { "struct", "", 167, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 1, 0 },
-  { "subpage", "", 168, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
-  { "subsection", "", 169, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
-  { "subsubsection", "", 170, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
-  { "superclass", "", 171, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0 },
-  { "tableofcontents", "", 172, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
-  { "template", "", 173, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0 },
-  { "templatefield", "", 174, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
-  { "test", "", 175, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
-  { "textblock", "/textblock", 176, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0 },
-  { "/textblock", "", 177, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0 },
-  { "throw", "", 178, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
-  { "throws", "", 179, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
-  { "todo", "", 180, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
-  { "tparam", "", 181, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
-  { "typedef", "", 182, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0 },
-  { "startuml", "enduml", 183, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0 },
-  { "enduml", "", 184, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0 },
-  { "union", "", 185, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 1, 0 },
-  { "until", "", 186, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
-  { "var", "", 187, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0 },
-  { "verbinclude", "", 188, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
-  { "verbatim", "endverbatim", 189, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0 },
-  { "endverbatim", "", 190, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0 },
-  { "version", "", 191, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
-  { "warning", "", 192, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
-  { "weakgroup", "", 193, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
-  { "xrefitem", "", 194, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
-  { "xmlinclude", "", 195, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
-  { "xmlonly", "endxmlonly", 196, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0 },
-  { "endxmlonly", "", 197, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0 }
+  { "n", "", 110, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+  { "name", "", 111, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
+  { "namespace", "", 112, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0 },
+  { "noop", "", 113, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
+  { "nosubgrouping", "", 114, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+  { "note", "", 115, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+  { "overload", "", 116, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0 },
+  { "ownership", "", 117, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0 },
+  { "p", "", 118, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+  { "page", "", 119, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
+  { "par", "", 120, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+  { "parblock", "endparblock", 121, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0 },
+  { "endparblock", "", 122, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0 },
+  { "paragraph", "", 123, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
+  { "param", "", 124, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+  { "performance", "", 125, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0 },
+  { "post", "", 126, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+  { "pre", "", 127, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+  { "private", "", 128, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+  { "privatesection", "", 129, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+  { "property", "", 130, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0 },
+  { "protected", "", 131, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+  { "protectedsection", "", 132, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+  { "protocol", "", 133, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 1, 0 },
+  { "public", "", 134, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+  { "publicsection", "", 135, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+  { "pure", "", 136, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+  { "ref", "", 137, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+  { "refitem", "", 138, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+  { "related", "", 139, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
+  { "relatedalso", "", 140, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
+  { "relates", "", 141, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
+  { "relatesalso", "", 142, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
+  { "remark", "", 143, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+  { "remarks", "", 144, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+  { "result", "", 145, 0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+  { "return", "", 146, 0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+  { "returns", "", 147, 0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+  { "retval", "", 148, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+  { "rtfinclude", "", 149, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
+  { "rtfonly", "endrtfonly", 150, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0 },
+  { "endrtfonly", "", 151, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0 },
+  { "sa", "", 152, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+  { "secreflist", "endsecreflist", 153, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0 },
+  { "endsecreflist", "", 154, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0 },
+  { "section", "", 155, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
+  { "security", "", 156, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0 },
+  { "see", "", 157, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+  { "seealso", "", 158, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+  { "short", "", 159, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+  { "showinitializer", "", 160, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+  { "showrefby", "", 161, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+  { "showrefs", "", 162, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+  { "since", "", 163, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+  { "skip", "", 164, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
+  { "skipline", "", 165, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
+  { "snippet", "", 166, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
+  { "static", "", 167, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+  { "struct", "", 168, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 1, 0 },
+  { "subpage", "", 169, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
+  { "subsection", "", 170, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
+  { "subsubsection", "", 171, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
+  { "superclass", "", 172, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0 },
+  { "tableofcontents", "", 173, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
+  { "template", "", 174, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0 },
+  { "templatefield", "", 175, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+  { "test", "", 176, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+  { "textblock", "/textblock", 177, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0 },
+  { "/textblock", "", 178, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0 },
+  { "throw", "", 179, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+  { "throws", "", 180, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+  { "todo", "", 181, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+  { "tparam", "", 182, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+  { "typedef", "", 183, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0 },
+  { "startuml", "enduml", 184, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0 },
+  { "enduml", "", 185, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0 },
+  { "union", "", 186, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 1, 0 },
+  { "until", "", 187, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
+  { "var", "", 188, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0 },
+  { "verbinclude", "", 189, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
+  { "verbatim", "endverbatim", 190, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0 },
+  { "endverbatim", "", 191, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0 },
+  { "version", "", 192, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+  { "warning", "", 193, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+  { "weakgroup", "", 194, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
+  { "xrefitem", "", 195, 3, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+  { "xmlinclude", "", 196, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0 },
+  { "xmlonly", "endxmlonly", 197, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0 },
+  { "endxmlonly", "", 198, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0 }
 };
 } // unnamed namespace
 
@@ -213,7 +214,7 @@ const CommandInfo *CommandTraits::getBuiltinCommandInfo(
                                          StringRef Name) {
   switch (Name.size()) {
   default: break;
-  case 1:	 // 5 strings to match.
+  case 1:	 // 6 strings to match.
     switch (Name[0]) {
     default: break;
     case 'a':	 // 1 string to match.
@@ -224,8 +225,10 @@ const CommandInfo *CommandTraits::getBuiltinCommandInfo(
       return &Commands[12];	 // "c"
     case 'e':	 // 1 string to match.
       return &Commands[47];	 // "e"
+    case 'n':	 // 1 string to match.
+      return &Commands[110];	 // "n"
     case 'p':	 // 1 string to match.
-      return &Commands[117];	 // "p"
+      return &Commands[118];	 // "p"
     }
     break;
   case 2:	 // 12 strings to match.
@@ -267,7 +270,7 @@ const CommandInfo *CommandTraits::getBuiltinCommandInfo(
     case 's':	 // 1 string to match.
       if (Name[1] != 'a')
         break;
-      return &Commands[151];	 // "sa"
+      return &Commands[152];	 // "sa"
     }
     break;
   case 3:	 // 11 strings to match.
@@ -308,25 +311,25 @@ const CommandInfo *CommandTraits::getBuiltinCommandInfo(
       case 'a':	 // 1 string to match.
         if (Name[2] != 'r')
           break;
-        return &Commands[119];	 // "par"
+        return &Commands[120];	 // "par"
       case 'r':	 // 1 string to match.
         if (Name[2] != 'e')
           break;
-        return &Commands[126];	 // "pre"
+        return &Commands[127];	 // "pre"
       }
       break;
     case 'r':	 // 1 string to match.
       if (memcmp(Name.data()+1, "ef", 2) != 0)
         break;
-      return &Commands[136];	 // "ref"
+      return &Commands[137];	 // "ref"
     case 's':	 // 1 string to match.
       if (memcmp(Name.data()+1, "ee", 2) != 0)
         break;
-      return &Commands[156];	 // "see"
+      return &Commands[157];	 // "see"
     case 'v':	 // 1 string to match.
       if (memcmp(Name.data()+1, "ar", 2) != 0)
         break;
-      return &Commands[187];	 // "var"
+      return &Commands[188];	 // "var"
     }
     break;
   case 4:	 // 18 strings to match.
@@ -392,18 +395,18 @@ const CommandInfo *CommandTraits::getBuiltinCommandInfo(
       case 'a':	 // 1 string to match.
         if (memcmp(Name.data()+2, "me", 2) != 0)
           break;
-        return &Commands[110];	 // "name"
+        return &Commands[111];	 // "name"
       case 'o':	 // 2 strings to match.
         switch (Name[2]) {
         default: break;
         case 'o':	 // 1 string to match.
           if (Name[3] != 'p')
             break;
-          return &Commands[112];	 // "noop"
+          return &Commands[113];	 // "noop"
         case 't':	 // 1 string to match.
           if (Name[3] != 'e')
             break;
-          return &Commands[114];	 // "note"
+          return &Commands[115];	 // "note"
         }
         break;
       }
@@ -414,32 +417,32 @@ const CommandInfo *CommandTraits::getBuiltinCommandInfo(
       case 'a':	 // 1 string to match.
         if (memcmp(Name.data()+2, "ge", 2) != 0)
           break;
-        return &Commands[118];	 // "page"
+        return &Commands[119];	 // "page"
       case 'o':	 // 1 string to match.
         if (memcmp(Name.data()+2, "st", 2) != 0)
           break;
-        return &Commands[125];	 // "post"
+        return &Commands[126];	 // "post"
       case 'u':	 // 1 string to match.
         if (memcmp(Name.data()+2, "re", 2) != 0)
           break;
-        return &Commands[135];	 // "pure"
+        return &Commands[136];	 // "pure"
       }
       break;
     case 's':	 // 1 string to match.
       if (memcmp(Name.data()+1, "kip", 3) != 0)
         break;
-      return &Commands[163];	 // "skip"
+      return &Commands[164];	 // "skip"
     case 't':	 // 2 strings to match.
       switch (Name[1]) {
       default: break;
       case 'e':	 // 1 string to match.
         if (memcmp(Name.data()+2, "st", 2) != 0)
           break;
-        return &Commands[175];	 // "test"
+        return &Commands[176];	 // "test"
       case 'o':	 // 1 string to match.
         if (memcmp(Name.data()+2, "do", 2) != 0)
           break;
-        return &Commands[180];	 // "todo"
+        return &Commands[181];	 // "todo"
       }
       break;
     }
@@ -501,24 +504,24 @@ const CommandInfo *CommandTraits::getBuiltinCommandInfo(
     case 'p':	 // 1 string to match.
       if (memcmp(Name.data()+1, "aram", 4) != 0)
         break;
-      return &Commands[123];	 // "param"
+      return &Commands[124];	 // "param"
     case 's':	 // 2 strings to match.
       switch (Name[1]) {
       default: break;
       case 'h':	 // 1 string to match.
         if (memcmp(Name.data()+2, "ort", 3) != 0)
           break;
-        return &Commands[158];	 // "short"
+        return &Commands[159];	 // "short"
       case 'i':	 // 1 string to match.
         if (memcmp(Name.data()+2, "nce", 3) != 0)
           break;
-        return &Commands[162];	 // "since"
+        return &Commands[163];	 // "since"
       }
       break;
     case 't':	 // 1 string to match.
       if (memcmp(Name.data()+1, "hrow", 4) != 0)
         break;
-      return &Commands[178];	 // "throw"
+      return &Commands[179];	 // "throw"
     case 'u':	 // 2 strings to match.
       if (Name[1] != 'n')
         break;
@@ -527,11 +530,11 @@ const CommandInfo *CommandTraits::getBuiltinCommandInfo(
       case 'i':	 // 1 string to match.
         if (memcmp(Name.data()+3, "on", 2) != 0)
           break;
-        return &Commands[185];	 // "union"
+        return &Commands[186];	 // "union"
       case 't':	 // 1 string to match.
         if (memcmp(Name.data()+3, "il", 2) != 0)
           break;
-        return &Commands[186];	 // "until"
+        return &Commands[187];	 // "until"
       }
       break;
     }
@@ -575,7 +578,7 @@ const CommandInfo *CommandTraits::getBuiltinCommandInfo(
         case 'u':	 // 1 string to match.
           if (memcmp(Name.data()+4, "ml", 2) != 0)
             break;
-          return &Commands[184];	 // "enduml"
+          return &Commands[185];	 // "enduml"
         }
         break;
       }
@@ -591,7 +594,7 @@ const CommandInfo *CommandTraits::getBuiltinCommandInfo(
     case 'p':	 // 1 string to match.
       if (memcmp(Name.data()+1, "ublic", 5) != 0)
         break;
-      return &Commands[133];	 // "public"
+      return &Commands[134];	 // "public"
     case 'r':	 // 4 strings to match.
       if (Name[1] != 'e')
         break;
@@ -600,22 +603,22 @@ const CommandInfo *CommandTraits::getBuiltinCommandInfo(
       case 'm':	 // 1 string to match.
         if (memcmp(Name.data()+3, "ark", 3) != 0)
           break;
-        return &Commands[142];	 // "remark"
+        return &Commands[143];	 // "remark"
       case 's':	 // 1 string to match.
         if (memcmp(Name.data()+3, "ult", 3) != 0)
           break;
-        return &Commands[144];	 // "result"
+        return &Commands[145];	 // "result"
       case 't':	 // 2 strings to match.
         switch (Name[3]) {
         default: break;
         case 'u':	 // 1 string to match.
           if (memcmp(Name.data()+4, "rn", 2) != 0)
             break;
-          return &Commands[145];	 // "return"
+          return &Commands[146];	 // "return"
         case 'v':	 // 1 string to match.
           if (memcmp(Name.data()+4, "al", 2) != 0)
             break;
-          return &Commands[147];	 // "retval"
+          return &Commands[148];	 // "retval"
         }
         break;
       }
@@ -628,11 +631,11 @@ const CommandInfo *CommandTraits::getBuiltinCommandInfo(
       case 'a':	 // 1 string to match.
         if (memcmp(Name.data()+3, "tic", 3) != 0)
           break;
-        return &Commands[166];	 // "static"
+        return &Commands[167];	 // "static"
       case 'r':	 // 1 string to match.
         if (memcmp(Name.data()+3, "uct", 3) != 0)
           break;
-        return &Commands[167];	 // "struct"
+        return &Commands[168];	 // "struct"
       }
       break;
     case 't':	 // 2 strings to match.
@@ -641,11 +644,11 @@ const CommandInfo *CommandTraits::getBuiltinCommandInfo(
       case 'h':	 // 1 string to match.
         if (memcmp(Name.data()+2, "rows", 4) != 0)
           break;
-        return &Commands[179];	 // "throws"
+        return &Commands[180];	 // "throws"
       case 'p':	 // 1 string to match.
         if (memcmp(Name.data()+2, "aram", 4) != 0)
           break;
-        return &Commands[181];	 // "tparam"
+        return &Commands[182];	 // "tparam"
       }
       break;
     }
@@ -757,7 +760,7 @@ const CommandInfo *CommandTraits::getBuiltinCommandInfo(
     case 'p':	 // 1 string to match.
       if (memcmp(Name.data()+1, "rivate", 6) != 0)
         break;
-      return &Commands[127];	 // "private"
+      return &Commands[128];	 // "private"
     case 'r':	 // 6 strings to match.
       switch (Name[1]) {
       default: break;
@@ -767,32 +770,32 @@ const CommandInfo *CommandTraits::getBuiltinCommandInfo(
         case 'f':	 // 1 string to match.
           if (memcmp(Name.data()+3, "item", 4) != 0)
             break;
-          return &Commands[137];	 // "refitem"
+          return &Commands[138];	 // "refitem"
         case 'l':	 // 2 strings to match.
           if (memcmp(Name.data()+3, "ate", 3) != 0)
             break;
           switch (Name[6]) {
           default: break;
           case 'd':	 // 1 string to match.
-            return &Commands[138];	 // "related"
+            return &Commands[139];	 // "related"
           case 's':	 // 1 string to match.
-            return &Commands[140];	 // "relates"
+            return &Commands[141];	 // "relates"
           }
           break;
         case 'm':	 // 1 string to match.
           if (memcmp(Name.data()+3, "arks", 4) != 0)
             break;
-          return &Commands[143];	 // "remarks"
+          return &Commands[144];	 // "remarks"
         case 't':	 // 1 string to match.
           if (memcmp(Name.data()+3, "urns", 4) != 0)
             break;
-          return &Commands[146];	 // "returns"
+          return &Commands[147];	 // "returns"
         }
         break;
       case 't':	 // 1 string to match.
         if (memcmp(Name.data()+2, "fonly", 5) != 0)
           break;
-        return &Commands[149];	 // "rtfonly"
+        return &Commands[150];	 // "rtfonly"
       }
       break;
     case 's':	 // 4 strings to match.
@@ -804,39 +807,39 @@ const CommandInfo *CommandTraits::getBuiltinCommandInfo(
         case 'c':	 // 1 string to match.
           if (memcmp(Name.data()+3, "tion", 4) != 0)
             break;
-          return &Commands[154];	 // "section"
+          return &Commands[155];	 // "section"
         case 'e':	 // 1 string to match.
           if (memcmp(Name.data()+3, "also", 4) != 0)
             break;
-          return &Commands[157];	 // "seealso"
+          return &Commands[158];	 // "seealso"
         }
         break;
       case 'n':	 // 1 string to match.
         if (memcmp(Name.data()+2, "ippet", 5) != 0)
           break;
-        return &Commands[165];	 // "snippet"
+        return &Commands[166];	 // "snippet"
       case 'u':	 // 1 string to match.
         if (memcmp(Name.data()+2, "bpage", 5) != 0)
           break;
-        return &Commands[168];	 // "subpage"
+        return &Commands[169];	 // "subpage"
       }
       break;
     case 't':	 // 1 string to match.
       if (memcmp(Name.data()+1, "ypedef", 6) != 0)
         break;
-      return &Commands[182];	 // "typedef"
+      return &Commands[183];	 // "typedef"
     case 'v':	 // 1 string to match.
       if (memcmp(Name.data()+1, "ersion", 6) != 0)
         break;
-      return &Commands[191];	 // "version"
+      return &Commands[192];	 // "version"
     case 'w':	 // 1 string to match.
       if (memcmp(Name.data()+1, "arning", 6) != 0)
         break;
-      return &Commands[192];	 // "warning"
+      return &Commands[193];	 // "warning"
     case 'x':	 // 1 string to match.
       if (memcmp(Name.data()+1, "mlonly", 6) != 0)
         break;
-      return &Commands[196];	 // "xmlonly"
+      return &Commands[197];	 // "xmlonly"
     }
     break;
   case 8:	 // 23 strings to match.
@@ -918,14 +921,14 @@ const CommandInfo *CommandTraits::getBuiltinCommandInfo(
     case 'o':	 // 1 string to match.
       if (memcmp(Name.data()+1, "verload", 7) != 0)
         break;
-      return &Commands[115];	 // "overload"
+      return &Commands[116];	 // "overload"
     case 'p':	 // 3 strings to match.
       switch (Name[1]) {
       default: break;
       case 'a':	 // 1 string to match.
         if (memcmp(Name.data()+2, "rblock", 6) != 0)
           break;
-        return &Commands[120];	 // "parblock"
+        return &Commands[121];	 // "parblock"
       case 'r':	 // 2 strings to match.
         if (Name[2] != 'o')
           break;
@@ -934,11 +937,11 @@ const CommandInfo *CommandTraits::getBuiltinCommandInfo(
         case 'p':	 // 1 string to match.
           if (memcmp(Name.data()+4, "erty", 4) != 0)
             break;
-          return &Commands[129];	 // "property"
+          return &Commands[130];	 // "property"
         case 't':	 // 1 string to match.
           if (memcmp(Name.data()+4, "ocol", 4) != 0)
             break;
-          return &Commands[132];	 // "protocol"
+          return &Commands[133];	 // "protocol"
         }
         break;
       }
@@ -949,33 +952,33 @@ const CommandInfo *CommandTraits::getBuiltinCommandInfo(
       case 'e':	 // 1 string to match.
         if (memcmp(Name.data()+2, "curity", 6) != 0)
           break;
-        return &Commands[155];	 // "security"
+        return &Commands[156];	 // "security"
       case 'h':	 // 1 string to match.
         if (memcmp(Name.data()+2, "owrefs", 6) != 0)
           break;
-        return &Commands[161];	 // "showrefs"
+        return &Commands[162];	 // "showrefs"
       case 'k':	 // 1 string to match.
         if (memcmp(Name.data()+2, "ipline", 6) != 0)
           break;
-        return &Commands[164];	 // "skipline"
+        return &Commands[165];	 // "skipline"
       case 't':	 // 1 string to match.
         if (memcmp(Name.data()+2, "artuml", 6) != 0)
           break;
-        return &Commands[183];	 // "startuml"
+        return &Commands[184];	 // "startuml"
       }
       break;
     case 't':	 // 1 string to match.
       if (memcmp(Name.data()+1, "emplate", 7) != 0)
         break;
-      return &Commands[173];	 // "template"
+      return &Commands[174];	 // "template"
     case 'v':	 // 1 string to match.
       if (memcmp(Name.data()+1, "erbatim", 7) != 0)
         break;
-      return &Commands[189];	 // "verbatim"
+      return &Commands[190];	 // "verbatim"
     case 'x':	 // 1 string to match.
       if (memcmp(Name.data()+1, "refitem", 7) != 0)
         break;
-      return &Commands[194];	 // "xrefitem"
+      return &Commands[195];	 // "xrefitem"
     }
     break;
   case 9:	 // 17 strings to match.
@@ -1046,36 +1049,36 @@ const CommandInfo *CommandTraits::getBuiltinCommandInfo(
     case 'n':	 // 1 string to match.
       if (memcmp(Name.data()+1, "amespace", 8) != 0)
         break;
-      return &Commands[111];	 // "namespace"
+      return &Commands[112];	 // "namespace"
     case 'o':	 // 1 string to match.
       if (memcmp(Name.data()+1, "wnership", 8) != 0)
         break;
-      return &Commands[116];	 // "ownership"
+      return &Commands[117];	 // "ownership"
     case 'p':	 // 2 strings to match.
       switch (Name[1]) {
       default: break;
       case 'a':	 // 1 string to match.
         if (memcmp(Name.data()+2, "ragraph", 7) != 0)
           break;
-        return &Commands[122];	 // "paragraph"
+        return &Commands[123];	 // "paragraph"
       case 'r':	 // 1 string to match.
         if (memcmp(Name.data()+2, "otected", 7) != 0)
           break;
-        return &Commands[130];	 // "protected"
+        return &Commands[131];	 // "protected"
       }
       break;
     case 's':	 // 1 string to match.
       if (memcmp(Name.data()+1, "howrefby", 8) != 0)
         break;
-      return &Commands[160];	 // "showrefby"
+      return &Commands[161];	 // "showrefby"
     case 't':	 // 1 string to match.
       if (memcmp(Name.data()+1, "extblock", 8) != 0)
         break;
-      return &Commands[176];	 // "textblock"
+      return &Commands[177];	 // "textblock"
     case 'w':	 // 1 string to match.
       if (memcmp(Name.data()+1, "eakgroup", 8) != 0)
         break;
-      return &Commands[193];	 // "weakgroup"
+      return &Commands[194];	 // "weakgroup"
     }
     break;
   case 10:	 // 16 strings to match.
@@ -1084,7 +1087,7 @@ const CommandInfo *CommandTraits::getBuiltinCommandInfo(
     case '/':	 // 1 string to match.
       if (memcmp(Name.data()+1, "textblock", 9) != 0)
         break;
-      return &Commands[177];	 // "/textblock"
+      return &Commands[178];	 // "/textblock"
     case 'a':	 // 1 string to match.
       if (memcmp(Name.data()+1, "ddtogroup", 9) != 0)
         break;
@@ -1125,11 +1128,11 @@ const CommandInfo *CommandTraits::getBuiltinCommandInfo(
       case 'r':	 // 1 string to match.
         if (memcmp(Name.data()+4, "tfonly", 6) != 0)
           break;
-        return &Commands[150];	 // "endrtfonly"
+        return &Commands[151];	 // "endrtfonly"
       case 'x':	 // 1 string to match.
         if (memcmp(Name.data()+4, "mlonly", 6) != 0)
           break;
-        return &Commands[197];	 // "endxmlonly"
+        return &Commands[198];	 // "endxmlonly"
       }
       break;
     case 'h':	 // 1 string to match.
@@ -1147,25 +1150,25 @@ const CommandInfo *CommandTraits::getBuiltinCommandInfo(
     case 'r':	 // 1 string to match.
       if (memcmp(Name.data()+1, "tfinclude", 9) != 0)
         break;
-      return &Commands[148];	 // "rtfinclude"
+      return &Commands[149];	 // "rtfinclude"
     case 's':	 // 3 strings to match.
       switch (Name[1]) {
       default: break;
       case 'e':	 // 1 string to match.
         if (memcmp(Name.data()+2, "creflist", 8) != 0)
           break;
-        return &Commands[152];	 // "secreflist"
+        return &Commands[153];	 // "secreflist"
       case 'u':	 // 2 strings to match.
         switch (Name[2]) {
         default: break;
         case 'b':	 // 1 string to match.
           if (memcmp(Name.data()+3, "section", 7) != 0)
             break;
-          return &Commands[169];	 // "subsection"
+          return &Commands[170];	 // "subsection"
         case 'p':	 // 1 string to match.
           if (memcmp(Name.data()+3, "erclass", 7) != 0)
             break;
-          return &Commands[171];	 // "superclass"
+          return &Commands[172];	 // "superclass"
         }
         break;
       }
@@ -1173,7 +1176,7 @@ const CommandInfo *CommandTraits::getBuiltinCommandInfo(
     case 'x':	 // 1 string to match.
       if (memcmp(Name.data()+1, "mlinclude", 9) != 0)
         break;
-      return &Commands[195];	 // "xmlinclude"
+      return &Commands[196];	 // "xmlinclude"
     }
     break;
   case 11:	 // 16 strings to match.
@@ -1227,11 +1230,11 @@ const CommandInfo *CommandTraits::getBuiltinCommandInfo(
       case 'p':	 // 1 string to match.
         if (memcmp(Name.data()+4, "arblock", 7) != 0)
           break;
-        return &Commands[121];	 // "endparblock"
+        return &Commands[122];	 // "endparblock"
       case 'v':	 // 1 string to match.
         if (memcmp(Name.data()+4, "erbatim", 7) != 0)
           break;
-        return &Commands[190];	 // "endverbatim"
+        return &Commands[191];	 // "endverbatim"
       }
       break;
     case 'h':	 // 2 strings to match.
@@ -1254,7 +1257,7 @@ const CommandInfo *CommandTraits::getBuiltinCommandInfo(
     case 'p':	 // 1 string to match.
       if (memcmp(Name.data()+1, "erformance", 10) != 0)
         break;
-      return &Commands[124];	 // "performance"
+      return &Commands[125];	 // "performance"
     case 'r':	 // 2 strings to match.
       if (memcmp(Name.data()+1, "elate", 5) != 0)
         break;
@@ -1263,17 +1266,17 @@ const CommandInfo *CommandTraits::getBuiltinCommandInfo(
       case 'd':	 // 1 string to match.
         if (memcmp(Name.data()+7, "also", 4) != 0)
           break;
-        return &Commands[139];	 // "relatedalso"
+        return &Commands[140];	 // "relatedalso"
       case 's':	 // 1 string to match.
         if (memcmp(Name.data()+7, "also", 4) != 0)
           break;
-        return &Commands[141];	 // "relatesalso"
+        return &Commands[142];	 // "relatesalso"
       }
       break;
     case 'v':	 // 1 string to match.
       if (memcmp(Name.data()+1, "erbinclude", 10) != 0)
         break;
-      return &Commands[188];	 // "verbinclude"
+      return &Commands[189];	 // "verbinclude"
     }
     break;
   case 12:	 // 3 strings to match.
@@ -1299,7 +1302,7 @@ const CommandInfo *CommandTraits::getBuiltinCommandInfo(
     case 'e':	 // 1 string to match.
       if (memcmp(Name.data()+1, "ndsecreflist", 12) != 0)
         break;
-      return &Commands[153];	 // "endsecreflist"
+      return &Commands[154];	 // "endsecreflist"
     case 'f':	 // 1 string to match.
       if (memcmp(Name.data()+1, "unctiongroup", 12) != 0)
         break;
@@ -1311,19 +1314,19 @@ const CommandInfo *CommandTraits::getBuiltinCommandInfo(
     case 'n':	 // 1 string to match.
       if (memcmp(Name.data()+1, "osubgrouping", 12) != 0)
         break;
-      return &Commands[113];	 // "nosubgrouping"
+      return &Commands[114];	 // "nosubgrouping"
     case 'p':	 // 1 string to match.
       if (memcmp(Name.data()+1, "ublicsection", 12) != 0)
         break;
-      return &Commands[134];	 // "publicsection"
+      return &Commands[135];	 // "publicsection"
     case 's':	 // 1 string to match.
       if (memcmp(Name.data()+1, "ubsubsection", 12) != 0)
         break;
-      return &Commands[170];	 // "subsubsection"
+      return &Commands[171];	 // "subsubsection"
     case 't':	 // 1 string to match.
       if (memcmp(Name.data()+1, "emplatefield", 12) != 0)
         break;
-      return &Commands[174];	 // "templatefield"
+      return &Commands[175];	 // "templatefield"
     }
     break;
   case 14:	 // 3 strings to match.
@@ -1340,7 +1343,7 @@ const CommandInfo *CommandTraits::getBuiltinCommandInfo(
     case 'p':	 // 1 string to match.
       if (memcmp(Name.data()+1, "rivatesection", 13) != 0)
         break;
-      return &Commands[128];	 // "privatesection"
+      return &Commands[129];	 // "privatesection"
     }
     break;
   case 15:	 // 4 strings to match.
@@ -1364,17 +1367,17 @@ const CommandInfo *CommandTraits::getBuiltinCommandInfo(
     case 's':	 // 1 string to match.
       if (memcmp(Name.data()+1, "howinitializer", 14) != 0)
         break;
-      return &Commands[159];	 // "showinitializer"
+      return &Commands[160];	 // "showinitializer"
     case 't':	 // 1 string to match.
       if (memcmp(Name.data()+1, "ableofcontents", 14) != 0)
         break;
-      return &Commands[172];	 // "tableofcontents"
+      return &Commands[173];	 // "tableofcontents"
     }
     break;
   case 16:	 // 1 string to match.
     if (memcmp(Name.data()+0, "protectedsection", 16) != 0)
       break;
-    return &Commands[131];	 // "protectedsection"
+    return &Commands[132];	 // "protectedsection"
   }
   return nullptr;
 }

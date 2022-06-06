@@ -1,2 +1,2 @@
-#define LLVM_REVISION "180a8536cec8e5e13e86863b17982daf95f2038a"
+#define LLVM_REVISION "c2e3e91ddec002ac2514708867153e5f6b03dc48"
 #define LLVM_REPOSITORY "https://github.com/llvm/llvm-project"

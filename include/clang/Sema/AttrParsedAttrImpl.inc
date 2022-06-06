@@ -119,6 +119,33 @@ static bool isTLSVar(const Decl *D) {
   return false;
 }
 
+static constexpr ParsedAttrInfo::Spelling AArch64SVEPcsSpellings[] = {
+  {AttributeCommonInfo::AS_GNU, "aarch64_sve_pcs"},
+  {AttributeCommonInfo::AS_CXX11, "clang::aarch64_sve_pcs"},
+  {AttributeCommonInfo::AS_C2x, "clang::aarch64_sve_pcs"},
+};
+struct ParsedAttrInfoAArch64SVEPcs final : public ParsedAttrInfo {
+  constexpr ParsedAttrInfoAArch64SVEPcs() : ParsedAttrInfo(
+    /*AttrKind=*/ParsedAttr::AT_AArch64SVEPcs,
+    /*NumArgs=*/0,
+    /*OptArgs=*/0,
+    /*NumArgMembers=*/0,
+    /*HasCustomParsing=*/0,
+    /*AcceptsExprPack=*/0,
+    /*IsTargetSpecific=*/0,
+    /*IsType=*/1,
+    /*IsStmt=*/0,
+    /*IsKnownToGCC=*/0,
+    /*IsSupportedByPragmaAttribute=*/0,
+    /*Spellings=*/AArch64SVEPcsSpellings,
+    /*ArgNames=*/{}) {}
+bool isParamExpr(size_t N) const override {
+  return false;
+}
+
+static const ParsedAttrInfoAArch64SVEPcs Instance;
+};
+const ParsedAttrInfoAArch64SVEPcs ParsedAttrInfoAArch64SVEPcs::Instance;
 static constexpr ParsedAttrInfo::Spelling AArch64VectorPcsSpellings[] = {
   {AttributeCommonInfo::AS_GNU, "aarch64_vector_pcs"},
   {AttributeCommonInfo::AS_CXX11, "clang::aarch64_vector_pcs"},
@@ -193,6 +220,33 @@ bool isParamExpr(size_t N) const override {
 static const ParsedAttrInfoAMDGPUFlatWorkGroupSize Instance;
 };
 const ParsedAttrInfoAMDGPUFlatWorkGroupSize ParsedAttrInfoAMDGPUFlatWorkGroupSize::Instance;
+static constexpr ParsedAttrInfo::Spelling AMDGPUKernelCallSpellings[] = {
+  {AttributeCommonInfo::AS_GNU, "amdgpu_kernel"},
+  {AttributeCommonInfo::AS_CXX11, "clang::amdgpu_kernel"},
+  {AttributeCommonInfo::AS_C2x, "clang::amdgpu_kernel"},
+};
+struct ParsedAttrInfoAMDGPUKernelCall final : public ParsedAttrInfo {
+  constexpr ParsedAttrInfoAMDGPUKernelCall() : ParsedAttrInfo(
+    /*AttrKind=*/ParsedAttr::AT_AMDGPUKernelCall,
+    /*NumArgs=*/0,
+    /*OptArgs=*/0,
+    /*NumArgMembers=*/0,
+    /*HasCustomParsing=*/0,
+    /*AcceptsExprPack=*/0,
+    /*IsTargetSpecific=*/0,
+    /*IsType=*/1,
+    /*IsStmt=*/0,
+    /*IsKnownToGCC=*/0,
+    /*IsSupportedByPragmaAttribute=*/0,
+    /*Spellings=*/AMDGPUKernelCallSpellings,
+    /*ArgNames=*/{}) {}
+bool isParamExpr(size_t N) const override {
+  return false;
+}
+
+static const ParsedAttrInfoAMDGPUKernelCall Instance;
+};
+const ParsedAttrInfoAMDGPUKernelCall ParsedAttrInfoAMDGPUKernelCall::Instance;
 static constexpr ParsedAttrInfo::Spelling AMDGPUNumSGPRSpellings[] = {
   {AttributeCommonInfo::AS_GNU, "amdgpu_num_sgpr"},
   {AttributeCommonInfo::AS_CXX11, "clang::amdgpu_num_sgpr"},
@@ -15417,9 +15471,9 @@ struct ParsedAttrInfoWarnUnusedResult final : public ParsedAttrInfo {
     /*Spellings=*/WarnUnusedResultSpellings,
     /*ArgNames=*/WarnUnusedResultArgNames) {}
 bool diagAppertainsToDecl(Sema &S, const ParsedAttr &Attr, const Decl *D) const override {
-  if (!isa<ObjCMethodDecl>(D) && !isa<EnumDecl>(D) && !isa<RecordDecl>(D) && !isFunctionLike(D)) {
+  if (!isa<ObjCMethodDecl>(D) && !isa<EnumDecl>(D) && !isa<RecordDecl>(D) && !isFunctionLike(D) && !isa<TypedefNameDecl>(D)) {
     S.Diag(Attr.getLoc(), diag::warn_attribute_wrong_decl_type_str)
-      << Attr << "Objective-C methods, enums, structs, unions, classes, functions, and function pointers";
+      << Attr << "Objective-C methods, enums, structs, unions, classes, functions, function pointers, and typedefs";
     return false;
   }
   return true;
@@ -15460,6 +15514,7 @@ void getPragmaAttributeMatchRules(llvm::SmallVectorImpl<std::pair<attr::SubjectM
   MatchRules.push_back(std::make_pair(attr::SubjectMatchRule_enum, /*IsSupported=*/true));
   MatchRules.push_back(std::make_pair(attr::SubjectMatchRule_record, /*IsSupported=*/true));
   MatchRules.push_back(std::make_pair(attr::SubjectMatchRule_hasType_functionType, /*IsSupported=*/true));
+  MatchRules.push_back(std::make_pair(attr::SubjectMatchRule_type_alias, /*IsSupported=*/true));
 }
 
 bool isParamExpr(size_t N) const override {
@@ -16012,8 +16067,10 @@ static const ParsedAttrInfoZeroCallUsedRegs Instance;
 };
 const ParsedAttrInfoZeroCallUsedRegs ParsedAttrInfoZeroCallUsedRegs::Instance;
 static const ParsedAttrInfo *AttrInfoMap[] = {
+&ParsedAttrInfoAArch64SVEPcs::Instance,
 &ParsedAttrInfoAArch64VectorPcs::Instance,
 &ParsedAttrInfoAMDGPUFlatWorkGroupSize::Instance,
+&ParsedAttrInfoAMDGPUKernelCall::Instance,
 &ParsedAttrInfoAMDGPUNumSGPR::Instance,
 &ParsedAttrInfoAMDGPUNumVGPR::Instance,
 &ParsedAttrInfoAMDGPUWavesPerEU::Instance,

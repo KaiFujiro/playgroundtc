@@ -7,6 +7,13 @@
 \*===----------------------------------------------------------------------===*/
 
   switch (A->getKind()) {
+  case attr::AArch64SVEPcs: {
+    const auto *SA = cast<AArch64SVEPcsAttr>(A);
+    Record.push_back(SA->isInherited());
+    Record.push_back(A->isImplicit());
+    Record.push_back(A->isPackExpansion());
+    break;
+  }
   case attr::AArch64VectorPcs: {
     const auto *SA = cast<AArch64VectorPcsAttr>(A);
     Record.push_back(SA->isInherited());
@@ -21,6 +28,13 @@
     Record.push_back(A->isPackExpansion());
     Record.AddStmt(SA->getMin());
     Record.AddStmt(SA->getMax());
+    break;
+  }
+  case attr::AMDGPUKernelCall: {
+    const auto *SA = cast<AMDGPUKernelCallAttr>(A);
+    Record.push_back(SA->isInherited());
+    Record.push_back(A->isImplicit());
+    Record.push_back(A->isPackExpansion());
     break;
   }
   case attr::AMDGPUNumSGPR: {

@@ -882,10 +882,10 @@ static AttributeCommonInfo::Kind getAttrKind(StringRef Name, AttributeCommonInfo
       return AttributeCommonInfo::AT_SwiftBridge;	 // "swift_bridge"
     }
     break;
-  case 13:	 // 22 strings to match.
+  case 13:	 // 23 strings to match.
     switch (Name[0]) {
     default: break;
-    case 'a':	 // 2 strings to match.
+    case 'a':	 // 3 strings to match.
       switch (Name[1]) {
       default: break;
       case 'd':	 // 1 string to match.
@@ -896,6 +896,10 @@ static AttributeCommonInfo::Kind getAttrKind(StringRef Name, AttributeCommonInfo
         if (memcmp(Name.data()+2, "ways_inline", 11) != 0)
           break;
         return AttributeCommonInfo::AT_AlwaysInline;	 // "always_inline"
+      case 'm':	 // 1 string to match.
+        if (memcmp(Name.data()+2, "dgpu_kernel", 11) != 0)
+          break;
+        return AttributeCommonInfo::AT_AMDGPUKernelCall;	 // "amdgpu_kernel"
       }
       break;
     case 'c':	 // 1 string to match.
@@ -1127,12 +1131,16 @@ static AttributeCommonInfo::Kind getAttrKind(StringRef Name, AttributeCommonInfo
       return AttributeCommonInfo::AT_TestTypestate;	 // "test_typestate"
     }
     break;
-  case 15:	 // 17 strings to match.
+  case 15:	 // 18 strings to match.
     switch (Name[0]) {
     default: break;
-    case 'a':	 // 3 strings to match.
+    case 'a':	 // 4 strings to match.
       switch (Name[1]) {
       default: break;
+      case 'a':	 // 1 string to match.
+        if (memcmp(Name.data()+2, "rch64_sve_pcs", 13) != 0)
+          break;
+        return AttributeCommonInfo::AT_AArch64SVEPcs;	 // "aarch64_sve_pcs"
       case 'c':	 // 1 string to match.
         if (memcmp(Name.data()+2, "quired_before", 13) != 0)
           break;
@@ -3214,15 +3222,15 @@ static AttributeCommonInfo::Kind getAttrKind(StringRef Name, AttributeCommonInfo
       break;
     }
     break;
-  case 20:	 // 14 strings to match.
+  case 20:	 // 15 strings to match.
     switch (Name[0]) {
     default: break;
-    case 'c':	 // 13 strings to match.
+    case 'c':	 // 14 strings to match.
       if (memcmp(Name.data()+1, "lang::", 6) != 0)
         break;
       switch (Name[7]) {
       default: break;
-      case 'a':	 // 2 strings to match.
+      case 'a':	 // 3 strings to match.
         switch (Name[8]) {
         default: break;
         case 'd':	 // 1 string to match.
@@ -3233,6 +3241,10 @@ static AttributeCommonInfo::Kind getAttrKind(StringRef Name, AttributeCommonInfo
           if (memcmp(Name.data()+9, "ways_inline", 11) != 0)
             break;
           return AttributeCommonInfo::AT_AlwaysInline;	 // "clang::always_inline"
+        case 'm':	 // 1 string to match.
+          if (memcmp(Name.data()+9, "dgpu_kernel", 11) != 0)
+            break;
+          return AttributeCommonInfo::AT_AMDGPUKernelCall;	 // "clang::amdgpu_kernel"
         }
         break;
       case 'b':	 // 1 string to match.
@@ -3385,27 +3397,36 @@ static AttributeCommonInfo::Kind getAttrKind(StringRef Name, AttributeCommonInfo
       return AttributeCommonInfo::AT_RandomizeLayout;	 // "gnu::randomize_layout"
     }
     break;
-  case 22:	 // 14 strings to match.
+  case 22:	 // 15 strings to match.
     switch (Name[0]) {
     default: break;
-    case 'c':	 // 13 strings to match.
+    case 'c':	 // 14 strings to match.
       if (memcmp(Name.data()+1, "lang::", 6) != 0)
         break;
       switch (Name[7]) {
       default: break;
-      case 'a':	 // 2 strings to match.
-        if (memcmp(Name.data()+8, "mdgpu_num_", 10) != 0)
-          break;
-        switch (Name[18]) {
+      case 'a':	 // 3 strings to match.
+        switch (Name[8]) {
         default: break;
-        case 's':	 // 1 string to match.
-          if (memcmp(Name.data()+19, "gpr", 3) != 0)
+        case 'a':	 // 1 string to match.
+          if (memcmp(Name.data()+9, "rch64_sve_pcs", 13) != 0)
             break;
-          return AttributeCommonInfo::AT_AMDGPUNumSGPR;	 // "clang::amdgpu_num_sgpr"
-        case 'v':	 // 1 string to match.
-          if (memcmp(Name.data()+19, "gpr", 3) != 0)
+          return AttributeCommonInfo::AT_AArch64SVEPcs;	 // "clang::aarch64_sve_pcs"
+        case 'm':	 // 2 strings to match.
+          if (memcmp(Name.data()+9, "dgpu_num_", 9) != 0)
             break;
-          return AttributeCommonInfo::AT_AMDGPUNumVGPR;	 // "clang::amdgpu_num_vgpr"
+          switch (Name[18]) {
+          default: break;
+          case 's':	 // 1 string to match.
+            if (memcmp(Name.data()+19, "gpr", 3) != 0)
+              break;
+            return AttributeCommonInfo::AT_AMDGPUNumSGPR;	 // "clang::amdgpu_num_sgpr"
+          case 'v':	 // 1 string to match.
+            if (memcmp(Name.data()+19, "gpr", 3) != 0)
+              break;
+            return AttributeCommonInfo::AT_AMDGPUNumVGPR;	 // "clang::amdgpu_num_vgpr"
+          }
+          break;
         }
         break;
       case 'n':	 // 1 string to match.
@@ -5038,15 +5059,15 @@ static AttributeCommonInfo::Kind getAttrKind(StringRef Name, AttributeCommonInfo
       break;
     }
     break;
-  case 20:	 // 9 strings to match.
+  case 20:	 // 10 strings to match.
     switch (Name[0]) {
     default: break;
-    case 'c':	 // 8 strings to match.
+    case 'c':	 // 9 strings to match.
       if (memcmp(Name.data()+1, "lang::", 6) != 0)
         break;
       switch (Name[7]) {
       default: break;
-      case 'a':	 // 2 strings to match.
+      case 'a':	 // 3 strings to match.
         switch (Name[8]) {
         default: break;
         case 'd':	 // 1 string to match.
@@ -5057,6 +5078,10 @@ static AttributeCommonInfo::Kind getAttrKind(StringRef Name, AttributeCommonInfo
           if (memcmp(Name.data()+9, "ways_inline", 11) != 0)
             break;
           return AttributeCommonInfo::AT_AlwaysInline;	 // "clang::always_inline"
+        case 'm':	 // 1 string to match.
+          if (memcmp(Name.data()+9, "dgpu_kernel", 11) != 0)
+            break;
+          return AttributeCommonInfo::AT_AMDGPUKernelCall;	 // "clang::amdgpu_kernel"
         }
         break;
       case 'b':	 // 1 string to match.
@@ -5154,14 +5179,18 @@ static AttributeCommonInfo::Kind getAttrKind(StringRef Name, AttributeCommonInfo
       return AttributeCommonInfo::AT_RandomizeLayout;	 // "gnu::randomize_layout"
     }
     break;
-  case 22:	 // 8 strings to match.
+  case 22:	 // 9 strings to match.
     switch (Name[0]) {
     default: break;
-    case 'c':	 // 7 strings to match.
+    case 'c':	 // 8 strings to match.
       if (memcmp(Name.data()+1, "lang::", 6) != 0)
         break;
       switch (Name[7]) {
       default: break;
+      case 'a':	 // 1 string to match.
+        if (memcmp(Name.data()+8, "arch64_sve_pcs", 14) != 0)
+          break;
+        return AttributeCommonInfo::AT_AArch64SVEPcs;	 // "clang::aarch64_sve_pcs"
       case 'n':	 // 1 string to match.
         if (memcmp(Name.data()+8, "ot_tail_called", 14) != 0)
           break;

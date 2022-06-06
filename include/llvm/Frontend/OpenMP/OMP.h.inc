@@ -49,6 +49,7 @@ enum class Directive {
   OMPD_master_taskloop,
   OMPD_master_taskloop_simd,
   OMPD_metadirective,
+  OMPD_nothing,
   OMPD_ordered,
   OMPD_parallel,
   OMPD_parallel_do,
@@ -112,7 +113,7 @@ enum class Directive {
   OMPD_teams_loop,
 };
 
-static constexpr std::size_t Directive_enumSize = 100;
+static constexpr std::size_t Directive_enumSize = 101;
 
 constexpr auto OMPD_allocate = llvm::omp::Directive::OMPD_allocate;
 constexpr auto OMPD_assumes = llvm::omp::Directive::OMPD_assumes;
@@ -153,6 +154,7 @@ constexpr auto OMPD_master = llvm::omp::Directive::OMPD_master;
 constexpr auto OMPD_master_taskloop = llvm::omp::Directive::OMPD_master_taskloop;
 constexpr auto OMPD_master_taskloop_simd = llvm::omp::Directive::OMPD_master_taskloop_simd;
 constexpr auto OMPD_metadirective = llvm::omp::Directive::OMPD_metadirective;
+constexpr auto OMPD_nothing = llvm::omp::Directive::OMPD_nothing;
 constexpr auto OMPD_ordered = llvm::omp::Directive::OMPD_ordered;
 constexpr auto OMPD_parallel = llvm::omp::Directive::OMPD_parallel;
 constexpr auto OMPD_parallel_do = llvm::omp::Directive::OMPD_parallel_do;

@@ -8,10 +8,12 @@
 
 const llvm::Triple &T = Target.getTriple();
 switch (Syntax) {
-case AttrSyntax::GNU:
+case AttributeCommonInfo::Syntax::AS_GNU:
   return llvm::StringSwitch<int>(Name)
+    .Case("aarch64_sve_pcs", 1)
     .Case("aarch64_vector_pcs", 1)
     .Case("amdgpu_flat_work_group_size", 1)
+    .Case("amdgpu_kernel", 1)
     .Case("amdgpu_num_sgpr", 1)
     .Case("amdgpu_num_vgpr", 1)
     .Case("amdgpu_waves_per_eu", 1)
@@ -419,7 +421,7 @@ case AttrSyntax::GNU:
     .Case("xray_log_args", 1)
     .Case("zero_call_used_regs", 1)
     .Default(0);
-case AttrSyntax::Declspec:
+case AttributeCommonInfo::Syntax::AS_Declspec:
   return llvm::StringSwitch<int>(Name)
     .Case("align", 1)
     .Case("guard", 1)
@@ -456,13 +458,13 @@ case AttrSyntax::Declspec:
     .Case("uuid", 1)
     .Case("property", 1)
     .Default(0);
-case AttrSyntax::Microsoft:
+case AttributeCommonInfo::Syntax::AS_Microsoft:
   return llvm::StringSwitch<int>(Name)
     .Case("numthreads", 1)
     .Case("shader", 1)
     .Case("uuid", 1)
     .Default(0);
-case AttrSyntax::Pragma:
+case AttributeCommonInfo::Syntax::AS_Pragma:
   return llvm::StringSwitch<int>(Name)
     .Case("init_seg", 1)
     .Case("loop", 1)
@@ -494,11 +496,11 @@ case AttrSyntax::Pragma:
     .Case("declare target", 1)
     .Case("declare variant", 1)
     .Default(0);
-case AttrSyntax::HLSLSemantic:
+case AttributeCommonInfo::Syntax::AS_HLSLSemantic:
   return llvm::StringSwitch<int>(Name)
     .Case("SV_GroupIndex", 1)
     .Default(0);
-case AttrSyntax::CXX: {
+case AttributeCommonInfo::Syntax::AS_CXX11: {
 if (ScopeName == "") {
   return llvm::StringSwitch<int>(Name)
     .Case("noreturn", LangOpts.CPlusPlus11 ? 200809 : 0)
@@ -519,8 +521,10 @@ if (ScopeName == "") {
     .Default(0);
 } else if (ScopeName == "clang") {
   return llvm::StringSwitch<int>(Name)
+    .Case("aarch64_sve_pcs", LangOpts.CPlusPlus11 ? 1 : 0)
     .Case("aarch64_vector_pcs", LangOpts.CPlusPlus11 ? 1 : 0)
     .Case("amdgpu_flat_work_group_size", LangOpts.CPlusPlus11 ? 1 : 0)
+    .Case("amdgpu_kernel", LangOpts.CPlusPlus11 ? 1 : 0)
     .Case("amdgpu_num_sgpr", LangOpts.CPlusPlus11 ? 1 : 0)
     .Case("amdgpu_num_vgpr", LangOpts.CPlusPlus11 ? 1 : 0)
     .Case("amdgpu_waves_per_eu", LangOpts.CPlusPlus11 ? 1 : 0)
@@ -871,7 +875,7 @@ if (ScopeName == "") {
     .Default(0);
 }
 } break;
-case AttrSyntax::C: {
+case AttributeCommonInfo::Syntax::AS_C2x: {
 if (ScopeName == "") {
   return llvm::StringSwitch<int>(Name)
     .Case("noreturn", LangOpts.DoubleSquareBracketAttributes ? 202202 : 0)
@@ -889,7 +893,9 @@ if (ScopeName == "") {
     .Default(0);
 } else if (ScopeName == "clang") {
   return llvm::StringSwitch<int>(Name)
+    .Case("aarch64_sve_pcs", LangOpts.DoubleSquareBracketAttributes ? 1 : 0)
     .Case("aarch64_vector_pcs", LangOpts.DoubleSquareBracketAttributes ? 1 : 0)
+    .Case("amdgpu_kernel", LangOpts.DoubleSquareBracketAttributes ? 1 : 0)
     .Case("acquire_handle", LangOpts.DoubleSquareBracketAttributes ? 1 : 0)
     .Case("address_space", LangOpts.DoubleSquareBracketAttributes ? 1 : 0)
     .Case("always_inline", LangOpts.DoubleSquareBracketAttributes ? 1 : 0)
@@ -1158,4 +1164,8 @@ if (ScopeName == "") {
     .Default(0);
 }
 } break;
+case AttributeCommonInfo::Syntax::AS_Keyword:
+case AttributeCommonInfo::Syntax::AS_ContextSensitiveKeyword:
+  llvm_unreachable("hasAttribute not supported for keyword");
+  return 0;
 }

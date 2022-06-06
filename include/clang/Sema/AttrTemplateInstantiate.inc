@@ -12,12 +12,20 @@ namespace sema {
 Attr *instantiateTemplateAttribute(const Attr *At, ASTContext &C, Sema &S,
         const MultiLevelTemplateArgumentList &TemplateArgs) {
   switch (At->getKind()) {
+    case attr::AArch64SVEPcs: {
+      const auto *A = cast<AArch64SVEPcsAttr>(At);
+      return A->clone(C);
+    }
     case attr::AArch64VectorPcs: {
       const auto *A = cast<AArch64VectorPcsAttr>(At);
       return A->clone(C);
     }
     case attr::AMDGPUFlatWorkGroupSize: {
       const auto *A = cast<AMDGPUFlatWorkGroupSizeAttr>(At);
+      return A->clone(C);
+    }
+    case attr::AMDGPUKernelCall: {
+      const auto *A = cast<AMDGPUKernelCallAttr>(At);
       return A->clone(C);
     }
     case attr::AMDGPUNumSGPR: {
@@ -1659,10 +1667,16 @@ Attr *instantiateTemplateAttributeForDecl(const Attr *At,
  ASTContext &C, Sema &S,
         const MultiLevelTemplateArgumentList &TemplateArgs) {
   switch (At->getKind()) {
+    case attr::AArch64SVEPcs: {
+      return nullptr;
+    }
     case attr::AArch64VectorPcs: {
       return nullptr;
     }
     case attr::AMDGPUFlatWorkGroupSize: {
+      return nullptr;
+    }
+    case attr::AMDGPUKernelCall: {
       return nullptr;
     }
     case attr::AMDGPUNumSGPR: {

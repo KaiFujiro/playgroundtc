@@ -14,6 +14,87 @@ static inline void DelimitAttributeArgument(raw_ostream& OS, bool& IsFirst) {
     OS << ", ";
 }
 
+// AArch64SVEPcsAttr implementation
+
+AArch64SVEPcsAttr *AArch64SVEPcsAttr::CreateImplicit(ASTContext &Ctx, const AttributeCommonInfo &CommonInfo) {
+  auto *A = new (Ctx) AArch64SVEPcsAttr(Ctx, CommonInfo);
+  A->setImplicit(true);
+  if (!A->isAttributeSpellingListCalculated() && !A->getAttrName())
+    A->setAttributeSpellingListIndex(0);
+  return A;
+}
+
+AArch64SVEPcsAttr *AArch64SVEPcsAttr::Create(ASTContext &Ctx, const AttributeCommonInfo &CommonInfo) {
+  auto *A = new (Ctx) AArch64SVEPcsAttr(Ctx, CommonInfo);
+  if (!A->isAttributeSpellingListCalculated() && !A->getAttrName())
+    A->setAttributeSpellingListIndex(0);
+  return A;
+}
+
+AArch64SVEPcsAttr *AArch64SVEPcsAttr::CreateImplicit(ASTContext &Ctx, SourceRange Range, AttributeCommonInfo::Syntax Syntax) {
+  AttributeCommonInfo I(Range, NoSemaHandlerAttribute, Syntax);
+  return CreateImplicit(Ctx, I);
+}
+
+AArch64SVEPcsAttr *AArch64SVEPcsAttr::Create(ASTContext &Ctx, SourceRange Range, AttributeCommonInfo::Syntax Syntax) {
+  AttributeCommonInfo I(Range, NoSemaHandlerAttribute, Syntax);
+  return Create(Ctx, I);
+}
+
+AArch64SVEPcsAttr::AArch64SVEPcsAttr(ASTContext &Ctx, const AttributeCommonInfo &CommonInfo
+             )
+  : InheritableAttr(Ctx, CommonInfo, attr::AArch64SVEPcs, false, false)
+  {
+}
+
+AArch64SVEPcsAttr *AArch64SVEPcsAttr::clone(ASTContext &C) const {
+  auto *A = new (C) AArch64SVEPcsAttr(C, *this);
+  A->Inherited = Inherited;
+  A->IsPackExpansion = IsPackExpansion;
+  A->setImplicit(Implicit);
+  return A;
+}
+
+void AArch64SVEPcsAttr::printPretty(raw_ostream &OS, const PrintingPolicy &Policy) const {
+  bool IsFirstArgument = true; (void)IsFirstArgument;
+  unsigned TrailingOmittedArgs = 0; (void)TrailingOmittedArgs;
+  switch (getAttributeSpellingListIndex()) {
+  default:
+    llvm_unreachable("Unknown attribute spelling!");
+    break;
+  case 0 : {
+    OS << " __attribute__((aarch64_sve_pcs";
+    OS << "))";
+    break;
+  }
+  case 1 : {
+    OS << " [[clang::aarch64_sve_pcs";
+    OS << "]]";
+    break;
+  }
+  case 2 : {
+    OS << " [[clang::aarch64_sve_pcs";
+    OS << "]]";
+    break;
+  }
+}
+}
+
+const char *AArch64SVEPcsAttr::getSpelling() const {
+  switch (getAttributeSpellingListIndex()) {
+  default:
+    llvm_unreachable("Unknown attribute spelling!");
+    return "(No spelling)";
+  case 0:
+    return "aarch64_sve_pcs";
+  case 1:
+    return "aarch64_sve_pcs";
+  case 2:
+    return "aarch64_sve_pcs";
+  }
+}
+
+
 // AArch64VectorPcsAttr implementation
 
 AArch64VectorPcsAttr *AArch64VectorPcsAttr::CreateImplicit(ASTContext &Ctx, const AttributeCommonInfo &CommonInfo) {
@@ -185,6 +266,87 @@ const char *AMDGPUFlatWorkGroupSizeAttr::getSpelling() const {
     return "amdgpu_flat_work_group_size";
   case 1:
     return "amdgpu_flat_work_group_size";
+  }
+}
+
+
+// AMDGPUKernelCallAttr implementation
+
+AMDGPUKernelCallAttr *AMDGPUKernelCallAttr::CreateImplicit(ASTContext &Ctx, const AttributeCommonInfo &CommonInfo) {
+  auto *A = new (Ctx) AMDGPUKernelCallAttr(Ctx, CommonInfo);
+  A->setImplicit(true);
+  if (!A->isAttributeSpellingListCalculated() && !A->getAttrName())
+    A->setAttributeSpellingListIndex(0);
+  return A;
+}
+
+AMDGPUKernelCallAttr *AMDGPUKernelCallAttr::Create(ASTContext &Ctx, const AttributeCommonInfo &CommonInfo) {
+  auto *A = new (Ctx) AMDGPUKernelCallAttr(Ctx, CommonInfo);
+  if (!A->isAttributeSpellingListCalculated() && !A->getAttrName())
+    A->setAttributeSpellingListIndex(0);
+  return A;
+}
+
+AMDGPUKernelCallAttr *AMDGPUKernelCallAttr::CreateImplicit(ASTContext &Ctx, SourceRange Range, AttributeCommonInfo::Syntax Syntax) {
+  AttributeCommonInfo I(Range, NoSemaHandlerAttribute, Syntax);
+  return CreateImplicit(Ctx, I);
+}
+
+AMDGPUKernelCallAttr *AMDGPUKernelCallAttr::Create(ASTContext &Ctx, SourceRange Range, AttributeCommonInfo::Syntax Syntax) {
+  AttributeCommonInfo I(Range, NoSemaHandlerAttribute, Syntax);
+  return Create(Ctx, I);
+}
+
+AMDGPUKernelCallAttr::AMDGPUKernelCallAttr(ASTContext &Ctx, const AttributeCommonInfo &CommonInfo
+             )
+  : InheritableAttr(Ctx, CommonInfo, attr::AMDGPUKernelCall, false, false)
+  {
+}
+
+AMDGPUKernelCallAttr *AMDGPUKernelCallAttr::clone(ASTContext &C) const {
+  auto *A = new (C) AMDGPUKernelCallAttr(C, *this);
+  A->Inherited = Inherited;
+  A->IsPackExpansion = IsPackExpansion;
+  A->setImplicit(Implicit);
+  return A;
+}
+
+void AMDGPUKernelCallAttr::printPretty(raw_ostream &OS, const PrintingPolicy &Policy) const {
+  bool IsFirstArgument = true; (void)IsFirstArgument;
+  unsigned TrailingOmittedArgs = 0; (void)TrailingOmittedArgs;
+  switch (getAttributeSpellingListIndex()) {
+  default:
+    llvm_unreachable("Unknown attribute spelling!");
+    break;
+  case 0 : {
+    OS << " __attribute__((amdgpu_kernel";
+    OS << "))";
+    break;
+  }
+  case 1 : {
+    OS << " [[clang::amdgpu_kernel";
+    OS << "]]";
+    break;
+  }
+  case 2 : {
+    OS << " [[clang::amdgpu_kernel";
+    OS << "]]";
+    break;
+  }
+}
+}
+
+const char *AMDGPUKernelCallAttr::getSpelling() const {
+  switch (getAttributeSpellingListIndex()) {
+  default:
+    llvm_unreachable("Unknown attribute spelling!");
+    return "(No spelling)";
+  case 0:
+    return "amdgpu_kernel";
+  case 1:
+    return "amdgpu_kernel";
+  case 2:
+    return "amdgpu_kernel";
   }
 }
 
@@ -32236,10 +32398,14 @@ const char *ZeroCallUsedRegsAttr::getSpelling() const {
 
 const char *Attr::getSpelling() const {
   switch (getKind()) {
+  case attr::AArch64SVEPcs:
+    return cast<AArch64SVEPcsAttr>(this)->getSpelling();
   case attr::AArch64VectorPcs:
     return cast<AArch64VectorPcsAttr>(this)->getSpelling();
   case attr::AMDGPUFlatWorkGroupSize:
     return cast<AMDGPUFlatWorkGroupSizeAttr>(this)->getSpelling();
+  case attr::AMDGPUKernelCall:
+    return cast<AMDGPUKernelCallAttr>(this)->getSpelling();
   case attr::AMDGPUNumSGPR:
     return cast<AMDGPUNumSGPRAttr>(this)->getSpelling();
   case attr::AMDGPUNumVGPR:
@@ -32950,10 +33116,14 @@ const char *Attr::getSpelling() const {
 
 Attr *Attr::clone(ASTContext &C) const {
   switch (getKind()) {
+  case attr::AArch64SVEPcs:
+    return cast<AArch64SVEPcsAttr>(this)->clone(C);
   case attr::AArch64VectorPcs:
     return cast<AArch64VectorPcsAttr>(this)->clone(C);
   case attr::AMDGPUFlatWorkGroupSize:
     return cast<AMDGPUFlatWorkGroupSizeAttr>(this)->clone(C);
+  case attr::AMDGPUKernelCall:
+    return cast<AMDGPUKernelCallAttr>(this)->clone(C);
   case attr::AMDGPUNumSGPR:
     return cast<AMDGPUNumSGPRAttr>(this)->clone(C);
   case attr::AMDGPUNumVGPR:
@@ -33664,10 +33834,14 @@ Attr *Attr::clone(ASTContext &C) const {
 
 void Attr::printPretty(raw_ostream &OS, const PrintingPolicy &Policy) const {
   switch (getKind()) {
+  case attr::AArch64SVEPcs:
+    return cast<AArch64SVEPcsAttr>(this)->printPretty(OS, Policy);
   case attr::AArch64VectorPcs:
     return cast<AArch64VectorPcsAttr>(this)->printPretty(OS, Policy);
   case attr::AMDGPUFlatWorkGroupSize:
     return cast<AMDGPUFlatWorkGroupSizeAttr>(this)->printPretty(OS, Policy);
+  case attr::AMDGPUKernelCall:
+    return cast<AMDGPUKernelCallAttr>(this)->printPretty(OS, Policy);
   case attr::AMDGPUNumSGPR:
     return cast<AMDGPUNumSGPRAttr>(this)->printPretty(OS, Policy);
   case attr::AMDGPUNumVGPR:

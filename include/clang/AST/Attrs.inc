@@ -16,6 +16,35 @@ static inline void DelimitAttributeArgument(raw_ostream& OS, bool& IsFirst) {
   } else
     OS << ", ";
 }
+class AArch64SVEPcsAttr : public InheritableAttr {
+public:
+  enum Spelling {
+    GNU_aarch64_sve_pcs = 0,
+    CXX11_clang_aarch64_sve_pcs = 1,
+    C2x_clang_aarch64_sve_pcs = 2,
+  SpellingNotCalculated = 15
+
+  };
+
+  // Factory methods
+  static AArch64SVEPcsAttr *CreateImplicit(ASTContext &Ctx, const AttributeCommonInfo &CommonInfo = {SourceRange{}});
+  static AArch64SVEPcsAttr *Create(ASTContext &Ctx, const AttributeCommonInfo &CommonInfo);
+  static AArch64SVEPcsAttr *CreateImplicit(ASTContext &Ctx, SourceRange Range, AttributeCommonInfo::Syntax Syntax);
+  static AArch64SVEPcsAttr *Create(ASTContext &Ctx, SourceRange Range, AttributeCommonInfo::Syntax Syntax);
+
+  // Constructors
+  AArch64SVEPcsAttr(ASTContext &Ctx, const AttributeCommonInfo &CommonInfo
+             );
+
+  AArch64SVEPcsAttr *clone(ASTContext &C) const;
+  void printPretty(raw_ostream &OS,
+                   const PrintingPolicy &Policy) const;
+  const char *getSpelling() const;
+
+
+  static bool classof(const Attr *A) { return A->getKind() == attr::AArch64SVEPcs; }
+};
+
 class AArch64VectorPcsAttr : public InheritableAttr {
 public:
   enum Spelling {
@@ -85,6 +114,35 @@ public:
 
 
   static bool classof(const Attr *A) { return A->getKind() == attr::AMDGPUFlatWorkGroupSize; }
+};
+
+class AMDGPUKernelCallAttr : public InheritableAttr {
+public:
+  enum Spelling {
+    GNU_amdgpu_kernel = 0,
+    CXX11_clang_amdgpu_kernel = 1,
+    C2x_clang_amdgpu_kernel = 2,
+  SpellingNotCalculated = 15
+
+  };
+
+  // Factory methods
+  static AMDGPUKernelCallAttr *CreateImplicit(ASTContext &Ctx, const AttributeCommonInfo &CommonInfo = {SourceRange{}});
+  static AMDGPUKernelCallAttr *Create(ASTContext &Ctx, const AttributeCommonInfo &CommonInfo);
+  static AMDGPUKernelCallAttr *CreateImplicit(ASTContext &Ctx, SourceRange Range, AttributeCommonInfo::Syntax Syntax);
+  static AMDGPUKernelCallAttr *Create(ASTContext &Ctx, SourceRange Range, AttributeCommonInfo::Syntax Syntax);
+
+  // Constructors
+  AMDGPUKernelCallAttr(ASTContext &Ctx, const AttributeCommonInfo &CommonInfo
+             );
+
+  AMDGPUKernelCallAttr *clone(ASTContext &C) const;
+  void printPretty(raw_ostream &OS,
+                   const PrintingPolicy &Policy) const;
+  const char *getSpelling() const;
+
+
+  static bool classof(const Attr *A) { return A->getKind() == attr::AMDGPUKernelCall; }
 };
 
 class AMDGPUNumSGPRAttr : public InheritableAttr {
@@ -1659,6 +1717,7 @@ static llvm::StringRef getPrettyPlatformName(llvm::StringRef Platform) {
              .Case("macos", "macOS")
              .Case("tvos", "tvOS")
              .Case("watchos", "watchOS")
+             .Case("driverkit", "DriverKit")
              .Case("ios_app_extension", "iOS (App Extension)")
              .Case("macos_app_extension", "macOS (App Extension)")
              .Case("tvos_app_extension", "tvOS (App Extension)")

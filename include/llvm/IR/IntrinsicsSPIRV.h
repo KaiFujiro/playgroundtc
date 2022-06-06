@@ -13,7 +13,7 @@ namespace llvm {
 namespace Intrinsic {
 enum SPVIntrinsics : unsigned {
 // Enum values for intrinsics
-    spv_assign_name = 8195,                           // llvm.spv.assign.name
+    spv_assign_name = 8202,                           // llvm.spv.assign.name
     spv_assign_type,                           // llvm.spv.assign.type
     spv_bitcast,                               // llvm.spv.bitcast
     spv_const_composite,                       // llvm.spv.const.composite

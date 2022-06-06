@@ -83,6 +83,7 @@ ATTRIBUTE_ENUM(InAlloca,inalloca)
 ATTRIBUTE_ENUM(Preallocated,preallocated)
 ATTRIBUTE_ENUM(StructRet,sret)
 ATTRIBUTE_ENUM(Alignment,align)
+ATTRIBUTE_ENUM(AllocKind,allockind)
 ATTRIBUTE_ENUM(AllocSize,allocsize)
 ATTRIBUTE_ENUM(Dereferenceable,dereferenceable)
 ATTRIBUTE_ENUM(DereferenceableOrNull,dereferenceable_or_null)
@@ -192,13 +193,14 @@ StructRet = 74,
 LastTypeAttr = 74,
 FirstIntAttr = 75,
 Alignment = 75,
-AllocSize = 76,
-Dereferenceable = 77,
-DereferenceableOrNull = 78,
-StackAlignment = 79,
-UWTable = 80,
-VScaleRange = 81,
-LastIntAttr = 81,
+AllocKind = 76,
+AllocSize = 77,
+Dereferenceable = 78,
+DereferenceableOrNull = 79,
+StackAlignment = 80,
+UWTable = 81,
+VScaleRange = 82,
+LastIntAttr = 82,
 #endif
 
 #ifdef GET_ATTR_COMPAT_FUNC
@@ -319,6 +321,7 @@ static const uint8_t AttrPropTable[] = {
 0 | AttributeProperty::FnAttr | AttributeProperty::ParamAttr,
 0 | AttributeProperty::ParamAttr,
 0 | AttributeProperty::ParamAttr | AttributeProperty::RetAttr,
+0 | AttributeProperty::FnAttr,
 0 | AttributeProperty::FnAttr,
 0 | AttributeProperty::ParamAttr | AttributeProperty::RetAttr,
 0 | AttributeProperty::ParamAttr | AttributeProperty::RetAttr,
